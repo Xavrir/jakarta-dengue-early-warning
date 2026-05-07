@@ -1,0 +1,3181 @@
+year,week,city,cases,week_start
+2016,1,Jakarta Barat,9.0,2016-01-01
+2016,1,Jakarta Pusat,2.0,2016-01-01
+2016,1,Jakarta Selatan,3.0,2016-01-01
+2016,1,Jakarta Timur,2.0,2016-01-01
+2016,1,Jakarta Utara,2.0,2016-01-01
+2016,1,Kab. Kep. Seribu,0.0,2016-01-01
+2016,2,Jakarta Barat,14.0,2016-01-08
+2016,2,Jakarta Pusat,3.0,2016-01-08
+2016,2,Jakarta Selatan,14.0,2016-01-08
+2016,2,Jakarta Timur,7.0,2016-01-08
+2016,2,Jakarta Utara,0.0,2016-01-08
+2016,2,Kab. Kep. Seribu,0.0,2016-01-08
+2016,3,Jakarta Barat,4.0,2016-01-15
+2016,3,Jakarta Pusat,7.0,2016-01-15
+2016,3,Jakarta Selatan,37.0,2016-01-15
+2016,3,Jakarta Timur,4.0,2016-01-15
+2016,3,Jakarta Utara,3.0,2016-01-15
+2016,3,Kab. Kep. Seribu,0.0,2016-01-15
+2016,4,Jakarta Barat,0.0,2016-01-22
+2016,4,Jakarta Pusat,12.0,2016-01-22
+2016,4,Jakarta Selatan,33.0,2016-01-22
+2016,4,Jakarta Timur,1.0,2016-01-22
+2016,4,Jakarta Utara,2.0,2016-01-22
+2016,4,Kab. Kep. Seribu,0.0,2016-01-22
+2016,5,Jakarta Barat,3.0,2016-01-29
+2016,5,Jakarta Pusat,0.0,2016-01-29
+2016,5,Jakarta Selatan,52.0,2016-01-29
+2016,5,Jakarta Timur,1.0,2016-01-29
+2016,5,Jakarta Utara,22.0,2016-01-29
+2016,5,Kab. Kep. Seribu,0.0,2016-01-29
+2016,6,Jakarta Barat,0.0,2016-02-05
+2016,6,Jakarta Pusat,2.0,2016-02-05
+2016,6,Jakarta Selatan,31.0,2016-02-05
+2016,6,Jakarta Timur,12.0,2016-02-05
+2016,6,Jakarta Utara,20.0,2016-02-05
+2016,6,Kab. Kep. Seribu,0.0,2016-02-05
+2016,7,Jakarta Barat,0.0,2016-02-12
+2016,7,Jakarta Pusat,0.0,2016-02-12
+2016,7,Jakarta Selatan,36.0,2016-02-12
+2016,7,Jakarta Timur,14.0,2016-02-12
+2016,7,Jakarta Utara,20.0,2016-02-12
+2016,7,Kab. Kep. Seribu,0.0,2016-02-12
+2016,8,Jakarta Barat,0.0,2016-02-19
+2016,8,Jakarta Pusat,6.0,2016-02-19
+2016,8,Jakarta Selatan,37.0,2016-02-19
+2016,8,Jakarta Timur,18.0,2016-02-19
+2016,8,Jakarta Utara,23.0,2016-02-19
+2016,8,Kab. Kep. Seribu,0.0,2016-02-19
+2016,9,Jakarta Barat,0.0,2016-02-26
+2016,9,Jakarta Pusat,4.0,2016-02-26
+2016,9,Jakarta Selatan,29.0,2016-02-26
+2016,9,Jakarta Timur,23.0,2016-02-26
+2016,9,Jakarta Utara,15.0,2016-02-26
+2016,9,Kab. Kep. Seribu,0.0,2016-02-26
+2016,10,Jakarta Barat,0.0,2016-03-04
+2016,10,Jakarta Pusat,3.0,2016-03-04
+2016,10,Jakarta Selatan,25.0,2016-03-04
+2016,10,Jakarta Timur,9.0,2016-03-04
+2016,10,Jakarta Utara,5.0,2016-03-04
+2016,10,Kab. Kep. Seribu,0.0,2016-03-04
+2016,11,Jakarta Barat,19.0,2016-03-11
+2016,11,Jakarta Pusat,0.0,2016-03-11
+2016,11,Jakarta Selatan,33.0,2016-03-11
+2016,11,Jakarta Timur,24.0,2016-03-11
+2016,11,Jakarta Utara,6.0,2016-03-11
+2016,11,Kab. Kep. Seribu,0.0,2016-03-11
+2016,12,Jakarta Barat,23.0,2016-03-18
+2016,12,Jakarta Pusat,2.0,2016-03-18
+2016,12,Jakarta Selatan,17.0,2016-03-18
+2016,12,Jakarta Timur,13.0,2016-03-18
+2016,12,Jakarta Utara,6.0,2016-03-18
+2016,12,Kab. Kep. Seribu,0.0,2016-03-18
+2016,13,Jakarta Barat,3.0,2016-03-25
+2016,13,Jakarta Pusat,9.0,2016-03-25
+2016,13,Jakarta Selatan,33.0,2016-03-25
+2016,13,Jakarta Timur,23.0,2016-03-25
+2016,13,Jakarta Utara,4.0,2016-03-25
+2016,13,Kab. Kep. Seribu,0.0,2016-03-25
+2016,14,Jakarta Barat,8.0,2016-04-01
+2016,14,Jakarta Pusat,10.0,2016-04-01
+2016,14,Jakarta Selatan,32.0,2016-04-01
+2016,14,Jakarta Timur,27.0,2016-04-01
+2016,14,Jakarta Utara,8.0,2016-04-01
+2016,14,Kab. Kep. Seribu,0.0,2016-04-01
+2016,15,Jakarta Barat,21.0,2016-04-08
+2016,15,Jakarta Pusat,9.0,2016-04-08
+2016,15,Jakarta Selatan,66.0,2016-04-08
+2016,15,Jakarta Timur,20.0,2016-04-08
+2016,15,Jakarta Utara,4.0,2016-04-08
+2016,15,Kab. Kep. Seribu,0.0,2016-04-08
+2016,16,Jakarta Barat,15.0,2016-04-15
+2016,16,Jakarta Pusat,12.0,2016-04-15
+2016,16,Jakarta Selatan,102.0,2016-04-15
+2016,16,Jakarta Timur,37.0,2016-04-15
+2016,16,Jakarta Utara,5.0,2016-04-15
+2016,16,Kab. Kep. Seribu,0.0,2016-04-15
+2016,17,Jakarta Barat,0.0,2016-04-22
+2016,17,Jakarta Pusat,3.0,2016-04-22
+2016,17,Jakarta Selatan,35.0,2016-04-22
+2016,17,Jakarta Timur,30.0,2016-04-22
+2016,17,Jakarta Utara,0.0,2016-04-22
+2016,17,Kab. Kep. Seribu,0.0,2016-04-22
+2016,18,Jakarta Barat,21.0,2016-04-29
+2016,18,Jakarta Pusat,2.0,2016-04-29
+2016,18,Jakarta Selatan,22.0,2016-04-29
+2016,18,Jakarta Timur,8.0,2016-04-29
+2016,18,Jakarta Utara,12.0,2016-04-29
+2016,18,Kab. Kep. Seribu,0.0,2016-04-29
+2016,19,Jakarta Barat,14.0,2016-05-06
+2016,19,Jakarta Pusat,5.0,2016-05-06
+2016,19,Jakarta Selatan,22.0,2016-05-06
+2016,19,Jakarta Timur,9.0,2016-05-06
+2016,19,Jakarta Utara,5.0,2016-05-06
+2016,19,Kab. Kep. Seribu,0.0,2016-05-06
+2016,20,Jakarta Barat,5.0,2016-05-13
+2016,20,Jakarta Pusat,4.0,2016-05-13
+2016,20,Jakarta Selatan,45.0,2016-05-13
+2016,20,Jakarta Timur,7.0,2016-05-13
+2016,20,Jakarta Utara,2.0,2016-05-13
+2016,20,Kab. Kep. Seribu,0.0,2016-05-13
+2016,21,Jakarta Barat,1.0,2016-05-20
+2016,21,Jakarta Pusat,6.0,2016-05-20
+2016,21,Jakarta Selatan,19.0,2016-05-20
+2016,21,Jakarta Timur,3.0,2016-05-20
+2016,21,Jakarta Utara,4.0,2016-05-20
+2016,21,Kab. Kep. Seribu,0.0,2016-05-20
+2016,22,Jakarta Barat,15.0,2016-05-27
+2016,22,Jakarta Pusat,1.0,2016-05-27
+2016,22,Jakarta Selatan,30.0,2016-05-27
+2016,22,Jakarta Timur,7.0,2016-05-27
+2016,22,Jakarta Utara,2.0,2016-05-27
+2016,22,Kab. Kep. Seribu,0.0,2016-05-27
+2016,23,Jakarta Barat,14.0,2016-06-03
+2016,23,Jakarta Pusat,4.0,2016-06-03
+2016,23,Jakarta Selatan,33.0,2016-06-03
+2016,23,Jakarta Timur,9.0,2016-06-03
+2016,23,Jakarta Utara,2.0,2016-06-03
+2016,23,Kab. Kep. Seribu,0.0,2016-06-03
+2016,24,Jakarta Barat,3.0,2016-06-10
+2016,24,Jakarta Pusat,1.0,2016-06-10
+2016,24,Jakarta Selatan,24.0,2016-06-10
+2016,24,Jakarta Timur,9.0,2016-06-10
+2016,24,Jakarta Utara,0.0,2016-06-10
+2016,24,Kab. Kep. Seribu,0.0,2016-06-10
+2016,25,Jakarta Barat,0.0,2016-06-17
+2016,25,Jakarta Pusat,1.0,2016-06-17
+2016,25,Jakarta Selatan,17.0,2016-06-17
+2016,25,Jakarta Timur,3.0,2016-06-17
+2016,25,Jakarta Utara,0.0,2016-06-17
+2016,25,Kab. Kep. Seribu,0.0,2016-06-17
+2016,26,Jakarta Barat,1.0,2016-06-24
+2016,26,Jakarta Pusat,2.0,2016-06-24
+2016,26,Jakarta Selatan,16.0,2016-06-24
+2016,26,Jakarta Timur,3.0,2016-06-24
+2016,26,Jakarta Utara,1.0,2016-06-24
+2016,26,Kab. Kep. Seribu,0.0,2016-06-24
+2016,27,Jakarta Barat,1.0,2016-07-01
+2016,27,Jakarta Pusat,0.0,2016-07-01
+2016,27,Jakarta Selatan,16.0,2016-07-01
+2016,27,Jakarta Timur,0.0,2016-07-01
+2016,27,Jakarta Utara,1.0,2016-07-01
+2016,27,Kab. Kep. Seribu,0.0,2016-07-01
+2016,28,Jakarta Barat,4.0,2016-07-08
+2016,28,Jakarta Pusat,2.0,2016-07-08
+2016,28,Jakarta Selatan,17.0,2016-07-08
+2016,28,Jakarta Timur,4.0,2016-07-08
+2016,28,Jakarta Utara,0.0,2016-07-08
+2016,28,Kab. Kep. Seribu,0.0,2016-07-08
+2016,29,Jakarta Barat,0.0,2016-07-15
+2016,29,Jakarta Pusat,0.0,2016-07-15
+2016,29,Jakarta Selatan,18.0,2016-07-15
+2016,29,Jakarta Timur,5.0,2016-07-15
+2016,29,Jakarta Utara,0.0,2016-07-15
+2016,29,Kab. Kep. Seribu,0.0,2016-07-15
+2016,30,Jakarta Barat,2.0,2016-07-22
+2016,30,Jakarta Pusat,1.0,2016-07-22
+2016,30,Jakarta Selatan,7.0,2016-07-22
+2016,30,Jakarta Timur,25.0,2016-07-22
+2016,30,Jakarta Utara,0.0,2016-07-22
+2016,30,Kab. Kep. Seribu,0.0,2016-07-22
+2016,31,Jakarta Barat,0.0,2016-07-29
+2016,31,Jakarta Pusat,2.0,2016-07-29
+2016,31,Jakarta Selatan,13.0,2016-07-29
+2016,31,Jakarta Timur,10.0,2016-07-29
+2016,31,Jakarta Utara,7.0,2016-07-29
+2016,31,Kab. Kep. Seribu,0.0,2016-07-29
+2016,32,Jakarta Barat,11.0,2016-08-05
+2016,32,Jakarta Pusat,4.0,2016-08-05
+2016,32,Jakarta Selatan,18.0,2016-08-05
+2016,32,Jakarta Timur,12.0,2016-08-05
+2016,32,Jakarta Utara,3.0,2016-08-05
+2016,32,Kab. Kep. Seribu,0.0,2016-08-05
+2016,33,Jakarta Barat,0.0,2016-08-12
+2016,33,Jakarta Pusat,2.0,2016-08-12
+2016,33,Jakarta Selatan,21.0,2016-08-12
+2016,33,Jakarta Timur,2.0,2016-08-12
+2016,33,Jakarta Utara,5.0,2016-08-12
+2016,33,Kab. Kep. Seribu,0.0,2016-08-12
+2016,34,Jakarta Barat,1.0,2016-08-19
+2016,34,Jakarta Pusat,0.0,2016-08-19
+2016,34,Jakarta Selatan,18.0,2016-08-19
+2016,34,Jakarta Timur,12.0,2016-08-19
+2016,34,Jakarta Utara,2.0,2016-08-19
+2016,34,Kab. Kep. Seribu,0.0,2016-08-19
+2016,35,Jakarta Barat,3.0,2016-08-26
+2016,35,Jakarta Pusat,0.0,2016-08-26
+2016,35,Jakarta Selatan,21.0,2016-08-26
+2016,35,Jakarta Timur,3.0,2016-08-26
+2016,35,Jakarta Utara,0.0,2016-08-26
+2016,35,Kab. Kep. Seribu,0.0,2016-08-26
+2016,36,Jakarta Barat,2.0,2016-09-02
+2016,36,Jakarta Pusat,1.0,2016-09-02
+2016,36,Jakarta Selatan,17.0,2016-09-02
+2016,36,Jakarta Timur,2.0,2016-09-02
+2016,36,Jakarta Utara,2.0,2016-09-02
+2016,36,Kab. Kep. Seribu,0.0,2016-09-02
+2016,37,Jakarta Barat,4.0,2016-09-09
+2016,37,Jakarta Pusat,0.0,2016-09-09
+2016,37,Jakarta Selatan,7.0,2016-09-09
+2016,37,Jakarta Timur,6.0,2016-09-09
+2016,37,Jakarta Utara,4.0,2016-09-09
+2016,37,Kab. Kep. Seribu,0.0,2016-09-09
+2016,38,Jakarta Barat,11.0,2016-09-16
+2016,38,Jakarta Pusat,3.0,2016-09-16
+2016,38,Jakarta Selatan,18.0,2016-09-16
+2016,38,Jakarta Timur,6.0,2016-09-16
+2016,38,Jakarta Utara,1.0,2016-09-16
+2016,38,Kab. Kep. Seribu,0.0,2016-09-16
+2016,39,Jakarta Barat,11.0,2016-09-23
+2016,39,Jakarta Pusat,0.0,2016-09-23
+2016,39,Jakarta Selatan,21.0,2016-09-23
+2016,39,Jakarta Timur,2.0,2016-09-23
+2016,39,Jakarta Utara,2.0,2016-09-23
+2016,39,Kab. Kep. Seribu,0.0,2016-09-23
+2016,40,Jakarta Barat,0.0,2016-09-30
+2016,40,Jakarta Pusat,3.0,2016-09-30
+2016,40,Jakarta Selatan,8.0,2016-09-30
+2016,40,Jakarta Timur,3.0,2016-09-30
+2016,40,Jakarta Utara,0.0,2016-09-30
+2016,40,Kab. Kep. Seribu,0.0,2016-09-30
+2016,41,Jakarta Barat,0.0,2016-10-07
+2016,41,Jakarta Pusat,1.0,2016-10-07
+2016,41,Jakarta Selatan,5.0,2016-10-07
+2016,41,Jakarta Timur,6.0,2016-10-07
+2016,41,Jakarta Utara,2.0,2016-10-07
+2016,41,Kab. Kep. Seribu,0.0,2016-10-07
+2016,42,Jakarta Barat,0.0,2016-10-14
+2016,42,Jakarta Pusat,5.0,2016-10-14
+2016,42,Jakarta Selatan,9.0,2016-10-14
+2016,42,Jakarta Timur,5.0,2016-10-14
+2016,42,Jakarta Utara,0.0,2016-10-14
+2016,42,Kab. Kep. Seribu,0.0,2016-10-14
+2016,43,Jakarta Barat,0.0,2016-10-21
+2016,43,Jakarta Pusat,0.0,2016-10-21
+2016,43,Jakarta Selatan,6.0,2016-10-21
+2016,43,Jakarta Timur,6.0,2016-10-21
+2016,43,Jakarta Utara,3.0,2016-10-21
+2016,43,Kab. Kep. Seribu,0.0,2016-10-21
+2016,44,Jakarta Barat,1.0,2016-10-28
+2016,44,Jakarta Pusat,0.0,2016-10-28
+2016,44,Jakarta Selatan,19.0,2016-10-28
+2016,44,Jakarta Timur,0.0,2016-10-28
+2016,44,Jakarta Utara,3.0,2016-10-28
+2016,44,Kab. Kep. Seribu,0.0,2016-10-28
+2016,45,Jakarta Barat,7.0,2016-11-04
+2016,45,Jakarta Pusat,0.0,2016-11-04
+2016,45,Jakarta Selatan,53.0,2016-11-04
+2016,45,Jakarta Timur,6.0,2016-11-04
+2016,45,Jakarta Utara,0.0,2016-11-04
+2016,45,Kab. Kep. Seribu,0.0,2016-11-04
+2016,46,Jakarta Barat,4.0,2016-11-11
+2016,46,Jakarta Pusat,8.0,2016-11-11
+2016,46,Jakarta Selatan,31.0,2016-11-11
+2016,46,Jakarta Timur,13.0,2016-11-11
+2016,46,Jakarta Utara,1.0,2016-11-11
+2016,46,Kab. Kep. Seribu,0.0,2016-11-11
+2016,47,Jakarta Barat,2.0,2016-11-18
+2016,47,Jakarta Pusat,3.0,2016-11-18
+2016,47,Jakarta Selatan,21.0,2016-11-18
+2016,47,Jakarta Timur,3.0,2016-11-18
+2016,47,Jakarta Utara,0.0,2016-11-18
+2016,47,Kab. Kep. Seribu,0.0,2016-11-18
+2016,48,Jakarta Barat,3.0,2016-11-25
+2016,48,Jakarta Pusat,1.0,2016-11-25
+2016,48,Jakarta Selatan,32.0,2016-11-25
+2016,48,Jakarta Timur,13.0,2016-11-25
+2016,48,Jakarta Utara,0.0,2016-11-25
+2016,48,Kab. Kep. Seribu,0.0,2016-11-25
+2016,49,Jakarta Barat,0.0,2016-12-02
+2016,49,Jakarta Pusat,9.0,2016-12-02
+2016,49,Jakarta Selatan,13.0,2016-12-02
+2016,49,Jakarta Timur,6.0,2016-12-02
+2016,49,Jakarta Utara,0.0,2016-12-02
+2016,49,Kab. Kep. Seribu,0.0,2016-12-02
+2016,50,Jakarta Barat,10.0,2016-12-09
+2016,50,Jakarta Pusat,1.0,2016-12-09
+2016,50,Jakarta Selatan,16.0,2016-12-09
+2016,50,Jakarta Timur,5.0,2016-12-09
+2016,50,Jakarta Utara,0.0,2016-12-09
+2016,50,Kab. Kep. Seribu,0.0,2016-12-09
+2016,51,Jakarta Barat,6.0,2016-12-16
+2016,51,Jakarta Pusat,0.0,2016-12-16
+2016,51,Jakarta Selatan,33.0,2016-12-16
+2016,51,Jakarta Timur,4.0,2016-12-16
+2016,51,Jakarta Utara,0.0,2016-12-16
+2016,51,Kab. Kep. Seribu,0.0,2016-12-16
+2016,52,Jakarta Barat,5.0,2016-12-23
+2016,52,Jakarta Pusat,0.0,2016-12-23
+2016,52,Jakarta Selatan,19.0,2016-12-23
+2016,52,Jakarta Timur,3.0,2016-12-23
+2016,52,Jakarta Utara,0.0,2016-12-23
+2016,52,Kab. Kep. Seribu,0.0,2016-12-23
+2016,53,Jakarta Barat,0.0,2016-12-30
+2016,53,Jakarta Pusat,0.0,2016-12-30
+2016,53,Jakarta Selatan,0.0,2016-12-30
+2016,53,Jakarta Timur,0.0,2016-12-30
+2016,53,Jakarta Utara,0.0,2016-12-30
+2016,53,Kab. Kep. Seribu,0.0,2016-12-30
+2017,1,Jakarta Barat,2.0,2017-01-01
+2017,1,Jakarta Pusat,12.0,2017-01-01
+2017,1,Jakarta Selatan,10.0,2017-01-01
+2017,1,Jakarta Timur,10.0,2017-01-01
+2017,1,Jakarta Utara,0.0,2017-01-01
+2017,1,Kab. Kep. Seribu,0.0,2017-01-01
+2017,2,Jakarta Barat,5.0,2017-01-08
+2017,2,Jakarta Pusat,1.0,2017-01-08
+2017,2,Jakarta Selatan,2.0,2017-01-08
+2017,2,Jakarta Timur,8.0,2017-01-08
+2017,2,Jakarta Utara,0.0,2017-01-08
+2017,2,Kab. Kep. Seribu,0.0,2017-01-08
+2017,3,Jakarta Barat,4.0,2017-01-15
+2017,3,Jakarta Pusat,0.0,2017-01-15
+2017,3,Jakarta Selatan,13.0,2017-01-15
+2017,3,Jakarta Timur,7.0,2017-01-15
+2017,3,Jakarta Utara,0.0,2017-01-15
+2017,3,Kab. Kep. Seribu,0.0,2017-01-15
+2017,4,Jakarta Barat,6.0,2017-01-22
+2017,4,Jakarta Pusat,6.0,2017-01-22
+2017,4,Jakarta Selatan,10.0,2017-01-22
+2017,4,Jakarta Timur,11.0,2017-01-22
+2017,4,Jakarta Utara,0.0,2017-01-22
+2017,4,Kab. Kep. Seribu,0.0,2017-01-22
+2017,5,Jakarta Barat,9.0,2017-01-29
+2017,5,Jakarta Pusat,0.0,2017-01-29
+2017,5,Jakarta Selatan,9.0,2017-01-29
+2017,5,Jakarta Timur,5.0,2017-01-29
+2017,5,Jakarta Utara,2.0,2017-01-29
+2017,5,Kab. Kep. Seribu,0.0,2017-01-29
+2017,6,Jakarta Barat,5.0,2017-02-05
+2017,6,Jakarta Pusat,0.0,2017-02-05
+2017,6,Jakarta Selatan,13.0,2017-02-05
+2017,6,Jakarta Timur,12.0,2017-02-05
+2017,6,Jakarta Utara,2.0,2017-02-05
+2017,6,Kab. Kep. Seribu,0.0,2017-02-05
+2017,7,Jakarta Barat,3.0,2017-02-12
+2017,7,Jakarta Pusat,0.0,2017-02-12
+2017,7,Jakarta Selatan,7.0,2017-02-12
+2017,7,Jakarta Timur,4.0,2017-02-12
+2017,7,Jakarta Utara,2.0,2017-02-12
+2017,7,Kab. Kep. Seribu,0.0,2017-02-12
+2017,8,Jakarta Barat,2.0,2017-02-19
+2017,8,Jakarta Pusat,0.0,2017-02-19
+2017,8,Jakarta Selatan,7.0,2017-02-19
+2017,8,Jakarta Timur,4.0,2017-02-19
+2017,8,Jakarta Utara,1.0,2017-02-19
+2017,8,Kab. Kep. Seribu,0.0,2017-02-19
+2017,9,Jakarta Barat,2.0,2017-02-26
+2017,9,Jakarta Pusat,0.0,2017-02-26
+2017,9,Jakarta Selatan,7.0,2017-02-26
+2017,9,Jakarta Timur,6.0,2017-02-26
+2017,9,Jakarta Utara,0.0,2017-02-26
+2017,9,Kab. Kep. Seribu,0.0,2017-02-26
+2017,10,Jakarta Barat,5.0,2017-03-05
+2017,10,Jakarta Pusat,0.0,2017-03-05
+2017,10,Jakarta Selatan,13.0,2017-03-05
+2017,10,Jakarta Timur,11.0,2017-03-05
+2017,10,Jakarta Utara,0.0,2017-03-05
+2017,10,Kab. Kep. Seribu,0.0,2017-03-05
+2017,11,Jakarta Barat,0.0,2017-03-12
+2017,11,Jakarta Pusat,0.0,2017-03-12
+2017,11,Jakarta Selatan,13.0,2017-03-12
+2017,11,Jakarta Timur,3.0,2017-03-12
+2017,11,Jakarta Utara,0.0,2017-03-12
+2017,11,Kab. Kep. Seribu,0.0,2017-03-12
+2017,12,Jakarta Barat,1.0,2017-03-19
+2017,12,Jakarta Pusat,0.0,2017-03-19
+2017,12,Jakarta Selatan,6.0,2017-03-19
+2017,12,Jakarta Timur,3.0,2017-03-19
+2017,12,Jakarta Utara,0.0,2017-03-19
+2017,12,Kab. Kep. Seribu,0.0,2017-03-19
+2017,13,Jakarta Barat,0.0,2017-03-26
+2017,13,Jakarta Pusat,0.0,2017-03-26
+2017,13,Jakarta Selatan,9.0,2017-03-26
+2017,13,Jakarta Timur,0.0,2017-03-26
+2017,13,Jakarta Utara,2.0,2017-03-26
+2017,13,Kab. Kep. Seribu,0.0,2017-03-26
+2017,14,Jakarta Barat,0.0,2017-04-02
+2017,14,Jakarta Pusat,2.0,2017-04-02
+2017,14,Jakarta Selatan,4.0,2017-04-02
+2017,14,Jakarta Timur,1.0,2017-04-02
+2017,14,Jakarta Utara,0.0,2017-04-02
+2017,14,Kab. Kep. Seribu,0.0,2017-04-02
+2017,15,Jakarta Barat,2.0,2017-04-09
+2017,15,Jakarta Pusat,0.0,2017-04-09
+2017,15,Jakarta Selatan,3.0,2017-04-09
+2017,15,Jakarta Timur,0.0,2017-04-09
+2017,15,Jakarta Utara,0.0,2017-04-09
+2017,15,Kab. Kep. Seribu,0.0,2017-04-09
+2017,16,Jakarta Barat,4.0,2017-04-16
+2017,16,Jakarta Pusat,0.0,2017-04-16
+2017,16,Jakarta Selatan,6.0,2017-04-16
+2017,16,Jakarta Timur,3.0,2017-04-16
+2017,16,Jakarta Utara,0.0,2017-04-16
+2017,16,Kab. Kep. Seribu,0.0,2017-04-16
+2017,17,Jakarta Barat,7.0,2017-04-23
+2017,17,Jakarta Pusat,0.0,2017-04-23
+2017,17,Jakarta Selatan,12.0,2017-04-23
+2017,17,Jakarta Timur,8.0,2017-04-23
+2017,17,Jakarta Utara,0.0,2017-04-23
+2017,17,Kab. Kep. Seribu,0.0,2017-04-23
+2017,18,Jakarta Barat,6.0,2017-04-30
+2017,18,Jakarta Pusat,0.0,2017-04-30
+2017,18,Jakarta Selatan,3.0,2017-04-30
+2017,18,Jakarta Timur,1.0,2017-04-30
+2017,18,Jakarta Utara,0.0,2017-04-30
+2017,18,Kab. Kep. Seribu,0.0,2017-04-30
+2017,19,Jakarta Barat,1.0,2017-05-07
+2017,19,Jakarta Pusat,0.0,2017-05-07
+2017,19,Jakarta Selatan,2.0,2017-05-07
+2017,19,Jakarta Timur,3.0,2017-05-07
+2017,19,Jakarta Utara,0.0,2017-05-07
+2017,19,Kab. Kep. Seribu,0.0,2017-05-07
+2017,20,Jakarta Barat,2.0,2017-05-14
+2017,20,Jakarta Pusat,0.0,2017-05-14
+2017,20,Jakarta Selatan,2.0,2017-05-14
+2017,20,Jakarta Timur,5.0,2017-05-14
+2017,20,Jakarta Utara,0.0,2017-05-14
+2017,20,Kab. Kep. Seribu,0.0,2017-05-14
+2017,21,Jakarta Barat,0.0,2017-05-21
+2017,21,Jakarta Pusat,0.0,2017-05-21
+2017,21,Jakarta Selatan,4.0,2017-05-21
+2017,21,Jakarta Timur,0.0,2017-05-21
+2017,21,Jakarta Utara,0.0,2017-05-21
+2017,21,Kab. Kep. Seribu,0.0,2017-05-21
+2017,22,Jakarta Barat,0.0,2017-05-28
+2017,22,Jakarta Pusat,0.0,2017-05-28
+2017,22,Jakarta Selatan,1.0,2017-05-28
+2017,22,Jakarta Timur,0.0,2017-05-28
+2017,22,Jakarta Utara,0.0,2017-05-28
+2017,22,Kab. Kep. Seribu,0.0,2017-05-28
+2017,23,Jakarta Barat,3.0,2017-06-04
+2017,23,Jakarta Pusat,1.0,2017-06-04
+2017,23,Jakarta Selatan,4.0,2017-06-04
+2017,23,Jakarta Timur,1.0,2017-06-04
+2017,23,Jakarta Utara,0.0,2017-06-04
+2017,23,Kab. Kep. Seribu,0.0,2017-06-04
+2017,24,Jakarta Barat,3.0,2017-06-11
+2017,24,Jakarta Pusat,0.0,2017-06-11
+2017,24,Jakarta Selatan,10.0,2017-06-11
+2017,24,Jakarta Timur,4.0,2017-06-11
+2017,24,Jakarta Utara,0.0,2017-06-11
+2017,24,Kab. Kep. Seribu,0.0,2017-06-11
+2017,25,Jakarta Barat,0.0,2017-06-18
+2017,25,Jakarta Pusat,0.0,2017-06-18
+2017,25,Jakarta Selatan,8.0,2017-06-18
+2017,25,Jakarta Timur,0.0,2017-06-18
+2017,25,Jakarta Utara,0.0,2017-06-18
+2017,25,Kab. Kep. Seribu,0.0,2017-06-18
+2017,26,Jakarta Barat,0.0,2017-06-25
+2017,26,Jakarta Pusat,0.0,2017-06-25
+2017,26,Jakarta Selatan,4.0,2017-06-25
+2017,26,Jakarta Timur,0.0,2017-06-25
+2017,26,Jakarta Utara,0.0,2017-06-25
+2017,26,Kab. Kep. Seribu,0.0,2017-06-25
+2017,27,Jakarta Barat,0.0,2017-07-02
+2017,27,Jakarta Pusat,0.0,2017-07-02
+2017,27,Jakarta Selatan,6.0,2017-07-02
+2017,27,Jakarta Timur,0.0,2017-07-02
+2017,27,Jakarta Utara,0.0,2017-07-02
+2017,27,Kab. Kep. Seribu,0.0,2017-07-02
+2017,28,Jakarta Barat,3.0,2017-07-09
+2017,28,Jakarta Pusat,0.0,2017-07-09
+2017,28,Jakarta Selatan,3.0,2017-07-09
+2017,28,Jakarta Timur,7.0,2017-07-09
+2017,28,Jakarta Utara,0.0,2017-07-09
+2017,28,Kab. Kep. Seribu,0.0,2017-07-09
+2017,29,Jakarta Barat,0.0,2017-07-16
+2017,29,Jakarta Pusat,0.0,2017-07-16
+2017,29,Jakarta Selatan,8.0,2017-07-16
+2017,29,Jakarta Timur,1.0,2017-07-16
+2017,29,Jakarta Utara,0.0,2017-07-16
+2017,29,Kab. Kep. Seribu,0.0,2017-07-16
+2017,30,Jakarta Barat,0.0,2017-07-23
+2017,30,Jakarta Pusat,0.0,2017-07-23
+2017,30,Jakarta Selatan,5.0,2017-07-23
+2017,30,Jakarta Timur,3.0,2017-07-23
+2017,30,Jakarta Utara,0.0,2017-07-23
+2017,30,Kab. Kep. Seribu,0.0,2017-07-23
+2017,31,Jakarta Barat,2.0,2017-07-30
+2017,31,Jakarta Pusat,0.0,2017-07-30
+2017,31,Jakarta Selatan,1.0,2017-07-30
+2017,31,Jakarta Timur,2.0,2017-07-30
+2017,31,Jakarta Utara,0.0,2017-07-30
+2017,31,Kab. Kep. Seribu,0.0,2017-07-30
+2017,32,Jakarta Barat,0.0,2017-08-06
+2017,32,Jakarta Pusat,0.0,2017-08-06
+2017,32,Jakarta Selatan,3.0,2017-08-06
+2017,32,Jakarta Timur,0.0,2017-08-06
+2017,32,Jakarta Utara,0.0,2017-08-06
+2017,32,Kab. Kep. Seribu,0.0,2017-08-06
+2017,33,Jakarta Barat,1.0,2017-08-13
+2017,33,Jakarta Pusat,2.0,2017-08-13
+2017,33,Jakarta Selatan,2.0,2017-08-13
+2017,33,Jakarta Timur,3.0,2017-08-13
+2017,33,Jakarta Utara,0.0,2017-08-13
+2017,33,Kab. Kep. Seribu,0.0,2017-08-13
+2017,34,Jakarta Barat,0.0,2017-08-20
+2017,34,Jakarta Pusat,1.0,2017-08-20
+2017,34,Jakarta Selatan,4.0,2017-08-20
+2017,34,Jakarta Timur,0.0,2017-08-20
+2017,34,Jakarta Utara,0.0,2017-08-20
+2017,34,Kab. Kep. Seribu,0.0,2017-08-20
+2017,35,Jakarta Barat,0.0,2017-08-27
+2017,35,Jakarta Pusat,6.0,2017-08-27
+2017,35,Jakarta Selatan,3.0,2017-08-27
+2017,35,Jakarta Timur,0.0,2017-08-27
+2017,35,Jakarta Utara,0.0,2017-08-27
+2017,35,Kab. Kep. Seribu,0.0,2017-08-27
+2017,36,Jakarta Barat,2.0,2017-09-03
+2017,36,Jakarta Pusat,4.0,2017-09-03
+2017,36,Jakarta Selatan,12.0,2017-09-03
+2017,36,Jakarta Timur,0.0,2017-09-03
+2017,36,Jakarta Utara,0.0,2017-09-03
+2017,36,Kab. Kep. Seribu,0.0,2017-09-03
+2017,37,Jakarta Barat,1.0,2017-09-10
+2017,37,Jakarta Pusat,6.0,2017-09-10
+2017,37,Jakarta Selatan,7.0,2017-09-10
+2017,37,Jakarta Timur,1.0,2017-09-10
+2017,37,Jakarta Utara,0.0,2017-09-10
+2017,37,Kab. Kep. Seribu,0.0,2017-09-10
+2017,38,Jakarta Barat,3.0,2017-09-17
+2017,38,Jakarta Pusat,6.0,2017-09-17
+2017,38,Jakarta Selatan,11.0,2017-09-17
+2017,38,Jakarta Timur,0.0,2017-09-17
+2017,38,Jakarta Utara,0.0,2017-09-17
+2017,38,Kab. Kep. Seribu,0.0,2017-09-17
+2017,39,Jakarta Barat,0.0,2017-09-24
+2017,39,Jakarta Pusat,3.0,2017-09-24
+2017,39,Jakarta Selatan,5.0,2017-09-24
+2017,39,Jakarta Timur,0.0,2017-09-24
+2017,39,Jakarta Utara,0.0,2017-09-24
+2017,39,Kab. Kep. Seribu,0.0,2017-09-24
+2017,40,Jakarta Barat,4.0,2017-10-01
+2017,40,Jakarta Pusat,4.0,2017-10-01
+2017,40,Jakarta Selatan,1.0,2017-10-01
+2017,40,Jakarta Timur,0.0,2017-10-01
+2017,40,Jakarta Utara,0.0,2017-10-01
+2017,40,Kab. Kep. Seribu,0.0,2017-10-01
+2017,41,Jakarta Barat,3.0,2017-10-08
+2017,41,Jakarta Pusat,8.0,2017-10-08
+2017,41,Jakarta Selatan,8.0,2017-10-08
+2017,41,Jakarta Timur,0.0,2017-10-08
+2017,41,Jakarta Utara,0.0,2017-10-08
+2017,41,Kab. Kep. Seribu,0.0,2017-10-08
+2017,42,Jakarta Barat,6.0,2017-10-15
+2017,42,Jakarta Pusat,3.0,2017-10-15
+2017,42,Jakarta Selatan,8.0,2017-10-15
+2017,42,Jakarta Timur,1.0,2017-10-15
+2017,42,Jakarta Utara,0.0,2017-10-15
+2017,42,Kab. Kep. Seribu,0.0,2017-10-15
+2017,43,Jakarta Barat,5.0,2017-10-22
+2017,43,Jakarta Pusat,0.0,2017-10-22
+2017,43,Jakarta Selatan,7.0,2017-10-22
+2017,43,Jakarta Timur,1.0,2017-10-22
+2017,43,Jakarta Utara,0.0,2017-10-22
+2017,43,Kab. Kep. Seribu,0.0,2017-10-22
+2017,44,Jakarta Barat,4.0,2017-10-29
+2017,44,Jakarta Pusat,4.0,2017-10-29
+2017,44,Jakarta Selatan,5.0,2017-10-29
+2017,44,Jakarta Timur,0.0,2017-10-29
+2017,44,Jakarta Utara,0.0,2017-10-29
+2017,44,Kab. Kep. Seribu,0.0,2017-10-29
+2017,45,Jakarta Barat,0.0,2017-11-05
+2017,45,Jakarta Pusat,3.0,2017-11-05
+2017,45,Jakarta Selatan,2.0,2017-11-05
+2017,45,Jakarta Timur,1.0,2017-11-05
+2017,45,Jakarta Utara,0.0,2017-11-05
+2017,45,Kab. Kep. Seribu,0.0,2017-11-05
+2017,46,Jakarta Barat,0.0,2017-11-12
+2017,46,Jakarta Pusat,0.0,2017-11-12
+2017,46,Jakarta Selatan,9.0,2017-11-12
+2017,46,Jakarta Timur,1.0,2017-11-12
+2017,46,Jakarta Utara,0.0,2017-11-12
+2017,46,Kab. Kep. Seribu,0.0,2017-11-12
+2017,47,Jakarta Barat,2.0,2017-11-19
+2017,47,Jakarta Pusat,0.0,2017-11-19
+2017,47,Jakarta Selatan,2.0,2017-11-19
+2017,47,Jakarta Timur,4.0,2017-11-19
+2017,47,Jakarta Utara,0.0,2017-11-19
+2017,47,Kab. Kep. Seribu,0.0,2017-11-19
+2017,48,Jakarta Barat,0.0,2017-11-26
+2017,48,Jakarta Pusat,8.0,2017-11-26
+2017,48,Jakarta Selatan,2.0,2017-11-26
+2017,48,Jakarta Timur,0.0,2017-11-26
+2017,48,Jakarta Utara,0.0,2017-11-26
+2017,48,Kab. Kep. Seribu,0.0,2017-11-26
+2017,49,Jakarta Barat,0.0,2017-12-03
+2017,49,Jakarta Pusat,5.0,2017-12-03
+2017,49,Jakarta Selatan,5.0,2017-12-03
+2017,49,Jakarta Timur,1.0,2017-12-03
+2017,49,Jakarta Utara,0.0,2017-12-03
+2017,49,Kab. Kep. Seribu,0.0,2017-12-03
+2017,50,Jakarta Barat,0.0,2017-12-10
+2017,50,Jakarta Pusat,0.0,2017-12-10
+2017,50,Jakarta Selatan,7.0,2017-12-10
+2017,50,Jakarta Timur,1.0,2017-12-10
+2017,50,Jakarta Utara,0.0,2017-12-10
+2017,50,Kab. Kep. Seribu,0.0,2017-12-10
+2017,51,Jakarta Barat,2.0,2017-12-17
+2017,51,Jakarta Pusat,8.0,2017-12-17
+2017,51,Jakarta Selatan,4.0,2017-12-17
+2017,51,Jakarta Timur,0.0,2017-12-17
+2017,51,Jakarta Utara,0.0,2017-12-17
+2017,51,Kab. Kep. Seribu,0.0,2017-12-17
+2017,52,Jakarta Barat,0.0,2017-12-24
+2017,52,Jakarta Pusat,1.0,2017-12-24
+2017,52,Jakarta Selatan,0.0,2017-12-24
+2017,52,Jakarta Timur,1.0,2017-12-24
+2017,52,Jakarta Utara,0.0,2017-12-24
+2017,52,Kab. Kep. Seribu,0.0,2017-12-24
+2017,53,Jakarta Barat,0.0,2017-12-31
+2017,53,Jakarta Pusat,0.0,2017-12-31
+2017,53,Jakarta Selatan,0.0,2017-12-31
+2017,53,Jakarta Timur,0.0,2017-12-31
+2017,53,Jakarta Utara,0.0,2017-12-31
+2017,53,Kab. Kep. Seribu,0.0,2017-12-31
+2018,1,Jakarta Barat,9.0,2018-01-01
+2018,1,Jakarta Pusat,10.0,2018-01-01
+2018,1,Jakarta Selatan,3.0,2018-01-01
+2018,1,Jakarta Timur,0.0,2018-01-01
+2018,1,Jakarta Utara,0.0,2018-01-01
+2018,1,Kab. Kep. Seribu,0.0,2018-01-01
+2018,2,Jakarta Barat,11.0,2018-01-08
+2018,2,Jakarta Pusat,3.0,2018-01-08
+2018,2,Jakarta Selatan,1.0,2018-01-08
+2018,2,Jakarta Timur,2.0,2018-01-08
+2018,2,Jakarta Utara,0.0,2018-01-08
+2018,2,Kab. Kep. Seribu,0.0,2018-01-08
+2018,3,Jakarta Barat,3.0,2018-01-15
+2018,3,Jakarta Pusat,1.0,2018-01-15
+2018,3,Jakarta Selatan,3.0,2018-01-15
+2018,3,Jakarta Timur,2.0,2018-01-15
+2018,3,Jakarta Utara,0.0,2018-01-15
+2018,3,Kab. Kep. Seribu,0.0,2018-01-15
+2018,4,Jakarta Barat,5.0,2018-01-22
+2018,4,Jakarta Pusat,2.0,2018-01-22
+2018,4,Jakarta Selatan,5.0,2018-01-22
+2018,4,Jakarta Timur,0.0,2018-01-22
+2018,4,Jakarta Utara,0.0,2018-01-22
+2018,4,Kab. Kep. Seribu,0.0,2018-01-22
+2018,5,Jakarta Barat,0.0,2018-01-29
+2018,5,Jakarta Pusat,0.0,2018-01-29
+2018,5,Jakarta Selatan,7.0,2018-01-29
+2018,5,Jakarta Timur,0.0,2018-01-29
+2018,5,Jakarta Utara,0.0,2018-01-29
+2018,5,Kab. Kep. Seribu,0.0,2018-01-29
+2018,6,Jakarta Barat,0.0,2018-02-05
+2018,6,Jakarta Pusat,11.0,2018-02-05
+2018,6,Jakarta Selatan,6.0,2018-02-05
+2018,6,Jakarta Timur,2.0,2018-02-05
+2018,6,Jakarta Utara,0.0,2018-02-05
+2018,6,Kab. Kep. Seribu,0.0,2018-02-05
+2018,7,Jakarta Barat,2.0,2018-02-12
+2018,7,Jakarta Pusat,0.0,2018-02-12
+2018,7,Jakarta Selatan,15.0,2018-02-12
+2018,7,Jakarta Timur,0.0,2018-02-12
+2018,7,Jakarta Utara,0.0,2018-02-12
+2018,7,Kab. Kep. Seribu,0.0,2018-02-12
+2018,8,Jakarta Barat,1.0,2018-02-19
+2018,8,Jakarta Pusat,2.0,2018-02-19
+2018,8,Jakarta Selatan,7.0,2018-02-19
+2018,8,Jakarta Timur,0.0,2018-02-19
+2018,8,Jakarta Utara,0.0,2018-02-19
+2018,8,Kab. Kep. Seribu,0.0,2018-02-19
+2018,9,Jakarta Barat,6.0,2018-02-26
+2018,9,Jakarta Pusat,2.0,2018-02-26
+2018,9,Jakarta Selatan,8.0,2018-02-26
+2018,9,Jakarta Timur,0.0,2018-02-26
+2018,9,Jakarta Utara,0.0,2018-02-26
+2018,9,Kab. Kep. Seribu,0.0,2018-02-26
+2018,10,Jakarta Barat,1.0,2018-03-05
+2018,10,Jakarta Pusat,0.0,2018-03-05
+2018,10,Jakarta Selatan,6.0,2018-03-05
+2018,10,Jakarta Timur,0.0,2018-03-05
+2018,10,Jakarta Utara,0.0,2018-03-05
+2018,10,Kab. Kep. Seribu,0.0,2018-03-05
+2018,11,Jakarta Barat,1.0,2018-03-12
+2018,11,Jakarta Pusat,2.0,2018-03-12
+2018,11,Jakarta Selatan,8.0,2018-03-12
+2018,11,Jakarta Timur,1.0,2018-03-12
+2018,11,Jakarta Utara,0.0,2018-03-12
+2018,11,Kab. Kep. Seribu,0.0,2018-03-12
+2018,12,Jakarta Barat,1.0,2018-03-19
+2018,12,Jakarta Pusat,21.0,2018-03-19
+2018,12,Jakarta Selatan,5.0,2018-03-19
+2018,12,Jakarta Timur,0.0,2018-03-19
+2018,12,Jakarta Utara,0.0,2018-03-19
+2018,12,Kab. Kep. Seribu,0.0,2018-03-19
+2018,13,Jakarta Barat,1.0,2018-03-26
+2018,13,Jakarta Pusat,0.0,2018-03-26
+2018,13,Jakarta Selatan,6.0,2018-03-26
+2018,13,Jakarta Timur,0.0,2018-03-26
+2018,13,Jakarta Utara,0.0,2018-03-26
+2018,13,Kab. Kep. Seribu,0.0,2018-03-26
+2018,14,Jakarta Barat,5.0,2018-04-02
+2018,14,Jakarta Pusat,0.0,2018-04-02
+2018,14,Jakarta Selatan,9.0,2018-04-02
+2018,14,Jakarta Timur,0.0,2018-04-02
+2018,14,Jakarta Utara,0.0,2018-04-02
+2018,14,Kab. Kep. Seribu,0.0,2018-04-02
+2018,15,Jakarta Barat,4.0,2018-04-09
+2018,15,Jakarta Pusat,4.0,2018-04-09
+2018,15,Jakarta Selatan,5.0,2018-04-09
+2018,15,Jakarta Timur,1.0,2018-04-09
+2018,15,Jakarta Utara,0.0,2018-04-09
+2018,15,Kab. Kep. Seribu,0.0,2018-04-09
+2018,16,Jakarta Barat,6.0,2018-04-16
+2018,16,Jakarta Pusat,5.0,2018-04-16
+2018,16,Jakarta Selatan,11.0,2018-04-16
+2018,16,Jakarta Timur,3.0,2018-04-16
+2018,16,Jakarta Utara,0.0,2018-04-16
+2018,16,Kab. Kep. Seribu,0.0,2018-04-16
+2018,17,Jakarta Barat,5.0,2018-04-23
+2018,17,Jakarta Pusat,8.0,2018-04-23
+2018,17,Jakarta Selatan,11.0,2018-04-23
+2018,17,Jakarta Timur,6.0,2018-04-23
+2018,17,Jakarta Utara,0.0,2018-04-23
+2018,17,Kab. Kep. Seribu,0.0,2018-04-23
+2018,18,Jakarta Barat,1.0,2018-04-30
+2018,18,Jakarta Pusat,8.0,2018-04-30
+2018,18,Jakarta Selatan,8.0,2018-04-30
+2018,18,Jakarta Timur,2.0,2018-04-30
+2018,18,Jakarta Utara,0.0,2018-04-30
+2018,18,Kab. Kep. Seribu,0.0,2018-04-30
+2018,19,Jakarta Barat,0.0,2018-05-07
+2018,19,Jakarta Pusat,0.0,2018-05-07
+2018,19,Jakarta Selatan,9.0,2018-05-07
+2018,19,Jakarta Timur,0.0,2018-05-07
+2018,19,Jakarta Utara,0.0,2018-05-07
+2018,19,Kab. Kep. Seribu,0.0,2018-05-07
+2018,20,Jakarta Barat,0.0,2018-05-14
+2018,20,Jakarta Pusat,10.0,2018-05-14
+2018,20,Jakarta Selatan,15.0,2018-05-14
+2018,20,Jakarta Timur,1.0,2018-05-14
+2018,20,Jakarta Utara,0.0,2018-05-14
+2018,20,Kab. Kep. Seribu,0.0,2018-05-14
+2018,21,Jakarta Barat,0.0,2018-05-21
+2018,21,Jakarta Pusat,7.0,2018-05-21
+2018,21,Jakarta Selatan,8.0,2018-05-21
+2018,21,Jakarta Timur,5.0,2018-05-21
+2018,21,Jakarta Utara,0.0,2018-05-21
+2018,21,Kab. Kep. Seribu,0.0,2018-05-21
+2018,22,Jakarta Barat,6.0,2018-05-28
+2018,22,Jakarta Pusat,11.0,2018-05-28
+2018,22,Jakarta Selatan,14.0,2018-05-28
+2018,22,Jakarta Timur,2.0,2018-05-28
+2018,22,Jakarta Utara,0.0,2018-05-28
+2018,22,Kab. Kep. Seribu,0.0,2018-05-28
+2018,23,Jakarta Barat,6.0,2018-06-04
+2018,23,Jakarta Pusat,0.0,2018-06-04
+2018,23,Jakarta Selatan,3.0,2018-06-04
+2018,23,Jakarta Timur,3.0,2018-06-04
+2018,23,Jakarta Utara,0.0,2018-06-04
+2018,23,Kab. Kep. Seribu,0.0,2018-06-04
+2018,24,Jakarta Barat,0.0,2018-06-11
+2018,24,Jakarta Pusat,1.0,2018-06-11
+2018,24,Jakarta Selatan,4.0,2018-06-11
+2018,24,Jakarta Timur,0.0,2018-06-11
+2018,24,Jakarta Utara,0.0,2018-06-11
+2018,24,Kab. Kep. Seribu,0.0,2018-06-11
+2018,25,Jakarta Barat,0.0,2018-06-18
+2018,25,Jakarta Pusat,1.0,2018-06-18
+2018,25,Jakarta Selatan,2.0,2018-06-18
+2018,25,Jakarta Timur,2.0,2018-06-18
+2018,25,Jakarta Utara,0.0,2018-06-18
+2018,25,Kab. Kep. Seribu,0.0,2018-06-18
+2018,26,Jakarta Barat,3.0,2018-06-25
+2018,26,Jakarta Pusat,1.0,2018-06-25
+2018,26,Jakarta Selatan,10.0,2018-06-25
+2018,26,Jakarta Timur,1.0,2018-06-25
+2018,26,Jakarta Utara,0.0,2018-06-25
+2018,26,Kab. Kep. Seribu,0.0,2018-06-25
+2018,27,Jakarta Barat,2.0,2018-07-02
+2018,27,Jakarta Pusat,2.0,2018-07-02
+2018,27,Jakarta Selatan,0.0,2018-07-02
+2018,27,Jakarta Timur,1.0,2018-07-02
+2018,27,Jakarta Utara,0.0,2018-07-02
+2018,27,Kab. Kep. Seribu,0.0,2018-07-02
+2018,28,Jakarta Barat,2.0,2018-07-09
+2018,28,Jakarta Pusat,3.0,2018-07-09
+2018,28,Jakarta Selatan,11.0,2018-07-09
+2018,28,Jakarta Timur,1.0,2018-07-09
+2018,28,Jakarta Utara,0.0,2018-07-09
+2018,28,Kab. Kep. Seribu,0.0,2018-07-09
+2018,29,Jakarta Barat,11.0,2018-07-16
+2018,29,Jakarta Pusat,3.0,2018-07-16
+2018,29,Jakarta Selatan,7.0,2018-07-16
+2018,29,Jakarta Timur,1.0,2018-07-16
+2018,29,Jakarta Utara,0.0,2018-07-16
+2018,29,Kab. Kep. Seribu,0.0,2018-07-16
+2018,30,Jakarta Barat,5.0,2018-07-23
+2018,30,Jakarta Pusat,2.0,2018-07-23
+2018,30,Jakarta Selatan,8.0,2018-07-23
+2018,30,Jakarta Timur,0.0,2018-07-23
+2018,30,Jakarta Utara,0.0,2018-07-23
+2018,30,Kab. Kep. Seribu,0.0,2018-07-23
+2018,31,Jakarta Barat,7.0,2018-07-30
+2018,31,Jakarta Pusat,0.0,2018-07-30
+2018,31,Jakarta Selatan,8.0,2018-07-30
+2018,31,Jakarta Timur,2.0,2018-07-30
+2018,31,Jakarta Utara,0.0,2018-07-30
+2018,31,Kab. Kep. Seribu,0.0,2018-07-30
+2018,32,Jakarta Barat,0.0,2018-08-06
+2018,32,Jakarta Pusat,10.0,2018-08-06
+2018,32,Jakarta Selatan,6.0,2018-08-06
+2018,32,Jakarta Timur,5.0,2018-08-06
+2018,32,Jakarta Utara,0.0,2018-08-06
+2018,32,Kab. Kep. Seribu,0.0,2018-08-06
+2018,33,Jakarta Barat,1.0,2018-08-13
+2018,33,Jakarta Pusat,0.0,2018-08-13
+2018,33,Jakarta Selatan,5.0,2018-08-13
+2018,33,Jakarta Timur,0.0,2018-08-13
+2018,33,Jakarta Utara,0.0,2018-08-13
+2018,33,Kab. Kep. Seribu,0.0,2018-08-13
+2018,34,Jakarta Barat,0.0,2018-08-20
+2018,34,Jakarta Pusat,4.0,2018-08-20
+2018,34,Jakarta Selatan,4.0,2018-08-20
+2018,34,Jakarta Timur,0.0,2018-08-20
+2018,34,Jakarta Utara,0.0,2018-08-20
+2018,34,Kab. Kep. Seribu,0.0,2018-08-20
+2018,35,Jakarta Barat,0.0,2018-08-27
+2018,35,Jakarta Pusat,6.0,2018-08-27
+2018,35,Jakarta Selatan,7.0,2018-08-27
+2018,35,Jakarta Timur,1.0,2018-08-27
+2018,35,Jakarta Utara,0.0,2018-08-27
+2018,35,Kab. Kep. Seribu,0.0,2018-08-27
+2018,36,Jakarta Barat,1.0,2018-09-03
+2018,36,Jakarta Pusat,7.0,2018-09-03
+2018,36,Jakarta Selatan,6.0,2018-09-03
+2018,36,Jakarta Timur,0.0,2018-09-03
+2018,36,Jakarta Utara,0.0,2018-09-03
+2018,36,Kab. Kep. Seribu,0.0,2018-09-03
+2018,37,Jakarta Barat,0.0,2018-09-10
+2018,37,Jakarta Pusat,2.0,2018-09-10
+2018,37,Jakarta Selatan,7.0,2018-09-10
+2018,37,Jakarta Timur,0.0,2018-09-10
+2018,37,Jakarta Utara,0.0,2018-09-10
+2018,37,Kab. Kep. Seribu,0.0,2018-09-10
+2018,38,Jakarta Barat,1.0,2018-09-17
+2018,38,Jakarta Pusat,4.0,2018-09-17
+2018,38,Jakarta Selatan,2.0,2018-09-17
+2018,38,Jakarta Timur,7.0,2018-09-17
+2018,38,Jakarta Utara,0.0,2018-09-17
+2018,38,Kab. Kep. Seribu,0.0,2018-09-17
+2018,39,Jakarta Barat,1.0,2018-09-24
+2018,39,Jakarta Pusat,3.0,2018-09-24
+2018,39,Jakarta Selatan,7.0,2018-09-24
+2018,39,Jakarta Timur,1.0,2018-09-24
+2018,39,Jakarta Utara,0.0,2018-09-24
+2018,39,Kab. Kep. Seribu,0.0,2018-09-24
+2018,40,Jakarta Barat,0.0,2018-10-01
+2018,40,Jakarta Pusat,0.0,2018-10-01
+2018,40,Jakarta Selatan,0.0,2018-10-01
+2018,40,Jakarta Timur,0.0,2018-10-01
+2018,40,Jakarta Utara,0.0,2018-10-01
+2018,40,Kab. Kep. Seribu,0.0,2018-10-01
+2018,41,Jakarta Barat,1.0,2018-10-08
+2018,41,Jakarta Pusat,1.0,2018-10-08
+2018,41,Jakarta Selatan,3.0,2018-10-08
+2018,41,Jakarta Timur,0.0,2018-10-08
+2018,41,Jakarta Utara,0.0,2018-10-08
+2018,41,Kab. Kep. Seribu,0.0,2018-10-08
+2018,42,Jakarta Barat,0.0,2018-10-15
+2018,42,Jakarta Pusat,4.0,2018-10-15
+2018,42,Jakarta Selatan,2.0,2018-10-15
+2018,42,Jakarta Timur,0.0,2018-10-15
+2018,42,Jakarta Utara,0.0,2018-10-15
+2018,42,Kab. Kep. Seribu,0.0,2018-10-15
+2018,43,Jakarta Barat,1.0,2018-10-22
+2018,43,Jakarta Pusat,3.0,2018-10-22
+2018,43,Jakarta Selatan,5.0,2018-10-22
+2018,43,Jakarta Timur,0.0,2018-10-22
+2018,43,Jakarta Utara,0.0,2018-10-22
+2018,43,Kab. Kep. Seribu,0.0,2018-10-22
+2018,44,Jakarta Barat,0.0,2018-10-29
+2018,44,Jakarta Pusat,7.0,2018-10-29
+2018,44,Jakarta Selatan,2.0,2018-10-29
+2018,44,Jakarta Timur,0.0,2018-10-29
+2018,44,Jakarta Utara,0.0,2018-10-29
+2018,44,Kab. Kep. Seribu,0.0,2018-10-29
+2018,45,Jakarta Barat,0.0,2018-11-05
+2018,45,Jakarta Pusat,6.0,2018-11-05
+2018,45,Jakarta Selatan,2.0,2018-11-05
+2018,45,Jakarta Timur,0.0,2018-11-05
+2018,45,Jakarta Utara,0.0,2018-11-05
+2018,45,Kab. Kep. Seribu,0.0,2018-11-05
+2018,46,Jakarta Barat,1.0,2018-11-12
+2018,46,Jakarta Pusat,3.0,2018-11-12
+2018,46,Jakarta Selatan,4.0,2018-11-12
+2018,46,Jakarta Timur,0.0,2018-11-12
+2018,46,Jakarta Utara,0.0,2018-11-12
+2018,46,Kab. Kep. Seribu,0.0,2018-11-12
+2018,47,Jakarta Barat,0.0,2018-11-19
+2018,47,Jakarta Pusat,6.0,2018-11-19
+2018,47,Jakarta Selatan,4.0,2018-11-19
+2018,47,Jakarta Timur,0.0,2018-11-19
+2018,47,Jakarta Utara,0.0,2018-11-19
+2018,47,Kab. Kep. Seribu,0.0,2018-11-19
+2018,48,Jakarta Barat,1.0,2018-11-26
+2018,48,Jakarta Pusat,9.0,2018-11-26
+2018,48,Jakarta Selatan,6.0,2018-11-26
+2018,48,Jakarta Timur,0.0,2018-11-26
+2018,48,Jakarta Utara,0.0,2018-11-26
+2018,48,Kab. Kep. Seribu,0.0,2018-11-26
+2018,49,Jakarta Barat,2.0,2018-12-03
+2018,49,Jakarta Pusat,8.0,2018-12-03
+2018,49,Jakarta Selatan,1.0,2018-12-03
+2018,49,Jakarta Timur,1.0,2018-12-03
+2018,49,Jakarta Utara,0.0,2018-12-03
+2018,49,Kab. Kep. Seribu,0.0,2018-12-03
+2018,50,Jakarta Barat,2.0,2018-12-10
+2018,50,Jakarta Pusat,6.0,2018-12-10
+2018,50,Jakarta Selatan,7.0,2018-12-10
+2018,50,Jakarta Timur,0.0,2018-12-10
+2018,50,Jakarta Utara,0.0,2018-12-10
+2018,50,Kab. Kep. Seribu,0.0,2018-12-10
+2018,51,Jakarta Barat,1.0,2018-12-17
+2018,51,Jakarta Pusat,5.0,2018-12-17
+2018,51,Jakarta Selatan,1.0,2018-12-17
+2018,51,Jakarta Timur,4.0,2018-12-17
+2018,51,Jakarta Utara,0.0,2018-12-17
+2018,51,Kab. Kep. Seribu,0.0,2018-12-17
+2018,52,Jakarta Barat,0.0,2018-12-24
+2018,52,Jakarta Pusat,1.0,2018-12-24
+2018,52,Jakarta Selatan,4.0,2018-12-24
+2018,52,Jakarta Timur,0.0,2018-12-24
+2018,52,Jakarta Utara,0.0,2018-12-24
+2018,52,Kab. Kep. Seribu,0.0,2018-12-24
+2018,53,Jakarta Barat,0.0,2018-12-31
+2018,53,Jakarta Pusat,0.0,2018-12-31
+2018,53,Jakarta Selatan,0.0,2018-12-31
+2018,53,Jakarta Timur,0.0,2018-12-31
+2018,53,Jakarta Utara,0.0,2018-12-31
+2018,53,Kab. Kep. Seribu,0.0,2018-12-31
+2019,1,Jakarta Barat,3.0,2019-01-01
+2019,1,Jakarta Pusat,3.0,2019-01-01
+2019,1,Jakarta Selatan,0.0,2019-01-01
+2019,1,Jakarta Timur,0.0,2019-01-01
+2019,1,Jakarta Utara,0.0,2019-01-01
+2019,1,Kab. Kep. Seribu,0.0,2019-01-01
+2019,2,Jakarta Barat,7.0,2019-01-08
+2019,2,Jakarta Pusat,2.0,2019-01-08
+2019,2,Jakarta Selatan,2.0,2019-01-08
+2019,2,Jakarta Timur,0.0,2019-01-08
+2019,2,Jakarta Utara,0.0,2019-01-08
+2019,2,Kab. Kep. Seribu,0.0,2019-01-08
+2019,3,Jakarta Barat,1.0,2019-01-15
+2019,3,Jakarta Pusat,4.0,2019-01-15
+2019,3,Jakarta Selatan,9.0,2019-01-15
+2019,3,Jakarta Timur,1.0,2019-01-15
+2019,3,Jakarta Utara,0.0,2019-01-15
+2019,3,Kab. Kep. Seribu,0.0,2019-01-15
+2019,4,Jakarta Barat,4.0,2019-01-22
+2019,4,Jakarta Pusat,4.0,2019-01-22
+2019,4,Jakarta Selatan,12.0,2019-01-22
+2019,4,Jakarta Timur,6.0,2019-01-22
+2019,4,Jakarta Utara,0.0,2019-01-22
+2019,4,Kab. Kep. Seribu,0.0,2019-01-22
+2019,5,Jakarta Barat,8.0,2019-01-29
+2019,5,Jakarta Pusat,10.0,2019-01-29
+2019,5,Jakarta Selatan,4.0,2019-01-29
+2019,5,Jakarta Timur,4.0,2019-01-29
+2019,5,Jakarta Utara,0.0,2019-01-29
+2019,5,Kab. Kep. Seribu,0.0,2019-01-29
+2019,6,Jakarta Barat,3.0,2019-02-05
+2019,6,Jakarta Pusat,6.0,2019-02-05
+2019,6,Jakarta Selatan,19.0,2019-02-05
+2019,6,Jakarta Timur,3.0,2019-02-05
+2019,6,Jakarta Utara,0.0,2019-02-05
+2019,6,Kab. Kep. Seribu,0.0,2019-02-05
+2019,7,Jakarta Barat,12.0,2019-02-12
+2019,7,Jakarta Pusat,11.0,2019-02-12
+2019,7,Jakarta Selatan,35.0,2019-02-12
+2019,7,Jakarta Timur,6.0,2019-02-12
+2019,7,Jakarta Utara,0.0,2019-02-12
+2019,7,Kab. Kep. Seribu,0.0,2019-02-12
+2019,8,Jakarta Barat,9.0,2019-02-19
+2019,8,Jakarta Pusat,30.0,2019-02-19
+2019,8,Jakarta Selatan,42.0,2019-02-19
+2019,8,Jakarta Timur,13.0,2019-02-19
+2019,8,Jakarta Utara,0.0,2019-02-19
+2019,8,Kab. Kep. Seribu,0.0,2019-02-19
+2019,9,Jakarta Barat,7.0,2019-02-26
+2019,9,Jakarta Pusat,16.0,2019-02-26
+2019,9,Jakarta Selatan,28.0,2019-02-26
+2019,9,Jakarta Timur,21.0,2019-02-26
+2019,9,Jakarta Utara,0.0,2019-02-26
+2019,9,Kab. Kep. Seribu,0.0,2019-02-26
+2019,10,Jakarta Barat,2.0,2019-03-05
+2019,10,Jakarta Pusat,42.0,2019-03-05
+2019,10,Jakarta Selatan,5.0,2019-03-05
+2019,10,Jakarta Timur,8.0,2019-03-05
+2019,10,Jakarta Utara,0.0,2019-03-05
+2019,10,Kab. Kep. Seribu,0.0,2019-03-05
+2019,11,Jakarta Barat,5.0,2019-03-12
+2019,11,Jakarta Pusat,52.0,2019-03-12
+2019,11,Jakarta Selatan,12.0,2019-03-12
+2019,11,Jakarta Timur,7.0,2019-03-12
+2019,11,Jakarta Utara,0.0,2019-03-12
+2019,11,Kab. Kep. Seribu,0.0,2019-03-12
+2019,12,Jakarta Barat,5.0,2019-03-19
+2019,12,Jakarta Pusat,4.0,2019-03-19
+2019,12,Jakarta Selatan,0.0,2019-03-19
+2019,12,Jakarta Timur,19.0,2019-03-19
+2019,12,Jakarta Utara,0.0,2019-03-19
+2019,12,Kab. Kep. Seribu,0.0,2019-03-19
+2019,13,Jakarta Barat,3.0,2019-03-26
+2019,13,Jakarta Pusat,1.0,2019-03-26
+2019,13,Jakarta Selatan,8.0,2019-03-26
+2019,13,Jakarta Timur,21.0,2019-03-26
+2019,13,Jakarta Utara,0.0,2019-03-26
+2019,13,Kab. Kep. Seribu,0.0,2019-03-26
+2019,14,Jakarta Barat,16.0,2019-04-02
+2019,14,Jakarta Pusat,3.0,2019-04-02
+2019,14,Jakarta Selatan,14.0,2019-04-02
+2019,14,Jakarta Timur,25.0,2019-04-02
+2019,14,Jakarta Utara,0.0,2019-04-02
+2019,14,Kab. Kep. Seribu,0.0,2019-04-02
+2019,15,Jakarta Barat,15.0,2019-04-09
+2019,15,Jakarta Pusat,0.0,2019-04-09
+2019,15,Jakarta Selatan,20.0,2019-04-09
+2019,15,Jakarta Timur,21.0,2019-04-09
+2019,15,Jakarta Utara,0.0,2019-04-09
+2019,15,Kab. Kep. Seribu,0.0,2019-04-09
+2019,16,Jakarta Barat,7.0,2019-04-16
+2019,16,Jakarta Pusat,2.0,2019-04-16
+2019,16,Jakarta Selatan,8.0,2019-04-16
+2019,16,Jakarta Timur,24.0,2019-04-16
+2019,16,Jakarta Utara,0.0,2019-04-16
+2019,16,Kab. Kep. Seribu,0.0,2019-04-16
+2019,17,Jakarta Barat,4.0,2019-04-23
+2019,17,Jakarta Pusat,8.0,2019-04-23
+2019,17,Jakarta Selatan,9.0,2019-04-23
+2019,17,Jakarta Timur,26.0,2019-04-23
+2019,17,Jakarta Utara,0.0,2019-04-23
+2019,17,Kab. Kep. Seribu,0.0,2019-04-23
+2019,18,Jakarta Barat,3.0,2019-04-30
+2019,18,Jakarta Pusat,9.0,2019-04-30
+2019,18,Jakarta Selatan,15.0,2019-04-30
+2019,18,Jakarta Timur,18.0,2019-04-30
+2019,18,Jakarta Utara,0.0,2019-04-30
+2019,18,Kab. Kep. Seribu,0.0,2019-04-30
+2019,19,Jakarta Barat,9.0,2019-05-07
+2019,19,Jakarta Pusat,3.0,2019-05-07
+2019,19,Jakarta Selatan,13.0,2019-05-07
+2019,19,Jakarta Timur,38.0,2019-05-07
+2019,19,Jakarta Utara,0.0,2019-05-07
+2019,19,Kab. Kep. Seribu,0.0,2019-05-07
+2019,20,Jakarta Barat,8.0,2019-05-14
+2019,20,Jakarta Pusat,32.0,2019-05-14
+2019,20,Jakarta Selatan,16.0,2019-05-14
+2019,20,Jakarta Timur,36.0,2019-05-14
+2019,20,Jakarta Utara,0.0,2019-05-14
+2019,20,Kab. Kep. Seribu,0.0,2019-05-14
+2019,21,Jakarta Barat,12.0,2019-05-21
+2019,21,Jakarta Pusat,9.0,2019-05-21
+2019,21,Jakarta Selatan,12.0,2019-05-21
+2019,21,Jakarta Timur,37.0,2019-05-21
+2019,21,Jakarta Utara,0.0,2019-05-21
+2019,21,Kab. Kep. Seribu,0.0,2019-05-21
+2019,22,Jakarta Barat,7.0,2019-05-28
+2019,22,Jakarta Pusat,10.0,2019-05-28
+2019,22,Jakarta Selatan,20.0,2019-05-28
+2019,22,Jakarta Timur,20.0,2019-05-28
+2019,22,Jakarta Utara,0.0,2019-05-28
+2019,22,Kab. Kep. Seribu,0.0,2019-05-28
+2019,23,Jakarta Barat,10.0,2019-06-04
+2019,23,Jakarta Pusat,0.0,2019-06-04
+2019,23,Jakarta Selatan,2.0,2019-06-04
+2019,23,Jakarta Timur,9.0,2019-06-04
+2019,23,Jakarta Utara,0.0,2019-06-04
+2019,23,Kab. Kep. Seribu,0.0,2019-06-04
+2019,24,Jakarta Barat,4.0,2019-06-11
+2019,24,Jakarta Pusat,19.0,2019-06-11
+2019,24,Jakarta Selatan,25.0,2019-06-11
+2019,24,Jakarta Timur,8.0,2019-06-11
+2019,24,Jakarta Utara,0.0,2019-06-11
+2019,24,Kab. Kep. Seribu,0.0,2019-06-11
+2019,25,Jakarta Barat,4.0,2019-06-18
+2019,25,Jakarta Pusat,7.0,2019-06-18
+2019,25,Jakarta Selatan,10.0,2019-06-18
+2019,25,Jakarta Timur,11.0,2019-06-18
+2019,25,Jakarta Utara,0.0,2019-06-18
+2019,25,Kab. Kep. Seribu,0.0,2019-06-18
+2019,26,Jakarta Barat,2.0,2019-06-25
+2019,26,Jakarta Pusat,0.0,2019-06-25
+2019,26,Jakarta Selatan,13.0,2019-06-25
+2019,26,Jakarta Timur,15.0,2019-06-25
+2019,26,Jakarta Utara,0.0,2019-06-25
+2019,26,Kab. Kep. Seribu,0.0,2019-06-25
+2019,27,Jakarta Barat,2.0,2019-07-02
+2019,27,Jakarta Pusat,1.0,2019-07-02
+2019,27,Jakarta Selatan,10.0,2019-07-02
+2019,27,Jakarta Timur,8.0,2019-07-02
+2019,27,Jakarta Utara,0.0,2019-07-02
+2019,27,Kab. Kep. Seribu,0.0,2019-07-02
+2019,28,Jakarta Barat,4.0,2019-07-09
+2019,28,Jakarta Pusat,7.0,2019-07-09
+2019,28,Jakarta Selatan,6.0,2019-07-09
+2019,28,Jakarta Timur,8.0,2019-07-09
+2019,28,Jakarta Utara,0.0,2019-07-09
+2019,28,Kab. Kep. Seribu,0.0,2019-07-09
+2019,29,Jakarta Barat,7.0,2019-07-16
+2019,29,Jakarta Pusat,2.0,2019-07-16
+2019,29,Jakarta Selatan,4.0,2019-07-16
+2019,29,Jakarta Timur,6.0,2019-07-16
+2019,29,Jakarta Utara,0.0,2019-07-16
+2019,29,Kab. Kep. Seribu,0.0,2019-07-16
+2019,30,Jakarta Barat,2.0,2019-07-23
+2019,30,Jakarta Pusat,2.0,2019-07-23
+2019,30,Jakarta Selatan,8.0,2019-07-23
+2019,30,Jakarta Timur,2.0,2019-07-23
+2019,30,Jakarta Utara,0.0,2019-07-23
+2019,30,Kab. Kep. Seribu,0.0,2019-07-23
+2019,31,Jakarta Barat,3.0,2019-07-30
+2019,31,Jakarta Pusat,4.0,2019-07-30
+2019,31,Jakarta Selatan,9.0,2019-07-30
+2019,31,Jakarta Timur,5.0,2019-07-30
+2019,31,Jakarta Utara,0.0,2019-07-30
+2019,31,Kab. Kep. Seribu,0.0,2019-07-30
+2019,32,Jakarta Barat,2.0,2019-08-06
+2019,32,Jakarta Pusat,0.0,2019-08-06
+2019,32,Jakarta Selatan,8.0,2019-08-06
+2019,32,Jakarta Timur,1.0,2019-08-06
+2019,32,Jakarta Utara,0.0,2019-08-06
+2019,32,Kab. Kep. Seribu,0.0,2019-08-06
+2019,33,Jakarta Barat,2.0,2019-08-13
+2019,33,Jakarta Pusat,1.0,2019-08-13
+2019,33,Jakarta Selatan,6.0,2019-08-13
+2019,33,Jakarta Timur,1.0,2019-08-13
+2019,33,Jakarta Utara,0.0,2019-08-13
+2019,33,Kab. Kep. Seribu,0.0,2019-08-13
+2019,34,Jakarta Barat,0.0,2019-08-20
+2019,34,Jakarta Pusat,1.0,2019-08-20
+2019,34,Jakarta Selatan,3.0,2019-08-20
+2019,34,Jakarta Timur,0.0,2019-08-20
+2019,34,Jakarta Utara,0.0,2019-08-20
+2019,34,Kab. Kep. Seribu,0.0,2019-08-20
+2019,35,Jakarta Barat,2.0,2019-08-27
+2019,35,Jakarta Pusat,2.0,2019-08-27
+2019,35,Jakarta Selatan,0.0,2019-08-27
+2019,35,Jakarta Timur,3.0,2019-08-27
+2019,35,Jakarta Utara,0.0,2019-08-27
+2019,35,Kab. Kep. Seribu,0.0,2019-08-27
+2019,36,Jakarta Barat,1.0,2019-09-03
+2019,36,Jakarta Pusat,1.0,2019-09-03
+2019,36,Jakarta Selatan,2.0,2019-09-03
+2019,36,Jakarta Timur,2.0,2019-09-03
+2019,36,Jakarta Utara,0.0,2019-09-03
+2019,36,Kab. Kep. Seribu,0.0,2019-09-03
+2019,37,Jakarta Barat,0.0,2019-09-10
+2019,37,Jakarta Pusat,0.0,2019-09-10
+2019,37,Jakarta Selatan,2.0,2019-09-10
+2019,37,Jakarta Timur,2.0,2019-09-10
+2019,37,Jakarta Utara,0.0,2019-09-10
+2019,37,Kab. Kep. Seribu,0.0,2019-09-10
+2019,38,Jakarta Barat,0.0,2019-09-17
+2019,38,Jakarta Pusat,0.0,2019-09-17
+2019,38,Jakarta Selatan,6.0,2019-09-17
+2019,38,Jakarta Timur,1.0,2019-09-17
+2019,38,Jakarta Utara,0.0,2019-09-17
+2019,38,Kab. Kep. Seribu,0.0,2019-09-17
+2019,39,Jakarta Barat,2.0,2019-09-24
+2019,39,Jakarta Pusat,0.0,2019-09-24
+2019,39,Jakarta Selatan,3.0,2019-09-24
+2019,39,Jakarta Timur,5.0,2019-09-24
+2019,39,Jakarta Utara,0.0,2019-09-24
+2019,39,Kab. Kep. Seribu,0.0,2019-09-24
+2019,40,Jakarta Barat,1.0,2019-10-01
+2019,40,Jakarta Pusat,0.0,2019-10-01
+2019,40,Jakarta Selatan,4.0,2019-10-01
+2019,40,Jakarta Timur,7.0,2019-10-01
+2019,40,Jakarta Utara,0.0,2019-10-01
+2019,40,Kab. Kep. Seribu,0.0,2019-10-01
+2019,41,Jakarta Barat,0.0,2019-10-08
+2019,41,Jakarta Pusat,1.0,2019-10-08
+2019,41,Jakarta Selatan,4.0,2019-10-08
+2019,41,Jakarta Timur,1.0,2019-10-08
+2019,41,Jakarta Utara,0.0,2019-10-08
+2019,41,Kab. Kep. Seribu,0.0,2019-10-08
+2019,42,Jakarta Barat,0.0,2019-10-15
+2019,42,Jakarta Pusat,1.0,2019-10-15
+2019,42,Jakarta Selatan,4.0,2019-10-15
+2019,42,Jakarta Timur,4.0,2019-10-15
+2019,42,Jakarta Utara,0.0,2019-10-15
+2019,42,Kab. Kep. Seribu,0.0,2019-10-15
+2019,43,Jakarta Barat,0.0,2019-10-22
+2019,43,Jakarta Pusat,3.0,2019-10-22
+2019,43,Jakarta Selatan,1.0,2019-10-22
+2019,43,Jakarta Timur,2.0,2019-10-22
+2019,43,Jakarta Utara,0.0,2019-10-22
+2019,43,Kab. Kep. Seribu,0.0,2019-10-22
+2019,44,Jakarta Barat,0.0,2019-10-29
+2019,44,Jakarta Pusat,1.0,2019-10-29
+2019,44,Jakarta Selatan,4.0,2019-10-29
+2019,44,Jakarta Timur,1.0,2019-10-29
+2019,44,Jakarta Utara,0.0,2019-10-29
+2019,44,Kab. Kep. Seribu,0.0,2019-10-29
+2019,45,Jakarta Barat,0.0,2019-11-05
+2019,45,Jakarta Pusat,3.0,2019-11-05
+2019,45,Jakarta Selatan,3.0,2019-11-05
+2019,45,Jakarta Timur,2.0,2019-11-05
+2019,45,Jakarta Utara,0.0,2019-11-05
+2019,45,Kab. Kep. Seribu,0.0,2019-11-05
+2019,46,Jakarta Barat,1.0,2019-11-12
+2019,46,Jakarta Pusat,1.0,2019-11-12
+2019,46,Jakarta Selatan,1.0,2019-11-12
+2019,46,Jakarta Timur,8.0,2019-11-12
+2019,46,Jakarta Utara,0.0,2019-11-12
+2019,46,Kab. Kep. Seribu,0.0,2019-11-12
+2019,47,Jakarta Barat,0.0,2019-11-19
+2019,47,Jakarta Pusat,0.0,2019-11-19
+2019,47,Jakarta Selatan,3.0,2019-11-19
+2019,47,Jakarta Timur,2.0,2019-11-19
+2019,47,Jakarta Utara,0.0,2019-11-19
+2019,47,Kab. Kep. Seribu,0.0,2019-11-19
+2019,48,Jakarta Barat,2.0,2019-11-26
+2019,48,Jakarta Pusat,0.0,2019-11-26
+2019,48,Jakarta Selatan,3.0,2019-11-26
+2019,48,Jakarta Timur,1.0,2019-11-26
+2019,48,Jakarta Utara,0.0,2019-11-26
+2019,48,Kab. Kep. Seribu,1.0,2019-11-26
+2019,49,Jakarta Barat,0.0,2019-12-03
+2019,49,Jakarta Pusat,1.0,2019-12-03
+2019,49,Jakarta Selatan,2.0,2019-12-03
+2019,49,Jakarta Timur,2.0,2019-12-03
+2019,49,Jakarta Utara,0.0,2019-12-03
+2019,49,Kab. Kep. Seribu,0.0,2019-12-03
+2019,50,Jakarta Barat,3.0,2019-12-10
+2019,50,Jakarta Pusat,10.0,2019-12-10
+2019,50,Jakarta Selatan,1.0,2019-12-10
+2019,50,Jakarta Timur,3.0,2019-12-10
+2019,50,Jakarta Utara,0.0,2019-12-10
+2019,50,Kab. Kep. Seribu,2.0,2019-12-10
+2019,51,Jakarta Barat,2.0,2019-12-17
+2019,51,Jakarta Pusat,0.0,2019-12-17
+2019,51,Jakarta Selatan,2.0,2019-12-17
+2019,51,Jakarta Timur,1.0,2019-12-17
+2019,51,Jakarta Utara,0.0,2019-12-17
+2019,51,Kab. Kep. Seribu,0.0,2019-12-17
+2019,52,Jakarta Barat,0.0,2019-12-24
+2019,52,Jakarta Pusat,1.0,2019-12-24
+2019,52,Jakarta Selatan,5.0,2019-12-24
+2019,52,Jakarta Timur,5.0,2019-12-24
+2019,52,Jakarta Utara,0.0,2019-12-24
+2019,52,Kab. Kep. Seribu,0.0,2019-12-24
+2019,53,Jakarta Barat,0.0,2019-12-31
+2019,53,Jakarta Pusat,0.0,2019-12-31
+2019,53,Jakarta Selatan,3.0,2019-12-31
+2019,53,Jakarta Timur,0.0,2019-12-31
+2019,53,Jakarta Utara,0.0,2019-12-31
+2019,53,Kab. Kep. Seribu,0.0,2019-12-31
+2020,1,Jakarta Barat,1.0,2020-01-01
+2020,1,Jakarta Pusat,5.0,2020-01-01
+2020,1,Jakarta Selatan,5.0,2020-01-01
+2020,1,Jakarta Timur,2.0,2020-01-01
+2020,1,Jakarta Utara,0.0,2020-01-01
+2020,1,Kab. Kep. Seribu,0.0,2020-01-01
+2020,2,Jakarta Barat,2.0,2020-01-08
+2020,2,Jakarta Pusat,0.0,2020-01-08
+2020,2,Jakarta Selatan,6.0,2020-01-08
+2020,2,Jakarta Timur,7.0,2020-01-08
+2020,2,Jakarta Utara,0.0,2020-01-08
+2020,2,Kab. Kep. Seribu,0.0,2020-01-08
+2020,3,Jakarta Barat,1.0,2020-01-15
+2020,3,Jakarta Pusat,2.0,2020-01-15
+2020,3,Jakarta Selatan,14.0,2020-01-15
+2020,3,Jakarta Timur,3.0,2020-01-15
+2020,3,Jakarta Utara,0.0,2020-01-15
+2020,3,Kab. Kep. Seribu,2.0,2020-01-15
+2020,4,Jakarta Barat,2.0,2020-01-22
+2020,4,Jakarta Pusat,2.0,2020-01-22
+2020,4,Jakarta Selatan,17.0,2020-01-22
+2020,4,Jakarta Timur,3.0,2020-01-22
+2020,4,Jakarta Utara,0.0,2020-01-22
+2020,4,Kab. Kep. Seribu,3.0,2020-01-22
+2020,5,Jakarta Barat,11.0,2020-01-29
+2020,5,Jakarta Pusat,4.0,2020-01-29
+2020,5,Jakarta Selatan,39.0,2020-01-29
+2020,5,Jakarta Timur,7.0,2020-01-29
+2020,5,Jakarta Utara,0.0,2020-01-29
+2020,5,Kab. Kep. Seribu,2.0,2020-01-29
+2020,6,Jakarta Barat,10.0,2020-02-05
+2020,6,Jakarta Pusat,0.0,2020-02-05
+2020,6,Jakarta Selatan,14.0,2020-02-05
+2020,6,Jakarta Timur,13.0,2020-02-05
+2020,6,Jakarta Utara,0.0,2020-02-05
+2020,6,Kab. Kep. Seribu,1.0,2020-02-05
+2020,7,Jakarta Barat,2.0,2020-02-12
+2020,7,Jakarta Pusat,3.0,2020-02-12
+2020,7,Jakarta Selatan,61.0,2020-02-12
+2020,7,Jakarta Timur,0.0,2020-02-12
+2020,7,Jakarta Utara,0.0,2020-02-12
+2020,7,Kab. Kep. Seribu,2.0,2020-02-12
+2020,8,Jakarta Barat,14.0,2020-02-19
+2020,8,Jakarta Pusat,0.0,2020-02-19
+2020,8,Jakarta Selatan,28.0,2020-02-19
+2020,8,Jakarta Timur,11.0,2020-02-19
+2020,8,Jakarta Utara,1.0,2020-02-19
+2020,8,Kab. Kep. Seribu,1.0,2020-02-19
+2020,9,Jakarta Barat,6.0,2020-02-26
+2020,9,Jakarta Pusat,0.0,2020-02-26
+2020,9,Jakarta Selatan,37.0,2020-02-26
+2020,9,Jakarta Timur,1.0,2020-02-26
+2020,9,Jakarta Utara,0.0,2020-02-26
+2020,9,Kab. Kep. Seribu,1.0,2020-02-26
+2020,10,Jakarta Barat,13.0,2020-03-04
+2020,10,Jakarta Pusat,2.0,2020-03-04
+2020,10,Jakarta Selatan,53.0,2020-03-04
+2020,10,Jakarta Timur,12.0,2020-03-04
+2020,10,Jakarta Utara,1.0,2020-03-04
+2020,10,Kab. Kep. Seribu,0.0,2020-03-04
+2020,11,Jakarta Barat,7.0,2020-03-11
+2020,11,Jakarta Pusat,15.0,2020-03-11
+2020,11,Jakarta Selatan,63.0,2020-03-11
+2020,11,Jakarta Timur,39.0,2020-03-11
+2020,11,Jakarta Utara,1.0,2020-03-11
+2020,11,Kab. Kep. Seribu,1.0,2020-03-11
+2020,12,Jakarta Barat,3.0,2020-03-18
+2020,12,Jakarta Pusat,34.0,2020-03-18
+2020,12,Jakarta Selatan,39.0,2020-03-18
+2020,12,Jakarta Timur,35.0,2020-03-18
+2020,12,Jakarta Utara,0.0,2020-03-18
+2020,12,Kab. Kep. Seribu,3.0,2020-03-18
+2020,13,Jakarta Barat,3.0,2020-03-25
+2020,13,Jakarta Pusat,11.0,2020-03-25
+2020,13,Jakarta Selatan,10.0,2020-03-25
+2020,13,Jakarta Timur,29.0,2020-03-25
+2020,13,Jakarta Utara,0.0,2020-03-25
+2020,13,Kab. Kep. Seribu,0.0,2020-03-25
+2020,14,Jakarta Barat,1.0,2020-04-01
+2020,14,Jakarta Pusat,30.0,2020-04-01
+2020,14,Jakarta Selatan,27.0,2020-04-01
+2020,14,Jakarta Timur,22.0,2020-04-01
+2020,14,Jakarta Utara,0.0,2020-04-01
+2020,14,Kab. Kep. Seribu,0.0,2020-04-01
+2020,15,Jakarta Barat,4.0,2020-04-08
+2020,15,Jakarta Pusat,32.0,2020-04-08
+2020,15,Jakarta Selatan,11.0,2020-04-08
+2020,15,Jakarta Timur,16.0,2020-04-08
+2020,15,Jakarta Utara,0.0,2020-04-08
+2020,15,Kab. Kep. Seribu,0.0,2020-04-08
+2020,16,Jakarta Barat,6.0,2020-04-15
+2020,16,Jakarta Pusat,19.0,2020-04-15
+2020,16,Jakarta Selatan,10.0,2020-04-15
+2020,16,Jakarta Timur,15.0,2020-04-15
+2020,16,Jakarta Utara,0.0,2020-04-15
+2020,16,Kab. Kep. Seribu,0.0,2020-04-15
+2020,17,Jakarta Barat,9.0,2020-04-22
+2020,17,Jakarta Pusat,23.0,2020-04-22
+2020,17,Jakarta Selatan,54.0,2020-04-22
+2020,17,Jakarta Timur,23.0,2020-04-22
+2020,17,Jakarta Utara,1.0,2020-04-22
+2020,17,Kab. Kep. Seribu,0.0,2020-04-22
+2020,18,Jakarta Barat,3.0,2020-04-29
+2020,18,Jakarta Pusat,14.0,2020-04-29
+2020,18,Jakarta Selatan,4.0,2020-04-29
+2020,18,Jakarta Timur,21.0,2020-04-29
+2020,18,Jakarta Utara,0.0,2020-04-29
+2020,18,Kab. Kep. Seribu,0.0,2020-04-29
+2020,19,Jakarta Barat,1.0,2020-05-06
+2020,19,Jakarta Pusat,18.0,2020-05-06
+2020,19,Jakarta Selatan,6.0,2020-05-06
+2020,19,Jakarta Timur,17.0,2020-05-06
+2020,19,Jakarta Utara,0.0,2020-05-06
+2020,19,Kab. Kep. Seribu,0.0,2020-05-06
+2020,20,Jakarta Barat,2.0,2020-05-13
+2020,20,Jakarta Pusat,15.0,2020-05-13
+2020,20,Jakarta Selatan,26.0,2020-05-13
+2020,20,Jakarta Timur,7.0,2020-05-13
+2020,20,Jakarta Utara,0.0,2020-05-13
+2020,20,Kab. Kep. Seribu,0.0,2020-05-13
+2020,21,Jakarta Barat,2.0,2020-05-20
+2020,21,Jakarta Pusat,19.0,2020-05-20
+2020,21,Jakarta Selatan,2.0,2020-05-20
+2020,21,Jakarta Timur,7.0,2020-05-20
+2020,21,Jakarta Utara,0.0,2020-05-20
+2020,21,Kab. Kep. Seribu,0.0,2020-05-20
+2020,22,Jakarta Barat,0.0,2020-05-27
+2020,22,Jakarta Pusat,13.0,2020-05-27
+2020,22,Jakarta Selatan,1.0,2020-05-27
+2020,22,Jakarta Timur,7.0,2020-05-27
+2020,22,Jakarta Utara,0.0,2020-05-27
+2020,22,Kab. Kep. Seribu,0.0,2020-05-27
+2020,23,Jakarta Barat,1.0,2020-06-03
+2020,23,Jakarta Pusat,6.0,2020-06-03
+2020,23,Jakarta Selatan,8.0,2020-06-03
+2020,23,Jakarta Timur,2.0,2020-06-03
+2020,23,Jakarta Utara,0.0,2020-06-03
+2020,23,Kab. Kep. Seribu,0.0,2020-06-03
+2020,24,Jakarta Barat,1.0,2020-06-10
+2020,24,Jakarta Pusat,2.0,2020-06-10
+2020,24,Jakarta Selatan,7.0,2020-06-10
+2020,24,Jakarta Timur,1.0,2020-06-10
+2020,24,Jakarta Utara,0.0,2020-06-10
+2020,24,Kab. Kep. Seribu,0.0,2020-06-10
+2020,25,Jakarta Barat,3.0,2020-06-17
+2020,25,Jakarta Pusat,1.0,2020-06-17
+2020,25,Jakarta Selatan,18.0,2020-06-17
+2020,25,Jakarta Timur,1.0,2020-06-17
+2020,25,Jakarta Utara,0.0,2020-06-17
+2020,25,Kab. Kep. Seribu,0.0,2020-06-17
+2020,26,Jakarta Barat,0.0,2020-06-24
+2020,26,Jakarta Pusat,3.0,2020-06-24
+2020,26,Jakarta Selatan,10.0,2020-06-24
+2020,26,Jakarta Timur,0.0,2020-06-24
+2020,26,Jakarta Utara,0.0,2020-06-24
+2020,26,Kab. Kep. Seribu,0.0,2020-06-24
+2020,27,Jakarta Barat,0.0,2020-07-01
+2020,27,Jakarta Pusat,2.0,2020-07-01
+2020,27,Jakarta Selatan,1.0,2020-07-01
+2020,27,Jakarta Timur,1.0,2020-07-01
+2020,27,Jakarta Utara,0.0,2020-07-01
+2020,27,Kab. Kep. Seribu,0.0,2020-07-01
+2020,28,Jakarta Barat,0.0,2020-07-08
+2020,28,Jakarta Pusat,3.0,2020-07-08
+2020,28,Jakarta Selatan,5.0,2020-07-08
+2020,28,Jakarta Timur,1.0,2020-07-08
+2020,28,Jakarta Utara,0.0,2020-07-08
+2020,28,Kab. Kep. Seribu,0.0,2020-07-08
+2020,29,Jakarta Barat,0.0,2020-07-15
+2020,29,Jakarta Pusat,1.0,2020-07-15
+2020,29,Jakarta Selatan,5.0,2020-07-15
+2020,29,Jakarta Timur,2.0,2020-07-15
+2020,29,Jakarta Utara,0.0,2020-07-15
+2020,29,Kab. Kep. Seribu,0.0,2020-07-15
+2020,30,Jakarta Barat,0.0,2020-07-22
+2020,30,Jakarta Pusat,0.0,2020-07-22
+2020,30,Jakarta Selatan,10.0,2020-07-22
+2020,30,Jakarta Timur,2.0,2020-07-22
+2020,30,Jakarta Utara,0.0,2020-07-22
+2020,30,Kab. Kep. Seribu,0.0,2020-07-22
+2020,31,Jakarta Barat,0.0,2020-07-29
+2020,31,Jakarta Pusat,1.0,2020-07-29
+2020,31,Jakarta Selatan,1.0,2020-07-29
+2020,31,Jakarta Timur,0.0,2020-07-29
+2020,31,Jakarta Utara,0.0,2020-07-29
+2020,31,Kab. Kep. Seribu,0.0,2020-07-29
+2020,32,Jakarta Barat,0.0,2020-08-05
+2020,32,Jakarta Pusat,2.0,2020-08-05
+2020,32,Jakarta Selatan,3.0,2020-08-05
+2020,32,Jakarta Timur,0.0,2020-08-05
+2020,32,Jakarta Utara,0.0,2020-08-05
+2020,32,Kab. Kep. Seribu,0.0,2020-08-05
+2020,33,Jakarta Barat,0.0,2020-08-12
+2020,33,Jakarta Pusat,4.0,2020-08-12
+2020,33,Jakarta Selatan,4.0,2020-08-12
+2020,33,Jakarta Timur,0.0,2020-08-12
+2020,33,Jakarta Utara,0.0,2020-08-12
+2020,33,Kab. Kep. Seribu,0.0,2020-08-12
+2020,34,Jakarta Barat,0.0,2020-08-19
+2020,34,Jakarta Pusat,0.0,2020-08-19
+2020,34,Jakarta Selatan,1.0,2020-08-19
+2020,34,Jakarta Timur,0.0,2020-08-19
+2020,34,Jakarta Utara,0.0,2020-08-19
+2020,34,Kab. Kep. Seribu,0.0,2020-08-19
+2020,35,Jakarta Barat,0.0,2020-08-26
+2020,35,Jakarta Pusat,3.0,2020-08-26
+2020,35,Jakarta Selatan,4.0,2020-08-26
+2020,35,Jakarta Timur,0.0,2020-08-26
+2020,35,Jakarta Utara,0.0,2020-08-26
+2020,35,Kab. Kep. Seribu,0.0,2020-08-26
+2020,36,Jakarta Barat,0.0,2020-09-02
+2020,36,Jakarta Pusat,2.0,2020-09-02
+2020,36,Jakarta Selatan,7.0,2020-09-02
+2020,36,Jakarta Timur,1.0,2020-09-02
+2020,36,Jakarta Utara,0.0,2020-09-02
+2020,36,Kab. Kep. Seribu,0.0,2020-09-02
+2020,37,Jakarta Barat,0.0,2020-09-09
+2020,37,Jakarta Pusat,0.0,2020-09-09
+2020,37,Jakarta Selatan,1.0,2020-09-09
+2020,37,Jakarta Timur,0.0,2020-09-09
+2020,37,Jakarta Utara,0.0,2020-09-09
+2020,37,Kab. Kep. Seribu,0.0,2020-09-09
+2020,38,Jakarta Barat,1.0,2020-09-16
+2020,38,Jakarta Pusat,0.0,2020-09-16
+2020,38,Jakarta Selatan,0.0,2020-09-16
+2020,38,Jakarta Timur,1.0,2020-09-16
+2020,38,Jakarta Utara,0.0,2020-09-16
+2020,38,Kab. Kep. Seribu,0.0,2020-09-16
+2020,39,Jakarta Barat,0.0,2020-09-23
+2020,39,Jakarta Pusat,1.0,2020-09-23
+2020,39,Jakarta Selatan,5.0,2020-09-23
+2020,39,Jakarta Timur,2.0,2020-09-23
+2020,39,Jakarta Utara,0.0,2020-09-23
+2020,39,Kab. Kep. Seribu,0.0,2020-09-23
+2020,40,Jakarta Barat,0.0,2020-09-30
+2020,40,Jakarta Pusat,0.0,2020-09-30
+2020,40,Jakarta Selatan,0.0,2020-09-30
+2020,40,Jakarta Timur,0.0,2020-09-30
+2020,40,Jakarta Utara,0.0,2020-09-30
+2020,40,Kab. Kep. Seribu,1.0,2020-09-30
+2020,41,Jakarta Barat,0.0,2020-10-07
+2020,41,Jakarta Pusat,1.0,2020-10-07
+2020,41,Jakarta Selatan,1.0,2020-10-07
+2020,41,Jakarta Timur,2.0,2020-10-07
+2020,41,Jakarta Utara,2.0,2020-10-07
+2020,41,Kab. Kep. Seribu,0.0,2020-10-07
+2020,42,Jakarta Barat,0.0,2020-10-14
+2020,42,Jakarta Pusat,1.0,2020-10-14
+2020,42,Jakarta Selatan,2.0,2020-10-14
+2020,42,Jakarta Timur,0.0,2020-10-14
+2020,42,Jakarta Utara,0.0,2020-10-14
+2020,42,Kab. Kep. Seribu,0.0,2020-10-14
+2020,43,Jakarta Barat,0.0,2020-10-21
+2020,43,Jakarta Pusat,0.0,2020-10-21
+2020,43,Jakarta Selatan,1.0,2020-10-21
+2020,43,Jakarta Timur,2.0,2020-10-21
+2020,43,Jakarta Utara,0.0,2020-10-21
+2020,43,Kab. Kep. Seribu,0.0,2020-10-21
+2020,44,Jakarta Barat,0.0,2020-10-28
+2020,44,Jakarta Pusat,0.0,2020-10-28
+2020,44,Jakarta Selatan,0.0,2020-10-28
+2020,44,Jakarta Timur,0.0,2020-10-28
+2020,44,Jakarta Utara,0.0,2020-10-28
+2020,44,Kab. Kep. Seribu,0.0,2020-10-28
+2020,45,Jakarta Barat,0.0,2020-11-04
+2020,45,Jakarta Pusat,2.0,2020-11-04
+2020,45,Jakarta Selatan,0.0,2020-11-04
+2020,45,Jakarta Timur,2.0,2020-11-04
+2020,45,Jakarta Utara,0.0,2020-11-04
+2020,45,Kab. Kep. Seribu,0.0,2020-11-04
+2020,46,Jakarta Barat,0.0,2020-11-11
+2020,46,Jakarta Pusat,1.0,2020-11-11
+2020,46,Jakarta Selatan,0.0,2020-11-11
+2020,46,Jakarta Timur,1.0,2020-11-11
+2020,46,Jakarta Utara,0.0,2020-11-11
+2020,46,Kab. Kep. Seribu,0.0,2020-11-11
+2020,47,Jakarta Barat,0.0,2020-11-18
+2020,47,Jakarta Pusat,1.0,2020-11-18
+2020,47,Jakarta Selatan,0.0,2020-11-18
+2020,47,Jakarta Timur,0.0,2020-11-18
+2020,47,Jakarta Utara,0.0,2020-11-18
+2020,47,Kab. Kep. Seribu,0.0,2020-11-18
+2020,48,Jakarta Barat,0.0,2020-11-25
+2020,48,Jakarta Pusat,0.0,2020-11-25
+2020,48,Jakarta Selatan,1.0,2020-11-25
+2020,48,Jakarta Timur,0.0,2020-11-25
+2020,48,Jakarta Utara,0.0,2020-11-25
+2020,48,Kab. Kep. Seribu,0.0,2020-11-25
+2020,49,Jakarta Barat,1.0,2020-12-02
+2020,49,Jakarta Pusat,1.0,2020-12-02
+2020,49,Jakarta Selatan,0.0,2020-12-02
+2020,49,Jakarta Timur,0.0,2020-12-02
+2020,49,Jakarta Utara,0.0,2020-12-02
+2020,49,Kab. Kep. Seribu,0.0,2020-12-02
+2020,50,Jakarta Barat,0.0,2020-12-09
+2020,50,Jakarta Pusat,1.0,2020-12-09
+2020,50,Jakarta Selatan,3.0,2020-12-09
+2020,50,Jakarta Timur,0.0,2020-12-09
+2020,50,Jakarta Utara,0.0,2020-12-09
+2020,50,Kab. Kep. Seribu,0.0,2020-12-09
+2020,51,Jakarta Barat,2.0,2020-12-16
+2020,51,Jakarta Pusat,1.0,2020-12-16
+2020,51,Jakarta Selatan,5.0,2020-12-16
+2020,51,Jakarta Timur,0.0,2020-12-16
+2020,51,Jakarta Utara,0.0,2020-12-16
+2020,51,Kab. Kep. Seribu,0.0,2020-12-16
+2020,52,Jakarta Barat,0.0,2020-12-23
+2020,52,Jakarta Pusat,3.0,2020-12-23
+2020,52,Jakarta Selatan,0.0,2020-12-23
+2020,52,Jakarta Timur,0.0,2020-12-23
+2020,52,Jakarta Utara,0.0,2020-12-23
+2020,52,Kab. Kep. Seribu,0.0,2020-12-23
+2020,53,Jakarta Barat,0.0,2020-12-30
+2020,53,Jakarta Pusat,0.0,2020-12-30
+2020,53,Jakarta Selatan,0.0,2020-12-30
+2020,53,Jakarta Timur,0.0,2020-12-30
+2020,53,Jakarta Utara,0.0,2020-12-30
+2020,53,Kab. Kep. Seribu,0.0,2020-12-30
+2021,1,Jakarta Barat,0.0,2021-01-01
+2021,1,Jakarta Pusat,7.0,2021-01-01
+2021,1,Jakarta Selatan,5.0,2021-01-01
+2021,1,Jakarta Timur,1.0,2021-01-01
+2021,1,Jakarta Utara,0.0,2021-01-01
+2021,1,Kab. Kep. Seribu,0.0,2021-01-01
+2021,2,Jakarta Barat,0.0,2021-01-08
+2021,2,Jakarta Pusat,1.0,2021-01-08
+2021,2,Jakarta Selatan,7.0,2021-01-08
+2021,2,Jakarta Timur,2.0,2021-01-08
+2021,2,Jakarta Utara,0.0,2021-01-08
+2021,2,Kab. Kep. Seribu,0.0,2021-01-08
+2021,3,Jakarta Barat,0.0,2021-01-15
+2021,3,Jakarta Pusat,0.0,2021-01-15
+2021,3,Jakarta Selatan,5.0,2021-01-15
+2021,3,Jakarta Timur,1.0,2021-01-15
+2021,3,Jakarta Utara,0.0,2021-01-15
+2021,3,Kab. Kep. Seribu,0.0,2021-01-15
+2021,4,Jakarta Barat,2.0,2021-01-22
+2021,4,Jakarta Pusat,2.0,2021-01-22
+2021,4,Jakarta Selatan,1.0,2021-01-22
+2021,4,Jakarta Timur,3.0,2021-01-22
+2021,4,Jakarta Utara,0.0,2021-01-22
+2021,4,Kab. Kep. Seribu,0.0,2021-01-22
+2021,5,Jakarta Barat,0.0,2021-01-29
+2021,5,Jakarta Pusat,1.0,2021-01-29
+2021,5,Jakarta Selatan,2.0,2021-01-29
+2021,5,Jakarta Timur,1.0,2021-01-29
+2021,5,Jakarta Utara,0.0,2021-01-29
+2021,5,Kab. Kep. Seribu,0.0,2021-01-29
+2021,6,Jakarta Barat,0.0,2021-02-05
+2021,6,Jakarta Pusat,0.0,2021-02-05
+2021,6,Jakarta Selatan,3.0,2021-02-05
+2021,6,Jakarta Timur,0.0,2021-02-05
+2021,6,Jakarta Utara,0.0,2021-02-05
+2021,6,Kab. Kep. Seribu,0.0,2021-02-05
+2021,7,Jakarta Barat,1.0,2021-02-12
+2021,7,Jakarta Pusat,1.0,2021-02-12
+2021,7,Jakarta Selatan,3.0,2021-02-12
+2021,7,Jakarta Timur,0.0,2021-02-12
+2021,7,Jakarta Utara,0.0,2021-02-12
+2021,7,Kab. Kep. Seribu,0.0,2021-02-12
+2021,8,Jakarta Barat,0.0,2021-02-19
+2021,8,Jakarta Pusat,1.0,2021-02-19
+2021,8,Jakarta Selatan,4.0,2021-02-19
+2021,8,Jakarta Timur,2.0,2021-02-19
+2021,8,Jakarta Utara,0.0,2021-02-19
+2021,8,Kab. Kep. Seribu,1.0,2021-02-19
+2021,9,Jakarta Barat,0.0,2021-02-26
+2021,9,Jakarta Pusat,2.0,2021-02-26
+2021,9,Jakarta Selatan,4.0,2021-02-26
+2021,9,Jakarta Timur,1.0,2021-02-26
+2021,9,Jakarta Utara,0.0,2021-02-26
+2021,9,Kab. Kep. Seribu,0.0,2021-02-26
+2021,10,Jakarta Barat,0.0,2021-03-05
+2021,10,Jakarta Pusat,0.0,2021-03-05
+2021,10,Jakarta Selatan,1.0,2021-03-05
+2021,10,Jakarta Timur,0.0,2021-03-05
+2021,10,Jakarta Utara,0.0,2021-03-05
+2021,10,Kab. Kep. Seribu,0.0,2021-03-05
+2021,11,Jakarta Barat,0.0,2021-03-12
+2021,11,Jakarta Pusat,4.0,2021-03-12
+2021,11,Jakarta Selatan,6.0,2021-03-12
+2021,11,Jakarta Timur,2.0,2021-03-12
+2021,11,Jakarta Utara,0.0,2021-03-12
+2021,11,Kab. Kep. Seribu,0.0,2021-03-12
+2021,12,Jakarta Barat,0.0,2021-03-19
+2021,12,Jakarta Pusat,3.0,2021-03-19
+2021,12,Jakarta Selatan,7.0,2021-03-19
+2021,12,Jakarta Timur,0.0,2021-03-19
+2021,12,Jakarta Utara,0.0,2021-03-19
+2021,12,Kab. Kep. Seribu,0.0,2021-03-19
+2021,13,Jakarta Barat,3.0,2021-03-26
+2021,13,Jakarta Pusat,1.0,2021-03-26
+2021,13,Jakarta Selatan,6.0,2021-03-26
+2021,13,Jakarta Timur,5.0,2021-03-26
+2021,13,Jakarta Utara,0.0,2021-03-26
+2021,13,Kab. Kep. Seribu,0.0,2021-03-26
+2021,14,Jakarta Barat,4.0,2021-04-02
+2021,14,Jakarta Pusat,1.0,2021-04-02
+2021,14,Jakarta Selatan,1.0,2021-04-02
+2021,14,Jakarta Timur,5.0,2021-04-02
+2021,14,Jakarta Utara,0.0,2021-04-02
+2021,14,Kab. Kep. Seribu,0.0,2021-04-02
+2021,15,Jakarta Barat,9.0,2021-04-09
+2021,15,Jakarta Pusat,3.0,2021-04-09
+2021,15,Jakarta Selatan,1.0,2021-04-09
+2021,15,Jakarta Timur,2.0,2021-04-09
+2021,15,Jakarta Utara,0.0,2021-04-09
+2021,15,Kab. Kep. Seribu,0.0,2021-04-09
+2021,16,Jakarta Barat,1.0,2021-04-16
+2021,16,Jakarta Pusat,2.0,2021-04-16
+2021,16,Jakarta Selatan,1.0,2021-04-16
+2021,16,Jakarta Timur,6.0,2021-04-16
+2021,16,Jakarta Utara,0.0,2021-04-16
+2021,16,Kab. Kep. Seribu,0.0,2021-04-16
+2021,17,Jakarta Barat,1.0,2021-04-23
+2021,17,Jakarta Pusat,4.0,2021-04-23
+2021,17,Jakarta Selatan,4.0,2021-04-23
+2021,17,Jakarta Timur,2.0,2021-04-23
+2021,17,Jakarta Utara,0.0,2021-04-23
+2021,17,Kab. Kep. Seribu,0.0,2021-04-23
+2021,18,Jakarta Barat,1.0,2021-04-30
+2021,18,Jakarta Pusat,1.0,2021-04-30
+2021,18,Jakarta Selatan,6.0,2021-04-30
+2021,18,Jakarta Timur,6.0,2021-04-30
+2021,18,Jakarta Utara,3.0,2021-04-30
+2021,18,Kab. Kep. Seribu,0.0,2021-04-30
+2021,19,Jakarta Barat,4.0,2021-05-07
+2021,19,Jakarta Pusat,1.0,2021-05-07
+2021,19,Jakarta Selatan,3.0,2021-05-07
+2021,19,Jakarta Timur,0.0,2021-05-07
+2021,19,Jakarta Utara,0.0,2021-05-07
+2021,19,Kab. Kep. Seribu,0.0,2021-05-07
+2021,20,Jakarta Barat,1.0,2021-05-14
+2021,20,Jakarta Pusat,1.0,2021-05-14
+2021,20,Jakarta Selatan,4.0,2021-05-14
+2021,20,Jakarta Timur,1.0,2021-05-14
+2021,20,Jakarta Utara,1.0,2021-05-14
+2021,20,Kab. Kep. Seribu,0.0,2021-05-14
+2021,21,Jakarta Barat,0.0,2021-05-21
+2021,21,Jakarta Pusat,1.0,2021-05-21
+2021,21,Jakarta Selatan,13.0,2021-05-21
+2021,21,Jakarta Timur,0.0,2021-05-21
+2021,21,Jakarta Utara,3.0,2021-05-21
+2021,21,Kab. Kep. Seribu,0.0,2021-05-21
+2021,22,Jakarta Barat,1.0,2021-05-28
+2021,22,Jakarta Pusat,1.0,2021-05-28
+2021,22,Jakarta Selatan,1.0,2021-05-28
+2021,22,Jakarta Timur,3.0,2021-05-28
+2021,22,Jakarta Utara,0.0,2021-05-28
+2021,22,Kab. Kep. Seribu,0.0,2021-05-28
+2021,23,Jakarta Barat,1.0,2021-06-04
+2021,23,Jakarta Pusat,4.0,2021-06-04
+2021,23,Jakarta Selatan,0.0,2021-06-04
+2021,23,Jakarta Timur,4.0,2021-06-04
+2021,23,Jakarta Utara,1.0,2021-06-04
+2021,23,Kab. Kep. Seribu,0.0,2021-06-04
+2021,24,Jakarta Barat,2.0,2021-06-11
+2021,24,Jakarta Pusat,1.0,2021-06-11
+2021,24,Jakarta Selatan,6.0,2021-06-11
+2021,24,Jakarta Timur,11.0,2021-06-11
+2021,24,Jakarta Utara,0.0,2021-06-11
+2021,24,Kab. Kep. Seribu,0.0,2021-06-11
+2021,25,Jakarta Barat,1.0,2021-06-18
+2021,25,Jakarta Pusat,1.0,2021-06-18
+2021,25,Jakarta Selatan,8.0,2021-06-18
+2021,25,Jakarta Timur,5.0,2021-06-18
+2021,25,Jakarta Utara,10.0,2021-06-18
+2021,25,Kab. Kep. Seribu,0.0,2021-06-18
+2021,26,Jakarta Barat,1.0,2021-06-25
+2021,26,Jakarta Pusat,3.0,2021-06-25
+2021,26,Jakarta Selatan,6.0,2021-06-25
+2021,26,Jakarta Timur,5.0,2021-06-25
+2021,26,Jakarta Utara,0.0,2021-06-25
+2021,26,Kab. Kep. Seribu,0.0,2021-06-25
+2021,27,Jakarta Barat,1.0,2021-07-02
+2021,27,Jakarta Pusat,0.0,2021-07-02
+2021,27,Jakarta Selatan,2.0,2021-07-02
+2021,27,Jakarta Timur,4.0,2021-07-02
+2021,27,Jakarta Utara,0.0,2021-07-02
+2021,27,Kab. Kep. Seribu,0.0,2021-07-02
+2021,28,Jakarta Barat,0.0,2021-07-09
+2021,28,Jakarta Pusat,0.0,2021-07-09
+2021,28,Jakarta Selatan,0.0,2021-07-09
+2021,28,Jakarta Timur,3.0,2021-07-09
+2021,28,Jakarta Utara,0.0,2021-07-09
+2021,28,Kab. Kep. Seribu,0.0,2021-07-09
+2021,29,Jakarta Barat,1.0,2021-07-16
+2021,29,Jakarta Pusat,3.0,2021-07-16
+2021,29,Jakarta Selatan,11.0,2021-07-16
+2021,29,Jakarta Timur,2.0,2021-07-16
+2021,29,Jakarta Utara,0.0,2021-07-16
+2021,29,Kab. Kep. Seribu,0.0,2021-07-16
+2021,30,Jakarta Barat,4.0,2021-07-23
+2021,30,Jakarta Pusat,5.0,2021-07-23
+2021,30,Jakarta Selatan,7.0,2021-07-23
+2021,30,Jakarta Timur,3.0,2021-07-23
+2021,30,Jakarta Utara,2.0,2021-07-23
+2021,30,Kab. Kep. Seribu,0.0,2021-07-23
+2021,31,Jakarta Barat,3.0,2021-07-30
+2021,31,Jakarta Pusat,2.0,2021-07-30
+2021,31,Jakarta Selatan,9.0,2021-07-30
+2021,31,Jakarta Timur,6.0,2021-07-30
+2021,31,Jakarta Utara,0.0,2021-07-30
+2021,31,Kab. Kep. Seribu,0.0,2021-07-30
+2021,32,Jakarta Barat,5.0,2021-08-06
+2021,32,Jakarta Pusat,3.0,2021-08-06
+2021,32,Jakarta Selatan,4.0,2021-08-06
+2021,32,Jakarta Timur,6.0,2021-08-06
+2021,32,Jakarta Utara,1.0,2021-08-06
+2021,32,Kab. Kep. Seribu,0.0,2021-08-06
+2021,33,Jakarta Barat,5.0,2021-08-13
+2021,33,Jakarta Pusat,1.0,2021-08-13
+2021,33,Jakarta Selatan,0.0,2021-08-13
+2021,33,Jakarta Timur,0.0,2021-08-13
+2021,33,Jakarta Utara,3.0,2021-08-13
+2021,33,Kab. Kep. Seribu,0.0,2021-08-13
+2021,34,Jakarta Barat,4.0,2021-08-20
+2021,34,Jakarta Pusat,3.0,2021-08-20
+2021,34,Jakarta Selatan,0.0,2021-08-20
+2021,34,Jakarta Timur,5.0,2021-08-20
+2021,34,Jakarta Utara,1.0,2021-08-20
+2021,34,Kab. Kep. Seribu,0.0,2021-08-20
+2021,35,Jakarta Barat,7.0,2021-08-27
+2021,35,Jakarta Pusat,1.0,2021-08-27
+2021,35,Jakarta Selatan,0.0,2021-08-27
+2021,35,Jakarta Timur,0.0,2021-08-27
+2021,35,Jakarta Utara,0.0,2021-08-27
+2021,35,Kab. Kep. Seribu,0.0,2021-08-27
+2021,36,Jakarta Barat,7.0,2021-09-03
+2021,36,Jakarta Pusat,2.0,2021-09-03
+2021,36,Jakarta Selatan,3.0,2021-09-03
+2021,36,Jakarta Timur,0.0,2021-09-03
+2021,36,Jakarta Utara,0.0,2021-09-03
+2021,36,Kab. Kep. Seribu,0.0,2021-09-03
+2021,37,Jakarta Barat,1.0,2021-09-10
+2021,37,Jakarta Pusat,1.0,2021-09-10
+2021,37,Jakarta Selatan,2.0,2021-09-10
+2021,37,Jakarta Timur,0.0,2021-09-10
+2021,37,Jakarta Utara,1.0,2021-09-10
+2021,37,Kab. Kep. Seribu,1.0,2021-09-10
+2021,38,Jakarta Barat,4.0,2021-09-17
+2021,38,Jakarta Pusat,1.0,2021-09-17
+2021,38,Jakarta Selatan,10.0,2021-09-17
+2021,38,Jakarta Timur,4.0,2021-09-17
+2021,38,Jakarta Utara,0.0,2021-09-17
+2021,38,Kab. Kep. Seribu,1.0,2021-09-17
+2021,39,Jakarta Barat,0.0,2021-09-24
+2021,39,Jakarta Pusat,2.0,2021-09-24
+2021,39,Jakarta Selatan,10.0,2021-09-24
+2021,39,Jakarta Timur,1.0,2021-09-24
+2021,39,Jakarta Utara,1.0,2021-09-24
+2021,39,Kab. Kep. Seribu,0.0,2021-09-24
+2021,40,Jakarta Barat,2.0,2021-10-01
+2021,40,Jakarta Pusat,3.0,2021-10-01
+2021,40,Jakarta Selatan,5.0,2021-10-01
+2021,40,Jakarta Timur,1.0,2021-10-01
+2021,40,Jakarta Utara,0.0,2021-10-01
+2021,40,Kab. Kep. Seribu,1.0,2021-10-01
+2021,41,Jakarta Barat,5.0,2021-10-08
+2021,41,Jakarta Pusat,0.0,2021-10-08
+2021,41,Jakarta Selatan,9.0,2021-10-08
+2021,41,Jakarta Timur,3.0,2021-10-08
+2021,41,Jakarta Utara,0.0,2021-10-08
+2021,41,Kab. Kep. Seribu,1.0,2021-10-08
+2021,42,Jakarta Barat,0.0,2021-10-15
+2021,42,Jakarta Pusat,1.0,2021-10-15
+2021,42,Jakarta Selatan,12.0,2021-10-15
+2021,42,Jakarta Timur,1.0,2021-10-15
+2021,42,Jakarta Utara,0.0,2021-10-15
+2021,42,Kab. Kep. Seribu,0.0,2021-10-15
+2021,43,Jakarta Barat,2.0,2021-10-22
+2021,43,Jakarta Pusat,4.0,2021-10-22
+2021,43,Jakarta Selatan,5.0,2021-10-22
+2021,43,Jakarta Timur,0.0,2021-10-22
+2021,43,Jakarta Utara,2.0,2021-10-22
+2021,43,Kab. Kep. Seribu,0.0,2021-10-22
+2021,44,Jakarta Barat,7.0,2021-10-29
+2021,44,Jakarta Pusat,0.0,2021-10-29
+2021,44,Jakarta Selatan,10.0,2021-10-29
+2021,44,Jakarta Timur,2.0,2021-10-29
+2021,44,Jakarta Utara,2.0,2021-10-29
+2021,44,Kab. Kep. Seribu,0.0,2021-10-29
+2021,45,Jakarta Barat,5.0,2021-11-05
+2021,45,Jakarta Pusat,5.0,2021-11-05
+2021,45,Jakarta Selatan,13.0,2021-11-05
+2021,45,Jakarta Timur,2.0,2021-11-05
+2021,45,Jakarta Utara,1.0,2021-11-05
+2021,45,Kab. Kep. Seribu,0.0,2021-11-05
+2021,46,Jakarta Barat,3.0,2021-11-12
+2021,46,Jakarta Pusat,2.0,2021-11-12
+2021,46,Jakarta Selatan,4.0,2021-11-12
+2021,46,Jakarta Timur,5.0,2021-11-12
+2021,46,Jakarta Utara,1.0,2021-11-12
+2021,46,Kab. Kep. Seribu,1.0,2021-11-12
+2021,47,Jakarta Barat,0.0,2021-11-19
+2021,47,Jakarta Pusat,2.0,2021-11-19
+2021,47,Jakarta Selatan,5.0,2021-11-19
+2021,47,Jakarta Timur,3.0,2021-11-19
+2021,47,Jakarta Utara,2.0,2021-11-19
+2021,47,Kab. Kep. Seribu,0.0,2021-11-19
+2021,48,Jakarta Barat,7.0,2021-11-26
+2021,48,Jakarta Pusat,5.0,2021-11-26
+2021,48,Jakarta Selatan,9.0,2021-11-26
+2021,48,Jakarta Timur,0.0,2021-11-26
+2021,48,Jakarta Utara,0.0,2021-11-26
+2021,48,Kab. Kep. Seribu,2.0,2021-11-26
+2021,49,Jakarta Barat,12.0,2021-12-03
+2021,49,Jakarta Pusat,2.0,2021-12-03
+2021,49,Jakarta Selatan,10.0,2021-12-03
+2021,49,Jakarta Timur,4.0,2021-12-03
+2021,49,Jakarta Utara,4.0,2021-12-03
+2021,49,Kab. Kep. Seribu,2.0,2021-12-03
+2021,50,Jakarta Barat,7.0,2021-12-10
+2021,50,Jakarta Pusat,6.0,2021-12-10
+2021,50,Jakarta Selatan,12.0,2021-12-10
+2021,50,Jakarta Timur,6.0,2021-12-10
+2021,50,Jakarta Utara,7.0,2021-12-10
+2021,50,Kab. Kep. Seribu,0.0,2021-12-10
+2021,51,Jakarta Barat,12.0,2021-12-17
+2021,51,Jakarta Pusat,1.0,2021-12-17
+2021,51,Jakarta Selatan,8.0,2021-12-17
+2021,51,Jakarta Timur,6.0,2021-12-17
+2021,51,Jakarta Utara,3.0,2021-12-17
+2021,51,Kab. Kep. Seribu,1.0,2021-12-17
+2021,52,Jakarta Barat,3.0,2021-12-24
+2021,52,Jakarta Pusat,5.0,2021-12-24
+2021,52,Jakarta Selatan,12.0,2021-12-24
+2021,52,Jakarta Timur,7.0,2021-12-24
+2021,52,Jakarta Utara,0.0,2021-12-24
+2021,52,Kab. Kep. Seribu,0.0,2021-12-24
+2021,53,Jakarta Barat,0.0,2021-12-31
+2021,53,Jakarta Pusat,0.0,2021-12-31
+2021,53,Jakarta Selatan,0.0,2021-12-31
+2021,53,Jakarta Timur,0.0,2021-12-31
+2021,53,Jakarta Utara,0.0,2021-12-31
+2021,53,Kab. Kep. Seribu,0.0,2021-12-31
+2022,1,Jakarta Barat,12.0,2022-01-01
+2022,1,Jakarta Pusat,2.0,2022-01-01
+2022,1,Jakarta Selatan,30.0,2022-01-01
+2022,1,Jakarta Timur,5.0,2022-01-01
+2022,1,Jakarta Utara,2.0,2022-01-01
+2022,1,Kab. Kep. Seribu,0.0,2022-01-01
+2022,2,Jakarta Barat,12.0,2022-01-08
+2022,2,Jakarta Pusat,1.0,2022-01-08
+2022,2,Jakarta Selatan,14.0,2022-01-08
+2022,2,Jakarta Timur,12.0,2022-01-08
+2022,2,Jakarta Utara,1.0,2022-01-08
+2022,2,Kab. Kep. Seribu,0.0,2022-01-08
+2022,3,Jakarta Barat,11.0,2022-01-15
+2022,3,Jakarta Pusat,3.0,2022-01-15
+2022,3,Jakarta Selatan,7.0,2022-01-15
+2022,3,Jakarta Timur,8.0,2022-01-15
+2022,3,Jakarta Utara,0.0,2022-01-15
+2022,3,Kab. Kep. Seribu,0.0,2022-01-15
+2022,4,Jakarta Barat,7.0,2022-01-22
+2022,4,Jakarta Pusat,1.0,2022-01-22
+2022,4,Jakarta Selatan,12.0,2022-01-22
+2022,4,Jakarta Timur,8.0,2022-01-22
+2022,4,Jakarta Utara,0.0,2022-01-22
+2022,4,Kab. Kep. Seribu,0.0,2022-01-22
+2022,5,Jakarta Barat,2.0,2022-01-29
+2022,5,Jakarta Pusat,1.0,2022-01-29
+2022,5,Jakarta Selatan,4.0,2022-01-29
+2022,5,Jakarta Timur,7.0,2022-01-29
+2022,5,Jakarta Utara,0.0,2022-01-29
+2022,5,Kab. Kep. Seribu,0.0,2022-01-29
+2022,6,Jakarta Barat,3.0,2022-02-05
+2022,6,Jakarta Pusat,0.0,2022-02-05
+2022,6,Jakarta Selatan,9.0,2022-02-05
+2022,6,Jakarta Timur,1.0,2022-02-05
+2022,6,Jakarta Utara,0.0,2022-02-05
+2022,6,Kab. Kep. Seribu,0.0,2022-02-05
+2022,7,Jakarta Barat,3.0,2022-02-12
+2022,7,Jakarta Pusat,0.0,2022-02-12
+2022,7,Jakarta Selatan,4.0,2022-02-12
+2022,7,Jakarta Timur,2.0,2022-02-12
+2022,7,Jakarta Utara,0.0,2022-02-12
+2022,7,Kab. Kep. Seribu,0.0,2022-02-12
+2022,8,Jakarta Barat,5.0,2022-02-19
+2022,8,Jakarta Pusat,5.0,2022-02-19
+2022,8,Jakarta Selatan,9.0,2022-02-19
+2022,8,Jakarta Timur,3.0,2022-02-19
+2022,8,Jakarta Utara,0.0,2022-02-19
+2022,8,Kab. Kep. Seribu,0.0,2022-02-19
+2022,9,Jakarta Barat,14.0,2022-02-26
+2022,9,Jakarta Pusat,5.0,2022-02-26
+2022,9,Jakarta Selatan,7.0,2022-02-26
+2022,9,Jakarta Timur,7.0,2022-02-26
+2022,9,Jakarta Utara,0.0,2022-02-26
+2022,9,Kab. Kep. Seribu,0.0,2022-02-26
+2022,10,Jakarta Barat,12.0,2022-03-05
+2022,10,Jakarta Pusat,2.0,2022-03-05
+2022,10,Jakarta Selatan,9.0,2022-03-05
+2022,10,Jakarta Timur,7.0,2022-03-05
+2022,10,Jakarta Utara,0.0,2022-03-05
+2022,10,Kab. Kep. Seribu,0.0,2022-03-05
+2022,11,Jakarta Barat,28.0,2022-03-12
+2022,11,Jakarta Pusat,3.0,2022-03-12
+2022,11,Jakarta Selatan,13.0,2022-03-12
+2022,11,Jakarta Timur,4.0,2022-03-12
+2022,11,Jakarta Utara,0.0,2022-03-12
+2022,11,Kab. Kep. Seribu,0.0,2022-03-12
+2022,12,Jakarta Barat,23.0,2022-03-19
+2022,12,Jakarta Pusat,3.0,2022-03-19
+2022,12,Jakarta Selatan,10.0,2022-03-19
+2022,12,Jakarta Timur,11.0,2022-03-19
+2022,12,Jakarta Utara,0.0,2022-03-19
+2022,12,Kab. Kep. Seribu,0.0,2022-03-19
+2022,13,Jakarta Barat,19.0,2022-03-26
+2022,13,Jakarta Pusat,3.0,2022-03-26
+2022,13,Jakarta Selatan,11.0,2022-03-26
+2022,13,Jakarta Timur,2.0,2022-03-26
+2022,13,Jakarta Utara,0.0,2022-03-26
+2022,13,Kab. Kep. Seribu,0.0,2022-03-26
+2022,14,Jakarta Barat,0.0,2022-04-02
+2022,14,Jakarta Pusat,1.0,2022-04-02
+2022,14,Jakarta Selatan,14.0,2022-04-02
+2022,14,Jakarta Timur,8.0,2022-04-02
+2022,14,Jakarta Utara,6.0,2022-04-02
+2022,14,Kab. Kep. Seribu,5.0,2022-04-02
+2022,15,Jakarta Barat,19.0,2022-04-09
+2022,15,Jakarta Pusat,8.0,2022-04-09
+2022,15,Jakarta Selatan,8.0,2022-04-09
+2022,15,Jakarta Timur,4.0,2022-04-09
+2022,15,Jakarta Utara,5.0,2022-04-09
+2022,15,Kab. Kep. Seribu,5.0,2022-04-09
+2022,16,Jakarta Barat,26.0,2022-04-16
+2022,16,Jakarta Pusat,4.0,2022-04-16
+2022,16,Jakarta Selatan,3.0,2022-04-16
+2022,16,Jakarta Timur,15.0,2022-04-16
+2022,16,Jakarta Utara,5.0,2022-04-16
+2022,16,Kab. Kep. Seribu,0.0,2022-04-16
+2022,17,Jakarta Barat,7.0,2022-04-23
+2022,17,Jakarta Pusat,5.0,2022-04-23
+2022,17,Jakarta Selatan,4.0,2022-04-23
+2022,17,Jakarta Timur,9.0,2022-04-23
+2022,17,Jakarta Utara,0.0,2022-04-23
+2022,17,Kab. Kep. Seribu,0.0,2022-04-23
+2022,18,Jakarta Barat,10.0,2022-04-30
+2022,18,Jakarta Pusat,6.0,2022-04-30
+2022,18,Jakarta Selatan,5.0,2022-04-30
+2022,18,Jakarta Timur,0.0,2022-04-30
+2022,18,Jakarta Utara,0.0,2022-04-30
+2022,18,Kab. Kep. Seribu,0.0,2022-04-30
+2022,19,Jakarta Barat,9.0,2022-05-07
+2022,19,Jakarta Pusat,8.0,2022-05-07
+2022,19,Jakarta Selatan,11.0,2022-05-07
+2022,19,Jakarta Timur,4.0,2022-05-07
+2022,19,Jakarta Utara,0.0,2022-05-07
+2022,19,Kab. Kep. Seribu,1.0,2022-05-07
+2022,20,Jakarta Barat,7.0,2022-05-14
+2022,20,Jakarta Pusat,9.0,2022-05-14
+2022,20,Jakarta Selatan,8.0,2022-05-14
+2022,20,Jakarta Timur,2.0,2022-05-14
+2022,20,Jakarta Utara,0.0,2022-05-14
+2022,20,Kab. Kep. Seribu,0.0,2022-05-14
+2022,21,Jakarta Barat,30.0,2022-05-21
+2022,21,Jakarta Pusat,0.0,2022-05-21
+2022,21,Jakarta Selatan,17.0,2022-05-21
+2022,21,Jakarta Timur,4.0,2022-05-21
+2022,21,Jakarta Utara,0.0,2022-05-21
+2022,21,Kab. Kep. Seribu,0.0,2022-05-21
+2022,22,Jakarta Barat,22.0,2022-05-28
+2022,22,Jakarta Pusat,12.0,2022-05-28
+2022,22,Jakarta Selatan,26.0,2022-05-28
+2022,22,Jakarta Timur,8.0,2022-05-28
+2022,22,Jakarta Utara,0.0,2022-05-28
+2022,22,Kab. Kep. Seribu,0.0,2022-05-28
+2022,23,Jakarta Barat,23.0,2022-06-04
+2022,23,Jakarta Pusat,8.0,2022-06-04
+2022,23,Jakarta Selatan,20.0,2022-06-04
+2022,23,Jakarta Timur,5.0,2022-06-04
+2022,23,Jakarta Utara,0.0,2022-06-04
+2022,23,Kab. Kep. Seribu,0.0,2022-06-04
+2022,24,Jakarta Barat,14.0,2022-06-11
+2022,24,Jakarta Pusat,12.0,2022-06-11
+2022,24,Jakarta Selatan,20.0,2022-06-11
+2022,24,Jakarta Timur,9.0,2022-06-11
+2022,24,Jakarta Utara,0.0,2022-06-11
+2022,24,Kab. Kep. Seribu,1.0,2022-06-11
+2022,25,Jakarta Barat,11.0,2022-06-18
+2022,25,Jakarta Pusat,12.0,2022-06-18
+2022,25,Jakarta Selatan,26.0,2022-06-18
+2022,25,Jakarta Timur,6.0,2022-06-18
+2022,25,Jakarta Utara,0.0,2022-06-18
+2022,25,Kab. Kep. Seribu,0.0,2022-06-18
+2022,26,Jakarta Barat,25.0,2022-06-25
+2022,26,Jakarta Pusat,9.0,2022-06-25
+2022,26,Jakarta Selatan,21.0,2022-06-25
+2022,26,Jakarta Timur,16.0,2022-06-25
+2022,26,Jakarta Utara,0.0,2022-06-25
+2022,26,Kab. Kep. Seribu,0.0,2022-06-25
+2022,27,Jakarta Barat,35.0,2022-07-02
+2022,27,Jakarta Pusat,10.0,2022-07-02
+2022,27,Jakarta Selatan,29.0,2022-07-02
+2022,27,Jakarta Timur,9.0,2022-07-02
+2022,27,Jakarta Utara,0.0,2022-07-02
+2022,27,Kab. Kep. Seribu,0.0,2022-07-02
+2022,28,Jakarta Barat,11.0,2022-07-09
+2022,28,Jakarta Pusat,2.0,2022-07-09
+2022,28,Jakarta Selatan,24.0,2022-07-09
+2022,28,Jakarta Timur,19.0,2022-07-09
+2022,28,Jakarta Utara,0.0,2022-07-09
+2022,28,Kab. Kep. Seribu,0.0,2022-07-09
+2022,29,Jakarta Barat,13.0,2022-07-16
+2022,29,Jakarta Pusat,9.0,2022-07-16
+2022,29,Jakarta Selatan,29.0,2022-07-16
+2022,29,Jakarta Timur,17.0,2022-07-16
+2022,29,Jakarta Utara,0.0,2022-07-16
+2022,29,Kab. Kep. Seribu,0.0,2022-07-16
+2022,30,Jakarta Barat,13.0,2022-07-23
+2022,30,Jakarta Pusat,7.0,2022-07-23
+2022,30,Jakarta Selatan,21.0,2022-07-23
+2022,30,Jakarta Timur,17.0,2022-07-23
+2022,30,Jakarta Utara,0.0,2022-07-23
+2022,30,Kab. Kep. Seribu,0.0,2022-07-23
+2022,31,Jakarta Barat,12.0,2022-07-30
+2022,31,Jakarta Pusat,1.0,2022-07-30
+2022,31,Jakarta Selatan,25.0,2022-07-30
+2022,31,Jakarta Timur,11.0,2022-07-30
+2022,31,Jakarta Utara,0.0,2022-07-30
+2022,31,Kab. Kep. Seribu,0.0,2022-07-30
+2022,32,Jakarta Barat,1.0,2022-08-06
+2022,32,Jakarta Pusat,2.0,2022-08-06
+2022,32,Jakarta Selatan,12.0,2022-08-06
+2022,32,Jakarta Timur,17.0,2022-08-06
+2022,32,Jakarta Utara,0.0,2022-08-06
+2022,32,Kab. Kep. Seribu,0.0,2022-08-06
+2022,33,Jakarta Barat,7.0,2022-08-13
+2022,33,Jakarta Pusat,7.0,2022-08-13
+2022,33,Jakarta Selatan,15.0,2022-08-13
+2022,33,Jakarta Timur,4.0,2022-08-13
+2022,33,Jakarta Utara,0.0,2022-08-13
+2022,33,Kab. Kep. Seribu,0.0,2022-08-13
+2022,34,Jakarta Barat,6.0,2022-08-20
+2022,34,Jakarta Pusat,6.0,2022-08-20
+2022,34,Jakarta Selatan,17.0,2022-08-20
+2022,34,Jakarta Timur,17.0,2022-08-20
+2022,34,Jakarta Utara,0.0,2022-08-20
+2022,34,Kab. Kep. Seribu,3.0,2022-08-20
+2022,35,Jakarta Barat,7.0,2022-08-27
+2022,35,Jakarta Pusat,3.0,2022-08-27
+2022,35,Jakarta Selatan,15.0,2022-08-27
+2022,35,Jakarta Timur,4.0,2022-08-27
+2022,35,Jakarta Utara,0.0,2022-08-27
+2022,35,Kab. Kep. Seribu,1.0,2022-08-27
+2022,36,Jakarta Barat,17.0,2022-09-03
+2022,36,Jakarta Pusat,8.0,2022-09-03
+2022,36,Jakarta Selatan,9.0,2022-09-03
+2022,36,Jakarta Timur,9.0,2022-09-03
+2022,36,Jakarta Utara,0.0,2022-09-03
+2022,36,Kab. Kep. Seribu,0.0,2022-09-03
+2022,37,Jakarta Barat,6.0,2022-09-10
+2022,37,Jakarta Pusat,4.0,2022-09-10
+2022,37,Jakarta Selatan,9.0,2022-09-10
+2022,37,Jakarta Timur,5.0,2022-09-10
+2022,37,Jakarta Utara,0.0,2022-09-10
+2022,37,Kab. Kep. Seribu,0.0,2022-09-10
+2022,38,Jakarta Barat,5.0,2022-09-17
+2022,38,Jakarta Pusat,9.0,2022-09-17
+2022,38,Jakarta Selatan,11.0,2022-09-17
+2022,38,Jakarta Timur,8.0,2022-09-17
+2022,38,Jakarta Utara,0.0,2022-09-17
+2022,38,Kab. Kep. Seribu,0.0,2022-09-17
+2022,39,Jakarta Barat,7.0,2022-09-24
+2022,39,Jakarta Pusat,2.0,2022-09-24
+2022,39,Jakarta Selatan,12.0,2022-09-24
+2022,39,Jakarta Timur,9.0,2022-09-24
+2022,39,Jakarta Utara,0.0,2022-09-24
+2022,39,Kab. Kep. Seribu,0.0,2022-09-24
+2022,40,Jakarta Barat,4.0,2022-10-01
+2022,40,Jakarta Pusat,0.0,2022-10-01
+2022,40,Jakarta Selatan,8.0,2022-10-01
+2022,40,Jakarta Timur,9.0,2022-10-01
+2022,40,Jakarta Utara,0.0,2022-10-01
+2022,40,Kab. Kep. Seribu,0.0,2022-10-01
+2022,41,Jakarta Barat,7.0,2022-10-08
+2022,41,Jakarta Pusat,3.0,2022-10-08
+2022,41,Jakarta Selatan,8.0,2022-10-08
+2022,41,Jakarta Timur,5.0,2022-10-08
+2022,41,Jakarta Utara,0.0,2022-10-08
+2022,41,Kab. Kep. Seribu,0.0,2022-10-08
+2022,42,Jakarta Barat,0.0,2022-10-15
+2022,42,Jakarta Pusat,6.0,2022-10-15
+2022,42,Jakarta Selatan,13.0,2022-10-15
+2022,42,Jakarta Timur,6.0,2022-10-15
+2022,42,Jakarta Utara,0.0,2022-10-15
+2022,42,Kab. Kep. Seribu,0.0,2022-10-15
+2022,43,Jakarta Barat,0.0,2022-10-22
+2022,43,Jakarta Pusat,8.0,2022-10-22
+2022,43,Jakarta Selatan,19.0,2022-10-22
+2022,43,Jakarta Timur,6.0,2022-10-22
+2022,43,Jakarta Utara,0.0,2022-10-22
+2022,43,Kab. Kep. Seribu,0.0,2022-10-22
+2022,44,Jakarta Barat,1.0,2022-10-29
+2022,44,Jakarta Pusat,3.0,2022-10-29
+2022,44,Jakarta Selatan,4.0,2022-10-29
+2022,44,Jakarta Timur,7.0,2022-10-29
+2022,44,Jakarta Utara,0.0,2022-10-29
+2022,44,Kab. Kep. Seribu,0.0,2022-10-29
+2022,45,Jakarta Barat,5.0,2022-11-05
+2022,45,Jakarta Pusat,1.0,2022-11-05
+2022,45,Jakarta Selatan,11.0,2022-11-05
+2022,45,Jakarta Timur,10.0,2022-11-05
+2022,45,Jakarta Utara,0.0,2022-11-05
+2022,45,Kab. Kep. Seribu,0.0,2022-11-05
+2022,46,Jakarta Barat,6.0,2022-11-12
+2022,46,Jakarta Pusat,1.0,2022-11-12
+2022,46,Jakarta Selatan,5.0,2022-11-12
+2022,46,Jakarta Timur,5.0,2022-11-12
+2022,46,Jakarta Utara,0.0,2022-11-12
+2022,46,Kab. Kep. Seribu,0.0,2022-11-12
+2022,47,Jakarta Barat,0.0,2022-11-19
+2022,47,Jakarta Pusat,4.0,2022-11-19
+2022,47,Jakarta Selatan,10.0,2022-11-19
+2022,47,Jakarta Timur,5.0,2022-11-19
+2022,47,Jakarta Utara,0.0,2022-11-19
+2022,47,Kab. Kep. Seribu,0.0,2022-11-19
+2022,48,Jakarta Barat,1.0,2022-11-26
+2022,48,Jakarta Pusat,4.0,2022-11-26
+2022,48,Jakarta Selatan,16.0,2022-11-26
+2022,48,Jakarta Timur,6.0,2022-11-26
+2022,48,Jakarta Utara,0.0,2022-11-26
+2022,48,Kab. Kep. Seribu,0.0,2022-11-26
+2022,49,Jakarta Barat,2.0,2022-12-03
+2022,49,Jakarta Pusat,6.0,2022-12-03
+2022,49,Jakarta Selatan,13.0,2022-12-03
+2022,49,Jakarta Timur,3.0,2022-12-03
+2022,49,Jakarta Utara,0.0,2022-12-03
+2022,49,Kab. Kep. Seribu,0.0,2022-12-03
+2022,50,Jakarta Barat,4.0,2022-12-10
+2022,50,Jakarta Pusat,1.0,2022-12-10
+2022,50,Jakarta Selatan,10.0,2022-12-10
+2022,50,Jakarta Timur,1.0,2022-12-10
+2022,50,Jakarta Utara,0.0,2022-12-10
+2022,50,Kab. Kep. Seribu,0.0,2022-12-10
+2022,51,Jakarta Barat,2.0,2022-12-17
+2022,51,Jakarta Pusat,3.0,2022-12-17
+2022,51,Jakarta Selatan,9.0,2022-12-17
+2022,51,Jakarta Timur,6.0,2022-12-17
+2022,51,Jakarta Utara,0.0,2022-12-17
+2022,51,Kab. Kep. Seribu,0.0,2022-12-17
+2022,52,Jakarta Barat,0.0,2022-12-24
+2022,52,Jakarta Pusat,2.0,2022-12-24
+2022,52,Jakarta Selatan,26.0,2022-12-24
+2022,52,Jakarta Timur,5.0,2022-12-24
+2022,52,Jakarta Utara,0.0,2022-12-24
+2022,52,Kab. Kep. Seribu,0.0,2022-12-24
+2022,53,Jakarta Barat,0.0,2022-12-31
+2022,53,Jakarta Pusat,0.0,2022-12-31
+2022,53,Jakarta Selatan,0.0,2022-12-31
+2022,53,Jakarta Timur,0.0,2022-12-31
+2022,53,Jakarta Utara,0.0,2022-12-31
+2022,53,Kab. Kep. Seribu,0.0,2022-12-31
+2023,1,Jakarta Barat,4.0,2023-01-01
+2023,1,Jakarta Pusat,2.0,2023-01-01
+2023,1,Jakarta Selatan,12.0,2023-01-01
+2023,1,Jakarta Timur,9.0,2023-01-01
+2023,1,Jakarta Utara,0.0,2023-01-01
+2023,1,Kab. Kep. Seribu,0.0,2023-01-01
+2023,2,Jakarta Barat,4.0,2023-01-08
+2023,2,Jakarta Pusat,6.0,2023-01-08
+2023,2,Jakarta Selatan,19.0,2023-01-08
+2023,2,Jakarta Timur,9.0,2023-01-08
+2023,2,Jakarta Utara,0.0,2023-01-08
+2023,2,Kab. Kep. Seribu,0.0,2023-01-08
+2023,3,Jakarta Barat,5.0,2023-01-15
+2023,3,Jakarta Pusat,10.0,2023-01-15
+2023,3,Jakarta Selatan,10.0,2023-01-15
+2023,3,Jakarta Timur,30.0,2023-01-15
+2023,3,Jakarta Utara,0.0,2023-01-15
+2023,3,Kab. Kep. Seribu,0.0,2023-01-15
+2023,4,Jakarta Barat,2.0,2023-01-22
+2023,4,Jakarta Pusat,11.0,2023-01-22
+2023,4,Jakarta Selatan,16.0,2023-01-22
+2023,4,Jakarta Timur,20.0,2023-01-22
+2023,4,Jakarta Utara,2.0,2023-01-22
+2023,4,Kab. Kep. Seribu,0.0,2023-01-22
+2023,5,Jakarta Barat,1.0,2023-01-29
+2023,5,Jakarta Pusat,4.0,2023-01-29
+2023,5,Jakarta Selatan,25.0,2023-01-29
+2023,5,Jakarta Timur,16.0,2023-01-29
+2023,5,Jakarta Utara,1.0,2023-01-29
+2023,5,Kab. Kep. Seribu,0.0,2023-01-29
+2023,6,Jakarta Barat,5.0,2023-02-05
+2023,6,Jakarta Pusat,8.0,2023-02-05
+2023,6,Jakarta Selatan,19.0,2023-02-05
+2023,6,Jakarta Timur,37.0,2023-02-05
+2023,6,Jakarta Utara,0.0,2023-02-05
+2023,6,Kab. Kep. Seribu,0.0,2023-02-05
+2023,7,Jakarta Barat,3.0,2023-02-12
+2023,7,Jakarta Pusat,5.0,2023-02-12
+2023,7,Jakarta Selatan,7.0,2023-02-12
+2023,7,Jakarta Timur,10.0,2023-02-12
+2023,7,Jakarta Utara,0.0,2023-02-12
+2023,7,Kab. Kep. Seribu,0.0,2023-02-12
+2023,8,Jakarta Barat,3.0,2023-02-19
+2023,8,Jakarta Pusat,5.0,2023-02-19
+2023,8,Jakarta Selatan,24.0,2023-02-19
+2023,8,Jakarta Timur,6.0,2023-02-19
+2023,8,Jakarta Utara,0.0,2023-02-19
+2023,8,Kab. Kep. Seribu,0.0,2023-02-19
+2023,9,Jakarta Barat,5.0,2023-02-26
+2023,9,Jakarta Pusat,5.0,2023-02-26
+2023,9,Jakarta Selatan,11.0,2023-02-26
+2023,9,Jakarta Timur,22.0,2023-02-26
+2023,9,Jakarta Utara,0.0,2023-02-26
+2023,9,Kab. Kep. Seribu,0.0,2023-02-26
+2023,10,Jakarta Barat,0.0,2023-03-05
+2023,10,Jakarta Pusat,9.0,2023-03-05
+2023,10,Jakarta Selatan,23.0,2023-03-05
+2023,10,Jakarta Timur,21.0,2023-03-05
+2023,10,Jakarta Utara,1.0,2023-03-05
+2023,10,Kab. Kep. Seribu,0.0,2023-03-05
+2023,11,Jakarta Barat,2.0,2023-03-12
+2023,11,Jakarta Pusat,10.0,2023-03-12
+2023,11,Jakarta Selatan,36.0,2023-03-12
+2023,11,Jakarta Timur,9.0,2023-03-12
+2023,11,Jakarta Utara,0.0,2023-03-12
+2023,11,Kab. Kep. Seribu,0.0,2023-03-12
+2023,12,Jakarta Barat,14.0,2023-03-19
+2023,12,Jakarta Pusat,8.0,2023-03-19
+2023,12,Jakarta Selatan,16.0,2023-03-19
+2023,12,Jakarta Timur,12.0,2023-03-19
+2023,12,Jakarta Utara,0.0,2023-03-19
+2023,12,Kab. Kep. Seribu,0.0,2023-03-19
+2023,13,Jakarta Barat,6.0,2023-03-26
+2023,13,Jakarta Pusat,5.0,2023-03-26
+2023,13,Jakarta Selatan,13.0,2023-03-26
+2023,13,Jakarta Timur,9.0,2023-03-26
+2023,13,Jakarta Utara,0.0,2023-03-26
+2023,13,Kab. Kep. Seribu,0.0,2023-03-26
+2023,14,Jakarta Barat,3.0,2023-04-02
+2023,14,Jakarta Pusat,8.0,2023-04-02
+2023,14,Jakarta Selatan,11.0,2023-04-02
+2023,14,Jakarta Timur,19.0,2023-04-02
+2023,14,Jakarta Utara,0.0,2023-04-02
+2023,14,Kab. Kep. Seribu,0.0,2023-04-02
+2023,15,Jakarta Barat,4.0,2023-04-09
+2023,15,Jakarta Pusat,6.0,2023-04-09
+2023,15,Jakarta Selatan,10.0,2023-04-09
+2023,15,Jakarta Timur,20.0,2023-04-09
+2023,15,Jakarta Utara,0.0,2023-04-09
+2023,15,Kab. Kep. Seribu,0.0,2023-04-09
+2023,16,Jakarta Barat,4.0,2023-04-16
+2023,16,Jakarta Pusat,1.0,2023-04-16
+2023,16,Jakarta Selatan,12.0,2023-04-16
+2023,16,Jakarta Timur,5.0,2023-04-16
+2023,16,Jakarta Utara,1.0,2023-04-16
+2023,16,Kab. Kep. Seribu,0.0,2023-04-16
+2023,17,Jakarta Barat,5.0,2023-04-23
+2023,17,Jakarta Pusat,0.0,2023-04-23
+2023,17,Jakarta Selatan,8.0,2023-04-23
+2023,17,Jakarta Timur,8.0,2023-04-23
+2023,17,Jakarta Utara,0.0,2023-04-23
+2023,17,Kab. Kep. Seribu,0.0,2023-04-23
+2023,18,Jakarta Barat,3.0,2023-04-30
+2023,18,Jakarta Pusat,0.0,2023-04-30
+2023,18,Jakarta Selatan,5.0,2023-04-30
+2023,18,Jakarta Timur,8.0,2023-04-30
+2023,18,Jakarta Utara,1.0,2023-04-30
+2023,18,Kab. Kep. Seribu,0.0,2023-04-30
+2023,19,Jakarta Barat,8.0,2023-05-07
+2023,19,Jakarta Pusat,8.0,2023-05-07
+2023,19,Jakarta Selatan,5.0,2023-05-07
+2023,19,Jakarta Timur,12.0,2023-05-07
+2023,19,Jakarta Utara,2.0,2023-05-07
+2023,19,Kab. Kep. Seribu,0.0,2023-05-07
+2023,20,Jakarta Barat,7.0,2023-05-14
+2023,20,Jakarta Pusat,5.0,2023-05-14
+2023,20,Jakarta Selatan,6.0,2023-05-14
+2023,20,Jakarta Timur,5.0,2023-05-14
+2023,20,Jakarta Utara,0.0,2023-05-14
+2023,20,Kab. Kep. Seribu,0.0,2023-05-14
+2023,21,Jakarta Barat,1.0,2023-05-21
+2023,21,Jakarta Pusat,6.0,2023-05-21
+2023,21,Jakarta Selatan,8.0,2023-05-21
+2023,21,Jakarta Timur,13.0,2023-05-21
+2023,21,Jakarta Utara,0.0,2023-05-21
+2023,21,Kab. Kep. Seribu,0.0,2023-05-21
+2023,22,Jakarta Barat,4.0,2023-05-28
+2023,22,Jakarta Pusat,2.0,2023-05-28
+2023,22,Jakarta Selatan,6.0,2023-05-28
+2023,22,Jakarta Timur,13.0,2023-05-28
+2023,22,Jakarta Utara,0.0,2023-05-28
+2023,22,Kab. Kep. Seribu,0.0,2023-05-28
+2023,23,Jakarta Barat,2.0,2023-06-04
+2023,23,Jakarta Pusat,12.0,2023-06-04
+2023,23,Jakarta Selatan,8.0,2023-06-04
+2023,23,Jakarta Timur,20.0,2023-06-04
+2023,23,Jakarta Utara,2.0,2023-06-04
+2023,23,Kab. Kep. Seribu,0.0,2023-06-04
+2023,24,Jakarta Barat,4.0,2023-06-11
+2023,24,Jakarta Pusat,7.0,2023-06-11
+2023,24,Jakarta Selatan,5.0,2023-06-11
+2023,24,Jakarta Timur,9.0,2023-06-11
+2023,24,Jakarta Utara,0.0,2023-06-11
+2023,24,Kab. Kep. Seribu,0.0,2023-06-11
+2023,25,Jakarta Barat,3.0,2023-06-18
+2023,25,Jakarta Pusat,5.0,2023-06-18
+2023,25,Jakarta Selatan,8.0,2023-06-18
+2023,25,Jakarta Timur,22.0,2023-06-18
+2023,25,Jakarta Utara,1.0,2023-06-18
+2023,25,Kab. Kep. Seribu,0.0,2023-06-18
+2023,26,Jakarta Barat,1.0,2023-06-25
+2023,26,Jakarta Pusat,2.0,2023-06-25
+2023,26,Jakarta Selatan,2.0,2023-06-25
+2023,26,Jakarta Timur,9.0,2023-06-25
+2023,26,Jakarta Utara,0.0,2023-06-25
+2023,26,Kab. Kep. Seribu,0.0,2023-06-25
+2023,27,Jakarta Barat,1.0,2023-07-02
+2023,27,Jakarta Pusat,0.0,2023-07-02
+2023,27,Jakarta Selatan,12.0,2023-07-02
+2023,27,Jakarta Timur,2.0,2023-07-02
+2023,27,Jakarta Utara,0.0,2023-07-02
+2023,27,Kab. Kep. Seribu,0.0,2023-07-02
+2023,28,Jakarta Barat,4.0,2023-07-09
+2023,28,Jakarta Pusat,4.0,2023-07-09
+2023,28,Jakarta Selatan,8.0,2023-07-09
+2023,28,Jakarta Timur,12.0,2023-07-09
+2023,28,Jakarta Utara,1.0,2023-07-09
+2023,28,Kab. Kep. Seribu,0.0,2023-07-09
+2023,29,Jakarta Barat,2.0,2023-07-16
+2023,29,Jakarta Pusat,3.0,2023-07-16
+2023,29,Jakarta Selatan,6.0,2023-07-16
+2023,29,Jakarta Timur,7.0,2023-07-16
+2023,29,Jakarta Utara,0.0,2023-07-16
+2023,29,Kab. Kep. Seribu,0.0,2023-07-16
+2023,30,Jakarta Barat,5.0,2023-07-23
+2023,30,Jakarta Pusat,1.0,2023-07-23
+2023,30,Jakarta Selatan,3.0,2023-07-23
+2023,30,Jakarta Timur,6.0,2023-07-23
+2023,30,Jakarta Utara,2.0,2023-07-23
+2023,30,Kab. Kep. Seribu,0.0,2023-07-23
+2023,31,Jakarta Barat,4.0,2023-07-30
+2023,31,Jakarta Pusat,3.0,2023-07-30
+2023,31,Jakarta Selatan,4.0,2023-07-30
+2023,31,Jakarta Timur,15.0,2023-07-30
+2023,31,Jakarta Utara,0.0,2023-07-30
+2023,31,Kab. Kep. Seribu,0.0,2023-07-30
+2023,32,Jakarta Barat,6.0,2023-08-06
+2023,32,Jakarta Pusat,3.0,2023-08-06
+2023,32,Jakarta Selatan,6.0,2023-08-06
+2023,32,Jakarta Timur,20.0,2023-08-06
+2023,32,Jakarta Utara,0.0,2023-08-06
+2023,32,Kab. Kep. Seribu,0.0,2023-08-06
+2023,33,Jakarta Barat,5.0,2023-08-13
+2023,33,Jakarta Pusat,3.0,2023-08-13
+2023,33,Jakarta Selatan,8.0,2023-08-13
+2023,33,Jakarta Timur,11.0,2023-08-13
+2023,33,Jakarta Utara,0.0,2023-08-13
+2023,33,Kab. Kep. Seribu,0.0,2023-08-13
+2023,34,Jakarta Barat,0.0,2023-08-20
+2023,34,Jakarta Pusat,4.0,2023-08-20
+2023,34,Jakarta Selatan,5.0,2023-08-20
+2023,34,Jakarta Timur,6.0,2023-08-20
+2023,34,Jakarta Utara,0.0,2023-08-20
+2023,34,Kab. Kep. Seribu,0.0,2023-08-20
+2023,35,Jakarta Barat,3.0,2023-08-27
+2023,35,Jakarta Pusat,2.0,2023-08-27
+2023,35,Jakarta Selatan,8.0,2023-08-27
+2023,35,Jakarta Timur,15.0,2023-08-27
+2023,35,Jakarta Utara,1.0,2023-08-27
+2023,35,Kab. Kep. Seribu,0.0,2023-08-27
+2023,36,Jakarta Barat,0.0,2023-09-03
+2023,36,Jakarta Pusat,3.0,2023-09-03
+2023,36,Jakarta Selatan,6.0,2023-09-03
+2023,36,Jakarta Timur,6.0,2023-09-03
+2023,36,Jakarta Utara,0.0,2023-09-03
+2023,36,Kab. Kep. Seribu,0.0,2023-09-03
+2023,37,Jakarta Barat,8.0,2023-09-10
+2023,37,Jakarta Pusat,2.0,2023-09-10
+2023,37,Jakarta Selatan,98.0,2023-09-10
+2023,37,Jakarta Timur,6.0,2023-09-10
+2023,37,Jakarta Utara,0.0,2023-09-10
+2023,37,Kab. Kep. Seribu,0.0,2023-09-10
+2023,38,Jakarta Barat,4.0,2023-09-17
+2023,38,Jakarta Pusat,5.0,2023-09-17
+2023,38,Jakarta Selatan,13.0,2023-09-17
+2023,38,Jakarta Timur,7.0,2023-09-17
+2023,38,Jakarta Utara,1.0,2023-09-17
+2023,38,Kab. Kep. Seribu,0.0,2023-09-17
+2023,39,Jakarta Barat,11.0,2023-09-24
+2023,39,Jakarta Pusat,2.0,2023-09-24
+2023,39,Jakarta Selatan,76.0,2023-09-24
+2023,39,Jakarta Timur,19.0,2023-09-24
+2023,39,Jakarta Utara,0.0,2023-09-24
+2023,39,Kab. Kep. Seribu,0.0,2023-09-24
+2023,40,Jakarta Barat,2.0,2023-10-01
+2023,40,Jakarta Pusat,4.0,2023-10-01
+2023,40,Jakarta Selatan,23.0,2023-10-01
+2023,40,Jakarta Timur,13.0,2023-10-01
+2023,40,Jakarta Utara,1.0,2023-10-01
+2023,40,Kab. Kep. Seribu,0.0,2023-10-01
+2023,41,Jakarta Barat,1.0,2023-10-08
+2023,41,Jakarta Pusat,2.0,2023-10-08
+2023,41,Jakarta Selatan,111.0,2023-10-08
+2023,41,Jakarta Timur,8.0,2023-10-08
+2023,41,Jakarta Utara,2.0,2023-10-08
+2023,41,Kab. Kep. Seribu,0.0,2023-10-08
+2023,42,Jakarta Barat,0.0,2023-10-15
+2023,42,Jakarta Pusat,6.0,2023-10-15
+2023,42,Jakarta Selatan,100.0,2023-10-15
+2023,42,Jakarta Timur,7.0,2023-10-15
+2023,42,Jakarta Utara,2.0,2023-10-15
+2023,42,Kab. Kep. Seribu,1.0,2023-10-15
+2023,43,Jakarta Barat,3.0,2023-10-22
+2023,43,Jakarta Pusat,2.0,2023-10-22
+2023,43,Jakarta Selatan,83.0,2023-10-22
+2023,43,Jakarta Timur,14.0,2023-10-22
+2023,43,Jakarta Utara,0.0,2023-10-22
+2023,43,Kab. Kep. Seribu,0.0,2023-10-22
+2023,44,Jakarta Barat,0.0,2023-10-29
+2023,44,Jakarta Pusat,3.0,2023-10-29
+2023,44,Jakarta Selatan,98.0,2023-10-29
+2023,44,Jakarta Timur,9.0,2023-10-29
+2023,44,Jakarta Utara,0.0,2023-10-29
+2023,44,Kab. Kep. Seribu,0.0,2023-10-29
+2023,45,Jakarta Barat,2.0,2023-11-05
+2023,45,Jakarta Pusat,4.0,2023-11-05
+2023,45,Jakarta Selatan,97.0,2023-11-05
+2023,45,Jakarta Timur,12.0,2023-11-05
+2023,45,Jakarta Utara,0.0,2023-11-05
+2023,45,Kab. Kep. Seribu,0.0,2023-11-05
+2023,46,Jakarta Barat,1.0,2023-11-12
+2023,46,Jakarta Pusat,3.0,2023-11-12
+2023,46,Jakarta Selatan,90.0,2023-11-12
+2023,46,Jakarta Timur,16.0,2023-11-12
+2023,46,Jakarta Utara,2.0,2023-11-12
+2023,46,Kab. Kep. Seribu,0.0,2023-11-12
+2023,47,Jakarta Barat,2.0,2023-11-19
+2023,47,Jakarta Pusat,0.0,2023-11-19
+2023,47,Jakarta Selatan,84.0,2023-11-19
+2023,47,Jakarta Timur,6.0,2023-11-19
+2023,47,Jakarta Utara,0.0,2023-11-19
+2023,47,Kab. Kep. Seribu,0.0,2023-11-19
+2023,48,Jakarta Barat,0.0,2023-11-26
+2023,48,Jakarta Pusat,1.0,2023-11-26
+2023,48,Jakarta Selatan,108.0,2023-11-26
+2023,48,Jakarta Timur,7.0,2023-11-26
+2023,48,Jakarta Utara,0.0,2023-11-26
+2023,48,Kab. Kep. Seribu,0.0,2023-11-26
+2023,49,Jakarta Barat,10.0,2023-12-03
+2023,49,Jakarta Pusat,5.0,2023-12-03
+2023,49,Jakarta Selatan,123.0,2023-12-03
+2023,49,Jakarta Timur,8.0,2023-12-03
+2023,49,Jakarta Utara,3.0,2023-12-03
+2023,49,Kab. Kep. Seribu,0.0,2023-12-03
+2023,50,Jakarta Barat,8.0,2023-12-10
+2023,50,Jakarta Pusat,4.0,2023-12-10
+2023,50,Jakarta Selatan,1.0,2023-12-10
+2023,50,Jakarta Timur,2.0,2023-12-10
+2023,50,Jakarta Utara,0.0,2023-12-10
+2023,50,Kab. Kep. Seribu,0.0,2023-12-10
+2023,51,Jakarta Barat,8.0,2023-12-17
+2023,51,Jakarta Pusat,3.0,2023-12-17
+2023,51,Jakarta Selatan,102.0,2023-12-17
+2023,51,Jakarta Timur,2.0,2023-12-17
+2023,51,Jakarta Utara,0.0,2023-12-17
+2023,51,Kab. Kep. Seribu,0.0,2023-12-17
+2023,52,Jakarta Barat,15.0,2023-12-24
+2023,52,Jakarta Pusat,4.0,2023-12-24
+2023,52,Jakarta Selatan,90.0,2023-12-24
+2023,52,Jakarta Timur,5.0,2023-12-24
+2023,52,Jakarta Utara,0.0,2023-12-24
+2023,52,Kab. Kep. Seribu,0.0,2023-12-24
+2023,53,Jakarta Barat,0.0,2023-12-31
+2023,53,Jakarta Pusat,0.0,2023-12-31
+2023,53,Jakarta Selatan,0.0,2023-12-31
+2023,53,Jakarta Timur,0.0,2023-12-31
+2023,53,Jakarta Utara,0.0,2023-12-31
+2023,53,Kab. Kep. Seribu,0.0,2023-12-31
+2024,1,Jakarta Barat,9.0,2024-01-01
+2024,1,Jakarta Pusat,1.0,2024-01-01
+2024,1,Jakarta Selatan,94.0,2024-01-01
+2024,1,Jakarta Timur,3.0,2024-01-01
+2024,1,Jakarta Utara,0.0,2024-01-01
+2024,1,Kab. Kep. Seribu,0.0,2024-01-01
+2024,2,Jakarta Barat,1.0,2024-01-08
+2024,2,Jakarta Pusat,7.0,2024-01-08
+2024,2,Jakarta Selatan,88.0,2024-01-08
+2024,2,Jakarta Timur,6.0,2024-01-08
+2024,2,Jakarta Utara,0.0,2024-01-08
+2024,2,Kab. Kep. Seribu,2.0,2024-01-08
+2024,3,Jakarta Barat,19.0,2024-01-15
+2024,3,Jakarta Pusat,5.0,2024-01-15
+2024,3,Jakarta Selatan,92.0,2024-01-15
+2024,3,Jakarta Timur,3.0,2024-01-15
+2024,3,Jakarta Utara,0.0,2024-01-15
+2024,3,Kab. Kep. Seribu,0.0,2024-01-15
+2024,4,Jakarta Barat,49.0,2024-01-22
+2024,4,Jakarta Pusat,10.0,2024-01-22
+2024,4,Jakarta Selatan,122.0,2024-01-22
+2024,4,Jakarta Timur,1.0,2024-01-22
+2024,4,Jakarta Utara,0.0,2024-01-22
+2024,4,Kab. Kep. Seribu,0.0,2024-01-22
+2024,5,Jakarta Barat,30.0,2024-01-29
+2024,5,Jakarta Pusat,17.0,2024-01-29
+2024,5,Jakarta Selatan,114.0,2024-01-29
+2024,5,Jakarta Timur,6.0,2024-01-29
+2024,5,Jakarta Utara,3.0,2024-01-29
+2024,5,Kab. Kep. Seribu,2.0,2024-01-29
+2024,6,Jakarta Barat,23.0,2024-02-05
+2024,6,Jakarta Pusat,9.0,2024-02-05
+2024,6,Jakarta Selatan,112.0,2024-02-05
+2024,6,Jakarta Timur,10.0,2024-02-05
+2024,6,Jakarta Utara,1.0,2024-02-05
+2024,6,Kab. Kep. Seribu,1.0,2024-02-05
+2024,7,Jakarta Barat,9.0,2024-02-12
+2024,7,Jakarta Pusat,32.0,2024-02-12
+2024,7,Jakarta Selatan,113.0,2024-02-12
+2024,7,Jakarta Timur,6.0,2024-02-12
+2024,7,Jakarta Utara,0.0,2024-02-12
+2024,7,Kab. Kep. Seribu,1.0,2024-02-12
+2024,8,Jakarta Barat,32.0,2024-02-19
+2024,8,Jakarta Pusat,13.0,2024-02-19
+2024,8,Jakarta Selatan,181.0,2024-02-19
+2024,8,Jakarta Timur,17.0,2024-02-19
+2024,8,Jakarta Utara,1.0,2024-02-19
+2024,8,Kab. Kep. Seribu,0.0,2024-02-19
+2024,9,Jakarta Barat,6.0,2024-02-26
+2024,9,Jakarta Pusat,9.0,2024-02-26
+2024,9,Jakarta Selatan,231.0,2024-02-26
+2024,9,Jakarta Timur,26.0,2024-02-26
+2024,9,Jakarta Utara,1.0,2024-02-26
+2024,9,Kab. Kep. Seribu,2.0,2024-02-26
+2024,10,Jakarta Barat,6.0,2024-03-04
+2024,10,Jakarta Pusat,22.0,2024-03-04
+2024,10,Jakarta Selatan,209.0,2024-03-04
+2024,10,Jakarta Timur,22.0,2024-03-04
+2024,10,Jakarta Utara,5.0,2024-03-04
+2024,10,Kab. Kep. Seribu,0.0,2024-03-04
+2024,11,Jakarta Barat,39.0,2024-03-11
+2024,11,Jakarta Pusat,16.0,2024-03-11
+2024,11,Jakarta Selatan,216.0,2024-03-11
+2024,11,Jakarta Timur,26.0,2024-03-11
+2024,11,Jakarta Utara,2.0,2024-03-11
+2024,11,Kab. Kep. Seribu,0.0,2024-03-11
+2024,12,Jakarta Barat,28.0,2024-03-18
+2024,12,Jakarta Pusat,61.0,2024-03-18
+2024,12,Jakarta Selatan,296.0,2024-03-18
+2024,12,Jakarta Timur,42.0,2024-03-18
+2024,12,Jakarta Utara,5.0,2024-03-18
+2024,12,Kab. Kep. Seribu,0.0,2024-03-18
+2024,13,Jakarta Barat,28.0,2024-03-25
+2024,13,Jakarta Pusat,58.0,2024-03-25
+2024,13,Jakarta Selatan,102.0,2024-03-25
+2024,13,Jakarta Timur,50.0,2024-03-25
+2024,13,Jakarta Utara,9.0,2024-03-25
+2024,13,Kab. Kep. Seribu,0.0,2024-03-25
+2024,14,Jakarta Barat,6.0,2024-04-01
+2024,14,Jakarta Pusat,54.0,2024-04-01
+2024,14,Jakarta Selatan,126.0,2024-04-01
+2024,14,Jakarta Timur,54.0,2024-04-01
+2024,14,Jakarta Utara,12.0,2024-04-01
+2024,14,Kab. Kep. Seribu,0.0,2024-04-01
+2024,15,Jakarta Barat,21.0,2024-04-08
+2024,15,Jakarta Pusat,50.0,2024-04-08
+2024,15,Jakarta Selatan,77.0,2024-04-08
+2024,15,Jakarta Timur,19.0,2024-04-08
+2024,15,Jakarta Utara,0.0,2024-04-08
+2024,15,Kab. Kep. Seribu,0.0,2024-04-08
+2024,16,Jakarta Barat,11.0,2024-04-15
+2024,16,Jakarta Pusat,88.0,2024-04-15
+2024,16,Jakarta Selatan,54.0,2024-04-15
+2024,16,Jakarta Timur,103.0,2024-04-15
+2024,16,Jakarta Utara,9.0,2024-04-15
+2024,16,Kab. Kep. Seribu,1.0,2024-04-15
+2024,17,Jakarta Barat,29.0,2024-04-22
+2024,17,Jakarta Pusat,94.0,2024-04-22
+2024,17,Jakarta Selatan,102.0,2024-04-22
+2024,17,Jakarta Timur,120.0,2024-04-22
+2024,17,Jakarta Utara,14.0,2024-04-22
+2024,17,Kab. Kep. Seribu,0.0,2024-04-22
+2024,18,Jakarta Barat,43.0,2024-04-29
+2024,18,Jakarta Pusat,113.0,2024-04-29
+2024,18,Jakarta Selatan,80.0,2024-04-29
+2024,18,Jakarta Timur,122.0,2024-04-29
+2024,18,Jakarta Utara,8.0,2024-04-29
+2024,18,Kab. Kep. Seribu,0.0,2024-04-29
+2024,19,Jakarta Barat,40.0,2024-05-06
+2024,19,Jakarta Pusat,64.0,2024-05-06
+2024,19,Jakarta Selatan,118.0,2024-05-06
+2024,19,Jakarta Timur,127.0,2024-05-06
+2024,19,Jakarta Utara,8.0,2024-05-06
+2024,19,Kab. Kep. Seribu,1.0,2024-05-06
+2024,20,Jakarta Barat,51.0,2024-05-13
+2024,20,Jakarta Pusat,73.0,2024-05-13
+2024,20,Jakarta Selatan,118.0,2024-05-13
+2024,20,Jakarta Timur,138.0,2024-05-13
+2024,20,Jakarta Utara,18.0,2024-05-13
+2024,20,Kab. Kep. Seribu,1.0,2024-05-13
+2024,21,Jakarta Barat,18.0,2024-05-20
+2024,21,Jakarta Pusat,45.0,2024-05-20
+2024,21,Jakarta Selatan,124.0,2024-05-20
+2024,21,Jakarta Timur,40.0,2024-05-20
+2024,21,Jakarta Utara,6.0,2024-05-20
+2024,21,Kab. Kep. Seribu,0.0,2024-05-20
+2024,22,Jakarta Barat,37.0,2024-05-27
+2024,22,Jakarta Pusat,37.0,2024-05-27
+2024,22,Jakarta Selatan,87.0,2024-05-27
+2024,22,Jakarta Timur,71.0,2024-05-27
+2024,22,Jakarta Utara,13.0,2024-05-27
+2024,22,Kab. Kep. Seribu,1.0,2024-05-27
+2024,23,Jakarta Barat,26.0,2024-06-03
+2024,23,Jakarta Pusat,26.0,2024-06-03
+2024,23,Jakarta Selatan,69.0,2024-06-03
+2024,23,Jakarta Timur,69.0,2024-06-03
+2024,23,Jakarta Utara,7.0,2024-06-03
+2024,23,Kab. Kep. Seribu,1.0,2024-06-03
+2024,24,Jakarta Barat,13.0,2024-06-10
+2024,24,Jakarta Pusat,25.0,2024-06-10
+2024,24,Jakarta Selatan,67.0,2024-06-10
+2024,24,Jakarta Timur,76.0,2024-06-10
+2024,24,Jakarta Utara,8.0,2024-06-10
+2024,24,Kab. Kep. Seribu,0.0,2024-06-10
+2024,25,Jakarta Barat,17.0,2024-06-17
+2024,25,Jakarta Pusat,40.0,2024-06-17
+2024,25,Jakarta Selatan,41.0,2024-06-17
+2024,25,Jakarta Timur,22.0,2024-06-17
+2024,25,Jakarta Utara,1.0,2024-06-17
+2024,25,Kab. Kep. Seribu,2.0,2024-06-17
+2024,26,Jakarta Barat,20.0,2024-06-24
+2024,26,Jakarta Pusat,47.0,2024-06-24
+2024,26,Jakarta Selatan,47.0,2024-06-24
+2024,26,Jakarta Timur,38.0,2024-06-24
+2024,26,Jakarta Utara,2.0,2024-06-24
+2024,26,Kab. Kep. Seribu,0.0,2024-06-24
+2024,27,Jakarta Barat,11.0,2024-07-01
+2024,27,Jakarta Pusat,30.0,2024-07-01
+2024,27,Jakarta Selatan,52.0,2024-07-01
+2024,27,Jakarta Timur,32.0,2024-07-01
+2024,27,Jakarta Utara,5.0,2024-07-01
+2024,27,Kab. Kep. Seribu,0.0,2024-07-01
+2024,28,Jakarta Barat,10.0,2024-07-08
+2024,28,Jakarta Pusat,29.0,2024-07-08
+2024,28,Jakarta Selatan,37.0,2024-07-08
+2024,28,Jakarta Timur,50.0,2024-07-08
+2024,28,Jakarta Utara,1.0,2024-07-08
+2024,28,Kab. Kep. Seribu,0.0,2024-07-08
+2024,29,Jakarta Barat,5.0,2024-07-15
+2024,29,Jakarta Pusat,27.0,2024-07-15
+2024,29,Jakarta Selatan,24.0,2024-07-15
+2024,29,Jakarta Timur,7.0,2024-07-15
+2024,29,Jakarta Utara,2.0,2024-07-15
+2024,29,Kab. Kep. Seribu,0.0,2024-07-15
+2024,30,Jakarta Barat,8.0,2024-07-22
+2024,30,Jakarta Pusat,21.0,2024-07-22
+2024,30,Jakarta Selatan,44.0,2024-07-22
+2024,30,Jakarta Timur,32.0,2024-07-22
+2024,30,Jakarta Utara,4.0,2024-07-22
+2024,30,Kab. Kep. Seribu,0.0,2024-07-22
+2024,31,Jakarta Barat,20.0,2024-07-29
+2024,31,Jakarta Pusat,17.0,2024-07-29
+2024,31,Jakarta Selatan,49.0,2024-07-29
+2024,31,Jakarta Timur,5.0,2024-07-29
+2024,31,Jakarta Utara,9.0,2024-07-29
+2024,31,Kab. Kep. Seribu,0.0,2024-07-29
+2024,32,Jakarta Barat,5.0,2024-08-05
+2024,32,Jakarta Pusat,13.0,2024-08-05
+2024,32,Jakarta Selatan,46.0,2024-08-05
+2024,32,Jakarta Timur,26.0,2024-08-05
+2024,32,Jakarta Utara,6.0,2024-08-05
+2024,32,Kab. Kep. Seribu,0.0,2024-08-05
+2024,33,Jakarta Barat,9.0,2024-08-12
+2024,33,Jakarta Pusat,11.0,2024-08-12
+2024,33,Jakarta Selatan,35.0,2024-08-12
+2024,33,Jakarta Timur,13.0,2024-08-12
+2024,33,Jakarta Utara,1.0,2024-08-12
+2024,33,Kab. Kep. Seribu,1.0,2024-08-12
+2024,34,Jakarta Barat,13.0,2024-08-19
+2024,34,Jakarta Pusat,11.0,2024-08-19
+2024,34,Jakarta Selatan,37.0,2024-08-19
+2024,34,Jakarta Timur,5.0,2024-08-19
+2024,34,Jakarta Utara,2.0,2024-08-19
+2024,34,Kab. Kep. Seribu,0.0,2024-08-19
+2024,35,Jakarta Barat,13.0,2024-08-26
+2024,35,Jakarta Pusat,8.0,2024-08-26
+2024,35,Jakarta Selatan,24.0,2024-08-26
+2024,35,Jakarta Timur,6.0,2024-08-26
+2024,35,Jakarta Utara,1.0,2024-08-26
+2024,35,Kab. Kep. Seribu,0.0,2024-08-26
+2024,36,Jakarta Barat,14.0,2024-09-02
+2024,36,Jakarta Pusat,12.0,2024-09-02
+2024,36,Jakarta Selatan,29.0,2024-09-02
+2024,36,Jakarta Timur,15.0,2024-09-02
+2024,36,Jakarta Utara,3.0,2024-09-02
+2024,36,Kab. Kep. Seribu,0.0,2024-09-02
+2024,37,Jakarta Barat,14.0,2024-09-09
+2024,37,Jakarta Pusat,14.0,2024-09-09
+2024,37,Jakarta Selatan,26.0,2024-09-09
+2024,37,Jakarta Timur,6.0,2024-09-09
+2024,37,Jakarta Utara,2.0,2024-09-09
+2024,37,Kab. Kep. Seribu,0.0,2024-09-09
+2024,38,Jakarta Barat,17.0,2024-09-16
+2024,38,Jakarta Pusat,17.0,2024-09-16
+2024,38,Jakarta Selatan,19.0,2024-09-16
+2024,38,Jakarta Timur,17.0,2024-09-16
+2024,38,Jakarta Utara,0.0,2024-09-16
+2024,38,Kab. Kep. Seribu,0.0,2024-09-16
+2024,39,Jakarta Barat,10.0,2024-09-23
+2024,39,Jakarta Pusat,10.0,2024-09-23
+2024,39,Jakarta Selatan,8.0,2024-09-23
+2024,39,Jakarta Timur,20.0,2024-09-23
+2024,39,Jakarta Utara,2.0,2024-09-23
+2024,39,Kab. Kep. Seribu,0.0,2024-09-23
+2024,40,Jakarta Barat,11.0,2024-09-30
+2024,40,Jakarta Pusat,16.0,2024-09-30
+2024,40,Jakarta Selatan,15.0,2024-09-30
+2024,40,Jakarta Timur,8.0,2024-09-30
+2024,40,Jakarta Utara,0.0,2024-09-30
+2024,40,Kab. Kep. Seribu,0.0,2024-09-30
+2024,41,Jakarta Barat,16.0,2024-10-07
+2024,41,Jakarta Pusat,10.0,2024-10-07
+2024,41,Jakarta Selatan,21.0,2024-10-07
+2024,41,Jakarta Timur,11.0,2024-10-07
+2024,41,Jakarta Utara,3.0,2024-10-07
+2024,41,Kab. Kep. Seribu,0.0,2024-10-07
+2024,42,Jakarta Barat,15.0,2024-10-14
+2024,42,Jakarta Pusat,13.0,2024-10-14
+2024,42,Jakarta Selatan,14.0,2024-10-14
+2024,42,Jakarta Timur,20.0,2024-10-14
+2024,42,Jakarta Utara,2.0,2024-10-14
+2024,42,Kab. Kep. Seribu,0.0,2024-10-14
+2024,43,Jakarta Barat,9.0,2024-10-21
+2024,43,Jakarta Pusat,13.0,2024-10-21
+2024,43,Jakarta Selatan,20.0,2024-10-21
+2024,43,Jakarta Timur,21.0,2024-10-21
+2024,43,Jakarta Utara,3.0,2024-10-21
+2024,43,Kab. Kep. Seribu,0.0,2024-10-21
+2024,44,Jakarta Barat,9.0,2024-10-28
+2024,44,Jakarta Pusat,11.0,2024-10-28
+2024,44,Jakarta Selatan,10.0,2024-10-28
+2024,44,Jakarta Timur,16.0,2024-10-28
+2024,44,Jakarta Utara,1.0,2024-10-28
+2024,44,Kab. Kep. Seribu,0.0,2024-10-28
+2024,45,Jakarta Barat,14.0,2024-11-04
+2024,45,Jakarta Pusat,10.0,2024-11-04
+2024,45,Jakarta Selatan,19.0,2024-11-04
+2024,45,Jakarta Timur,15.0,2024-11-04
+2024,45,Jakarta Utara,2.0,2024-11-04
+2024,45,Kab. Kep. Seribu,0.0,2024-11-04
+2024,46,Jakarta Barat,13.0,2024-11-11
+2024,46,Jakarta Pusat,19.0,2024-11-11
+2024,46,Jakarta Selatan,20.0,2024-11-11
+2024,46,Jakarta Timur,11.0,2024-11-11
+2024,46,Jakarta Utara,3.0,2024-11-11
+2024,46,Kab. Kep. Seribu,0.0,2024-11-11
+2024,47,Jakarta Barat,12.0,2024-11-18
+2024,47,Jakarta Pusat,23.0,2024-11-18
+2024,47,Jakarta Selatan,30.0,2024-11-18
+2024,47,Jakarta Timur,11.0,2024-11-18
+2024,47,Jakarta Utara,0.0,2024-11-18
+2024,47,Kab. Kep. Seribu,0.0,2024-11-18
+2024,48,Jakarta Barat,19.0,2024-11-25
+2024,48,Jakarta Pusat,24.0,2024-11-25
+2024,48,Jakarta Selatan,12.0,2024-11-25
+2024,48,Jakarta Timur,15.0,2024-11-25
+2024,48,Jakarta Utara,2.0,2024-11-25
+2024,48,Kab. Kep. Seribu,0.0,2024-11-25
+2024,49,Jakarta Barat,23.0,2024-12-02
+2024,49,Jakarta Pusat,23.0,2024-12-02
+2024,49,Jakarta Selatan,29.0,2024-12-02
+2024,49,Jakarta Timur,23.0,2024-12-02
+2024,49,Jakarta Utara,19.0,2024-12-02
+2024,49,Kab. Kep. Seribu,0.0,2024-12-02
+2024,50,Jakarta Barat,29.0,2024-12-09
+2024,50,Jakarta Pusat,35.0,2024-12-09
+2024,50,Jakarta Selatan,34.0,2024-12-09
+2024,50,Jakarta Timur,25.0,2024-12-09
+2024,50,Jakarta Utara,1.0,2024-12-09
+2024,50,Kab. Kep. Seribu,1.0,2024-12-09
+2024,51,Jakarta Barat,22.0,2024-12-16
+2024,51,Jakarta Pusat,36.0,2024-12-16
+2024,51,Jakarta Selatan,40.0,2024-12-16
+2024,51,Jakarta Timur,32.0,2024-12-16
+2024,51,Jakarta Utara,2.0,2024-12-16
+2024,51,Kab. Kep. Seribu,1.0,2024-12-16
+2024,52,Jakarta Barat,31.0,2024-12-23
+2024,52,Jakarta Pusat,39.0,2024-12-23
+2024,52,Jakarta Selatan,41.0,2024-12-23
+2024,52,Jakarta Timur,30.0,2024-12-23
+2024,52,Jakarta Utara,4.0,2024-12-23
+2024,52,Kab. Kep. Seribu,0.0,2024-12-23
+2024,53,Jakarta Barat,0.0,2024-12-30
+2024,53,Jakarta Pusat,0.0,2024-12-30
+2024,53,Jakarta Selatan,0.0,2024-12-30
+2024,53,Jakarta Timur,0.0,2024-12-30
+2024,53,Jakarta Utara,0.0,2024-12-30
+2024,53,Kab. Kep. Seribu,0.0,2024-12-30
+2025,1,Jakarta Barat,29.0,2025-01-01
+2025,1,Jakarta Pusat,28.0,2025-01-01
+2025,1,Jakarta Selatan,35.0,2025-01-01
+2025,1,Jakarta Timur,39.0,2025-01-01
+2025,1,Jakarta Utara,3.0,2025-01-01
+2025,1,Kab. Kep. Seribu,0.0,2025-01-01
+2025,2,Jakarta Barat,33.0,2025-01-08
+2025,2,Jakarta Pusat,31.0,2025-01-08
+2025,2,Jakarta Selatan,47.0,2025-01-08
+2025,2,Jakarta Timur,26.0,2025-01-08
+2025,2,Jakarta Utara,7.0,2025-01-08
+2025,2,Kab. Kep. Seribu,0.0,2025-01-08
+2025,3,Jakarta Barat,27.0,2025-01-15
+2025,3,Jakarta Pusat,29.0,2025-01-15
+2025,3,Jakarta Selatan,33.0,2025-01-15
+2025,3,Jakarta Timur,35.0,2025-01-15
+2025,3,Jakarta Utara,2.0,2025-01-15
+2025,3,Kab. Kep. Seribu,0.0,2025-01-15
+2025,4,Jakarta Barat,14.0,2025-01-22
+2025,4,Jakarta Pusat,37.0,2025-01-22
+2025,4,Jakarta Selatan,18.0,2025-01-22
+2025,4,Jakarta Timur,30.0,2025-01-22
+2025,4,Jakarta Utara,5.0,2025-01-22
+2025,4,Kab. Kep. Seribu,1.0,2025-01-22
+2025,5,Jakarta Barat,43.0,2025-01-29
+2025,5,Jakarta Pusat,23.0,2025-01-29
+2025,5,Jakarta Selatan,13.0,2025-01-29
+2025,5,Jakarta Timur,9.0,2025-01-29
+2025,5,Jakarta Utara,5.0,2025-01-29
+2025,5,Kab. Kep. Seribu,1.0,2025-01-29
+2025,6,Jakarta Barat,33.0,2025-02-05
+2025,6,Jakarta Pusat,21.0,2025-02-05
+2025,6,Jakarta Selatan,18.0,2025-02-05
+2025,6,Jakarta Timur,20.0,2025-02-05
+2025,6,Jakarta Utara,11.0,2025-02-05
+2025,6,Kab. Kep. Seribu,1.0,2025-02-05
+2025,7,Jakarta Barat,30.0,2025-02-12
+2025,7,Jakarta Pusat,46.0,2025-02-12
+2025,7,Jakarta Selatan,23.0,2025-02-12
+2025,7,Jakarta Timur,26.0,2025-02-12
+2025,7,Jakarta Utara,7.0,2025-02-12
+2025,7,Kab. Kep. Seribu,0.0,2025-02-12
+2025,8,Jakarta Barat,8.0,2025-02-19
+2025,8,Jakarta Pusat,47.0,2025-02-19
+2025,8,Jakarta Selatan,48.0,2025-02-19
+2025,8,Jakarta Timur,13.0,2025-02-19
+2025,8,Jakarta Utara,4.0,2025-02-19
+2025,8,Kab. Kep. Seribu,0.0,2025-02-19
+2025,9,Jakarta Barat,6.0,2025-02-26
+2025,9,Jakarta Pusat,58.0,2025-02-26
+2025,9,Jakarta Selatan,49.0,2025-02-26
+2025,9,Jakarta Timur,20.0,2025-02-26
+2025,9,Jakarta Utara,4.0,2025-02-26
+2025,9,Kab. Kep. Seribu,0.0,2025-02-26
+2025,10,Jakarta Barat,13.0,2025-03-05
+2025,10,Jakarta Pusat,63.0,2025-03-05
+2025,10,Jakarta Selatan,37.0,2025-03-05
+2025,10,Jakarta Timur,34.0,2025-03-05
+2025,10,Jakarta Utara,6.0,2025-03-05
+2025,10,Kab. Kep. Seribu,1.0,2025-03-05
+2025,11,Jakarta Barat,32.0,2025-03-12
+2025,11,Jakarta Pusat,59.0,2025-03-12
+2025,11,Jakarta Selatan,30.0,2025-03-12
+2025,11,Jakarta Timur,27.0,2025-03-12
+2025,11,Jakarta Utara,10.0,2025-03-12
+2025,11,Kab. Kep. Seribu,0.0,2025-03-12
+2025,12,Jakarta Barat,25.0,2025-03-19
+2025,12,Jakarta Pusat,73.0,2025-03-19
+2025,12,Jakarta Selatan,43.0,2025-03-19
+2025,12,Jakarta Timur,39.0,2025-03-19
+2025,12,Jakarta Utara,40.0,2025-03-19
+2025,12,Kab. Kep. Seribu,0.0,2025-03-19
+2025,13,Jakarta Barat,21.0,2025-03-26
+2025,13,Jakarta Pusat,36.0,2025-03-26
+2025,13,Jakarta Selatan,22.0,2025-03-26
+2025,13,Jakarta Timur,20.0,2025-03-26
+2025,13,Jakarta Utara,7.0,2025-03-26
+2025,13,Kab. Kep. Seribu,1.0,2025-03-26
+2025,14,Jakarta Barat,15.0,2025-04-02
+2025,14,Jakarta Pusat,46.0,2025-04-02
+2025,14,Jakarta Selatan,13.0,2025-04-02
+2025,14,Jakarta Timur,32.0,2025-04-02
+2025,14,Jakarta Utara,7.0,2025-04-02
+2025,14,Kab. Kep. Seribu,0.0,2025-04-02
+2025,15,Jakarta Barat,22.0,2025-04-09
+2025,15,Jakarta Pusat,59.0,2025-04-09
+2025,15,Jakarta Selatan,15.0,2025-04-09
+2025,15,Jakarta Timur,49.0,2025-04-09
+2025,15,Jakarta Utara,9.0,2025-04-09
+2025,15,Kab. Kep. Seribu,0.0,2025-04-09
+2025,16,Jakarta Barat,24.0,2025-04-16
+2025,16,Jakarta Pusat,36.0,2025-04-16
+2025,16,Jakarta Selatan,27.0,2025-04-16
+2025,16,Jakarta Timur,46.0,2025-04-16
+2025,16,Jakarta Utara,9.0,2025-04-16
+2025,16,Kab. Kep. Seribu,0.0,2025-04-16
+2025,17,Jakarta Barat,15.0,2025-04-23
+2025,17,Jakarta Pusat,30.0,2025-04-23
+2025,17,Jakarta Selatan,24.0,2025-04-23
+2025,17,Jakarta Timur,26.0,2025-04-23
+2025,17,Jakarta Utara,4.0,2025-04-23
+2025,17,Kab. Kep. Seribu,0.0,2025-04-23
+2025,18,Jakarta Barat,13.0,2025-04-30
+2025,18,Jakarta Pusat,35.0,2025-04-30
+2025,18,Jakarta Selatan,17.0,2025-04-30
+2025,18,Jakarta Timur,55.0,2025-04-30
+2025,18,Jakarta Utara,8.0,2025-04-30
+2025,18,Kab. Kep. Seribu,1.0,2025-04-30
+2025,19,Jakarta Barat,24.0,2025-05-07
+2025,19,Jakarta Pusat,67.0,2025-05-07
+2025,19,Jakarta Selatan,13.0,2025-05-07
+2025,19,Jakarta Timur,27.0,2025-05-07
+2025,19,Jakarta Utara,6.0,2025-05-07
+2025,19,Kab. Kep. Seribu,0.0,2025-05-07
+2025,20,Jakarta Barat,19.0,2025-05-14
+2025,20,Jakarta Pusat,35.0,2025-05-14
+2025,20,Jakarta Selatan,14.0,2025-05-14
+2025,20,Jakarta Timur,36.0,2025-05-14
+2025,20,Jakarta Utara,6.0,2025-05-14
+2025,20,Kab. Kep. Seribu,0.0,2025-05-14
+2025,21,Jakarta Barat,29.0,2025-05-21
+2025,21,Jakarta Pusat,44.0,2025-05-21
+2025,21,Jakarta Selatan,17.0,2025-05-21
+2025,21,Jakarta Timur,25.0,2025-05-21
+2025,21,Jakarta Utara,4.0,2025-05-21
+2025,21,Kab. Kep. Seribu,0.0,2025-05-21
+2025,22,Jakarta Barat,18.0,2025-05-28
+2025,22,Jakarta Pusat,49.0,2025-05-28
+2025,22,Jakarta Selatan,20.0,2025-05-28
+2025,22,Jakarta Timur,32.0,2025-05-28
+2025,22,Jakarta Utara,3.0,2025-05-28
+2025,22,Kab. Kep. Seribu,0.0,2025-05-28
+2025,23,Jakarta Barat,0.0,2025-06-04
+2025,23,Jakarta Pusat,39.0,2025-06-04
+2025,23,Jakarta Selatan,26.0,2025-06-04
+2025,23,Jakarta Timur,25.0,2025-06-04
+2025,23,Jakarta Utara,3.0,2025-06-04
+2025,23,Kab. Kep. Seribu,0.0,2025-06-04
+2025,24,Jakarta Barat,17.0,2025-06-11
+2025,24,Jakarta Pusat,28.0,2025-06-11
+2025,24,Jakarta Selatan,34.0,2025-06-11
+2025,24,Jakarta Timur,24.0,2025-06-11
+2025,24,Jakarta Utara,6.0,2025-06-11
+2025,24,Kab. Kep. Seribu,0.0,2025-06-11
+2025,25,Jakarta Barat,16.0,2025-06-18
+2025,25,Jakarta Pusat,46.0,2025-06-18
+2025,25,Jakarta Selatan,38.0,2025-06-18
+2025,25,Jakarta Timur,19.0,2025-06-18
+2025,25,Jakarta Utara,5.0,2025-06-18
+2025,25,Kab. Kep. Seribu,0.0,2025-06-18
+2025,26,Jakarta Barat,16.0,2025-06-25
+2025,26,Jakarta Pusat,52.0,2025-06-25
+2025,26,Jakarta Selatan,31.0,2025-06-25
+2025,26,Jakarta Timur,46.0,2025-06-25
+2025,26,Jakarta Utara,2.0,2025-06-25
+2025,26,Kab. Kep. Seribu,0.0,2025-06-25
+2025,27,Jakarta Barat,14.0,2025-07-02
+2025,27,Jakarta Pusat,44.0,2025-07-02
+2025,27,Jakarta Selatan,47.0,2025-07-02
+2025,27,Jakarta Timur,29.0,2025-07-02
+2025,27,Jakarta Utara,6.0,2025-07-02
+2025,27,Kab. Kep. Seribu,0.0,2025-07-02
+2025,28,Jakarta Barat,13.0,2025-07-09
+2025,28,Jakarta Pusat,35.0,2025-07-09
+2025,28,Jakarta Selatan,30.0,2025-07-09
+2025,28,Jakarta Timur,38.0,2025-07-09
+2025,28,Jakarta Utara,8.0,2025-07-09
+2025,28,Kab. Kep. Seribu,0.0,2025-07-09
+2025,29,Jakarta Barat,15.0,2025-07-16
+2025,29,Jakarta Pusat,24.0,2025-07-16
+2025,29,Jakarta Selatan,26.0,2025-07-16
+2025,29,Jakarta Timur,25.0,2025-07-16
+2025,29,Jakarta Utara,9.0,2025-07-16
+2025,29,Kab. Kep. Seribu,0.0,2025-07-16
+2025,30,Jakarta Barat,25.0,2025-07-23
+2025,30,Jakarta Pusat,42.0,2025-07-23
+2025,30,Jakarta Selatan,39.0,2025-07-23
+2025,30,Jakarta Timur,27.0,2025-07-23
+2025,30,Jakarta Utara,3.0,2025-07-23
+2025,30,Kab. Kep. Seribu,0.0,2025-07-23
+2025,31,Jakarta Barat,33.0,2025-07-30
+2025,31,Jakarta Pusat,44.0,2025-07-30
+2025,31,Jakarta Selatan,18.0,2025-07-30
+2025,31,Jakarta Timur,20.0,2025-07-30
+2025,31,Jakarta Utara,5.0,2025-07-30
+2025,31,Kab. Kep. Seribu,0.0,2025-07-30
+2025,32,Jakarta Barat,17.0,2025-08-06
+2025,32,Jakarta Pusat,53.0,2025-08-06
+2025,32,Jakarta Selatan,22.0,2025-08-06
+2025,32,Jakarta Timur,34.0,2025-08-06
+2025,32,Jakarta Utara,31.0,2025-08-06
+2025,32,Kab. Kep. Seribu,0.0,2025-08-06
+2025,33,Jakarta Barat,18.0,2025-08-13
+2025,33,Jakarta Pusat,40.0,2025-08-13
+2025,33,Jakarta Selatan,36.0,2025-08-13
+2025,33,Jakarta Timur,14.0,2025-08-13
+2025,33,Jakarta Utara,24.0,2025-08-13
+2025,33,Kab. Kep. Seribu,0.0,2025-08-13
+2025,34,Jakarta Barat,21.0,2025-08-20
+2025,34,Jakarta Pusat,32.0,2025-08-20
+2025,34,Jakarta Selatan,24.0,2025-08-20
+2025,34,Jakarta Timur,1.0,2025-08-20
+2025,34,Jakarta Utara,8.0,2025-08-20
+2025,34,Kab. Kep. Seribu,0.0,2025-08-20
+2025,35,Jakarta Barat,21.0,2025-08-27
+2025,35,Jakarta Pusat,37.0,2025-08-27
+2025,35,Jakarta Selatan,21.0,2025-08-27
+2025,35,Jakarta Timur,18.0,2025-08-27
+2025,35,Jakarta Utara,31.0,2025-08-27
+2025,35,Kab. Kep. Seribu,0.0,2025-08-27
+2025,36,Jakarta Barat,13.0,2025-09-03
+2025,36,Jakarta Pusat,36.0,2025-09-03
+2025,36,Jakarta Selatan,27.0,2025-09-03
+2025,36,Jakarta Timur,10.0,2025-09-03
+2025,36,Jakarta Utara,10.0,2025-09-03
+2025,36,Kab. Kep. Seribu,0.0,2025-09-03
+2025,37,Jakarta Barat,24.0,2025-09-10
+2025,37,Jakarta Pusat,40.0,2025-09-10
+2025,37,Jakarta Selatan,25.0,2025-09-10
+2025,37,Jakarta Timur,10.0,2025-09-10
+2025,37,Jakarta Utara,20.0,2025-09-10
+2025,37,Kab. Kep. Seribu,0.0,2025-09-10
+2025,38,Jakarta Barat,40.0,2025-09-17
+2025,38,Jakarta Pusat,41.0,2025-09-17
+2025,38,Jakarta Selatan,28.0,2025-09-17
+2025,38,Jakarta Timur,41.0,2025-09-17
+2025,38,Jakarta Utara,17.0,2025-09-17
+2025,38,Kab. Kep. Seribu,0.0,2025-09-17
+2025,39,Jakarta Barat,47.0,2025-09-24
+2025,39,Jakarta Pusat,47.0,2025-09-24
+2025,39,Jakarta Selatan,26.0,2025-09-24
+2025,39,Jakarta Timur,50.0,2025-09-24
+2025,39,Jakarta Utara,12.0,2025-09-24
+2025,39,Kab. Kep. Seribu,0.0,2025-09-24
+2025,40,Jakarta Barat,28.0,2025-10-01
+2025,40,Jakarta Pusat,40.0,2025-10-01
+2025,40,Jakarta Selatan,48.0,2025-10-01
+2025,40,Jakarta Timur,35.0,2025-10-01
+2025,40,Jakarta Utara,26.0,2025-10-01
+2025,40,Kab. Kep. Seribu,0.0,2025-10-01
+2025,41,Jakarta Barat,17.0,2025-10-08
+2025,41,Jakarta Pusat,30.0,2025-10-08
+2025,41,Jakarta Selatan,27.0,2025-10-08
+2025,41,Jakarta Timur,42.0,2025-10-08
+2025,41,Jakarta Utara,11.0,2025-10-08
+2025,41,Kab. Kep. Seribu,0.0,2025-10-08
+2025,42,Jakarta Barat,67.0,2025-10-15
+2025,42,Jakarta Pusat,37.0,2025-10-15
+2025,42,Jakarta Selatan,15.0,2025-10-15
+2025,42,Jakarta Timur,52.0,2025-10-15
+2025,42,Jakarta Utara,9.0,2025-10-15
+2025,42,Kab. Kep. Seribu,0.0,2025-10-15
+2025,43,Jakarta Barat,38.0,2025-10-22
+2025,43,Jakarta Pusat,44.0,2025-10-22
+2025,43,Jakarta Selatan,10.0,2025-10-22
+2025,43,Jakarta Timur,43.0,2025-10-22
+2025,43,Jakarta Utara,6.0,2025-10-22
+2025,43,Kab. Kep. Seribu,0.0,2025-10-22
+2025,44,Jakarta Barat,18.0,2025-10-29
+2025,44,Jakarta Pusat,17.0,2025-10-29
+2025,44,Jakarta Selatan,47.0,2025-10-29
+2025,44,Jakarta Timur,1.0,2025-10-29
+2025,44,Jakarta Utara,11.0,2025-10-29
+2025,44,Kab. Kep. Seribu,0.0,2025-10-29
+2025,45,Jakarta Barat,0.0,2025-11-05
+2025,45,Jakarta Pusat,32.0,2025-11-05
+2025,45,Jakarta Selatan,0.0,2025-11-05
+2025,45,Jakarta Timur,33.0,2025-11-05
+2025,45,Jakarta Utara,4.0,2025-11-05
+2025,45,Kab. Kep. Seribu,0.0,2025-11-05
+2025,46,Jakarta Barat,0.0,2025-11-12
+2025,46,Jakarta Pusat,15.0,2025-11-12
+2025,46,Jakarta Selatan,25.0,2025-11-12
+2025,46,Jakarta Timur,34.0,2025-11-12
+2025,46,Jakarta Utara,4.0,2025-11-12
+2025,46,Kab. Kep. Seribu,0.0,2025-11-12
+2025,47,Jakarta Barat,0.0,2025-11-19
+2025,47,Jakarta Pusat,26.0,2025-11-19
+2025,47,Jakarta Selatan,19.0,2025-11-19
+2025,47,Jakarta Timur,6.0,2025-11-19
+2025,47,Jakarta Utara,5.0,2025-11-19
+2025,47,Kab. Kep. Seribu,0.0,2025-11-19
+2025,48,Jakarta Barat,1.0,2025-11-26
+2025,48,Jakarta Pusat,23.0,2025-11-26
+2025,48,Jakarta Selatan,19.0,2025-11-26
+2025,48,Jakarta Timur,30.0,2025-11-26
+2025,48,Jakarta Utara,6.0,2025-11-26
+2025,48,Kab. Kep. Seribu,0.0,2025-11-26
+2025,49,Jakarta Barat,0.0,2025-12-03
+2025,49,Jakarta Pusat,12.0,2025-12-03
+2025,49,Jakarta Selatan,19.0,2025-12-03
+2025,49,Jakarta Timur,32.0,2025-12-03
+2025,49,Jakarta Utara,1.0,2025-12-03
+2025,49,Kab. Kep. Seribu,0.0,2025-12-03
+2025,50,Jakarta Barat,0.0,2025-12-10
+2025,50,Jakarta Pusat,22.0,2025-12-10
+2025,50,Jakarta Selatan,18.0,2025-12-10
+2025,50,Jakarta Timur,24.0,2025-12-10
+2025,50,Jakarta Utara,4.0,2025-12-10
+2025,50,Kab. Kep. Seribu,0.0,2025-12-10
+2025,51,Jakarta Barat,0.0,2025-12-17
+2025,51,Jakarta Pusat,18.0,2025-12-17
+2025,51,Jakarta Selatan,25.0,2025-12-17
+2025,51,Jakarta Timur,21.0,2025-12-17
+2025,51,Jakarta Utara,0.0,2025-12-17
+2025,51,Kab. Kep. Seribu,0.0,2025-12-17
+2025,52,Jakarta Barat,3.0,2025-12-24
+2025,52,Jakarta Pusat,17.0,2025-12-24
+2025,52,Jakarta Selatan,11.0,2025-12-24
+2025,52,Jakarta Timur,14.0,2025-12-24
+2025,52,Jakarta Utara,1.0,2025-12-24
+2025,52,Kab. Kep. Seribu,0.0,2025-12-24
+2025,53,Jakarta Barat,0.0,2025-12-31
+2025,53,Jakarta Pusat,20.0,2025-12-31
+2025,53,Jakarta Selatan,24.0,2025-12-31
+2025,53,Jakarta Timur,16.0,2025-12-31
+2025,53,Jakarta Utara,4.0,2025-12-31
+2025,53,Kab. Kep. Seribu,0.0,2025-12-31

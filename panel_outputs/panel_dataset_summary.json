@@ -1,0 +1,15 @@
+{
+  "spatial_units": [
+    "Jakarta Barat",
+    "Jakarta Pusat",
+    "Jakarta Selatan",
+    "Jakarta Timur",
+    "Jakarta Utara",
+    "Kab. Kep. Seribu"
+  ],
+  "rows": 3180,
+  "weeks": 530,
+  "case_min": 0.0,
+  "case_median": 2.0,
+  "case_max": 296.0
+}

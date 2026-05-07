@@ -1,0 +1,12 @@
+{
+  "dengue_source": "https://surveilans-dinkes.jakarta.go.id/sarsbaru/pkm_pwskec.php",
+  "weather_source": "NASA POWER daily point API, Jakarta -6.2088, 106.8456",
+  "years": "2016-2025",
+  "weeks_scraped": 530,
+  "city_week_rows": 3180,
+  "merged_rows": 530,
+  "case_min": 0.0,
+  "case_median": 27.0,
+  "case_max": 432.0,
+  "weather_missing_cells": 0
+}
